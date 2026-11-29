@@ -542,6 +542,7 @@
         <categoryLink name="WARD (5+)" id="b337-f602-9c9f-67a8" hidden="false" primary="false" targetId="52cc-95fd-6cd3-8f72"/>
         <categoryLink name="FLY" id="b62d-8755-24c4-6dcc" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
         <categoryLink name="SOULBLIGHT GRAVELORDS" id="7bd0-b502-25c2-f7e2" primary="false" targetId="f7c2-3a00-4ae6-667"/>
+        <categoryLink name="WARMASTER" id="f2c6-de25-70bf-1330" hidden="false" primary="false" targetId="c203-51a0-3d44-6b07"/>
       </categoryLinks>
       <constraints>
         <constraint id="be1e-af9f-6511-2a62" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>

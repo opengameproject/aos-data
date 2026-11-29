@@ -827,7 +827,7 @@ In addition, for the rest of the turn, the first time the target ends a move wi
               <profiles>
                 <profile name="Crooked Spears" id="85b9-e6cc-5e07-a052" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
-                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">8</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">5+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
@@ -903,6 +903,7 @@ In addition, for the rest of the turn, the first time the target ends a move wi
         <categoryLink name="MOONCLAN" id="4a93-4d5e-2e09-c750" hidden="false" primary="false" targetId="76e8-7818-115c-6899"/>
         <categoryLink name="SQUIG" id="799c-9940-56d5-e3cf" hidden="false" primary="false" targetId="378e-9edc-581-d24f"/>
         <categoryLink name="CAVALRY" id="ad76-3431-5cae-f397" hidden="false" primary="false" targetId="926c-df8c-6841-d49e"/>
+        <categoryLink name="FLY" id="2cfb-d9a8-0263-1b1d" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <entryLinks>
         <entryLink name="General" id="a329-5c80-451d-24d8" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>
@@ -3263,7 +3264,7 @@ Then, on a 5+, the target has **^^Strike-last^^** for the rest of the turn.</cha
         <profile name="Skitterstrand Arachnarok" id="df31-6a41-a8cd-9ab" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">10&quot;</characteristic>
-            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">14</characteristic>
+            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">16</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">5</characteristic>
           </characteristics>
@@ -3351,8 +3352,8 @@ Then, on a 5+, the target has **^^Strike-last^^** for the rest of the turn.</cha
                 <profile name="Crooked Spears" id="349e-ecf3-e7dc-e0b0" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
-                    <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
-                    <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">5+</characteristic>
+                    <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">5+</characteristic>
+                    <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>

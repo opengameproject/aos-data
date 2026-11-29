@@ -2951,6 +2951,9 @@ This unit and the friendly target can use the &apos;Charge&apos; ability even if
         <categoryLink name="ORDER" id="1984-299d-db1c-c393" hidden="false" primary="false" targetId="ee22-3575-6590-25c"/>
         <categoryLink name="CITIES OF SIGMAR" id="7fa5-8792-241e-ef5a" hidden="false" primary="false" targetId="4999-8ae2-e1bb-ba5"/>
         <categoryLink name="DUARDIN" id="96a8-a0e1-1e1a-93d6" hidden="false" primary="false" targetId="72e3-7b1b-cb94-4cbd"/>
+        <categoryLink name="CHAMPION" id="171d-ca20-9cd3-516b" hidden="false" primary="false" targetId="f679-3bcb-d664-9ac3"/>
+        <categoryLink name="MUSICIAN (1/10)" id="637f-0da0-2829-f710" hidden="false" primary="false" targetId="eeed-ef77-b0d-fa9d"/>
+        <categoryLink name="STANDARD BEARER (1/10)" id="4a63-1b33-7a7b-c194" hidden="false" primary="false" targetId="1f17-ad98-ada0-ccf"/>
       </categoryLinks>
       <profiles>
         <profile name="Hammerers" id="1b90-5d30-d4f4-7c28" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
@@ -3522,8 +3525,8 @@ next turn:
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">10&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">8</characteristic>
-            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
-            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">5</characteristic>
+            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">5+</characteristic>
+            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
         <profile name="Prize Specimens" id="e867-d4c3-7101-bc1d" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -3601,7 +3604,7 @@ next turn:
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Anti‑**^^Monster^^** (+1 Rend)</characteristic>
                   </characteristics>
@@ -4428,7 +4431,7 @@ next turn:
               <profiles>
                 <profile name="Fanged Tentacles and Spiked Tail" id="a5c3-f943-bdbf-5bb6" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
-                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">6</characteristic>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">5</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">2+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
@@ -5182,7 +5185,7 @@ next turn:
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">10&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">8</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
-            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">5</characteristic>
+            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
         <profile name="Scythed Runners" id="e7e-9463-722-f0b9" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -7820,6 +7823,7 @@ If the target was **incandescent** when they were picked to be the target of thi
         <categoryLink name="ORDER" id="2de5-598d-0775-b5d4" hidden="false" primary="false" targetId="ee22-3575-6590-25c"/>
         <categoryLink name="CITIES OF SIGMAR" id="ac0e-f36a-69e4-87cb" hidden="false" primary="false" targetId="4999-8ae2-e1bb-ba5"/>
         <categoryLink name="SIGMARITE" id="01be-3204-a26e-0660" hidden="false" primary="false" targetId="ae9e-dd18-4bdb-ffe9"/>
+        <categoryLink name="INFANTRY" id="0bfb-d98d-974e-5073" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
       </categoryLinks>
       <constraints>
         <constraint id="d136-9f76-c527-4ad0" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>

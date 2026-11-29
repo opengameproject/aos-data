@@ -410,7 +410,7 @@ Add 3 to this unit&apos;s control score while it is contesting an objective who
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">14&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">8</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">3+</characteristic>
-            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">3</characteristic>
+            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
         <profile name="Ride the Winds Aetheric" id="a0f-68cf-99b4-935b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -1543,7 +1543,7 @@ While this unit is contesting a questmarked objective:
                     <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">18&quot;</characteristic>
                     <characteristic name="Atk" typeId="aa17-4296-2887-e05d">2</characteristic>
                     <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">3+</characteristic>
-                    <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">2+</characteristic>
+                    <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">3+</characteristic>
                     <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">1</characteristic>
                     <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
                     <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Crit (Auto-wound)</characteristic>

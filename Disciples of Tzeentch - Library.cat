@@ -2006,7 +2006,7 @@ This unit can be affected by this ability multiple times and the effects are cum
       <profiles>
         <profile name="Magister" id="4e60-4e94-f716-adf5" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">6&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">6</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
@@ -4158,7 +4158,6 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
         <categoryLink name="WIZARD (1)" id="539b-5ec4-4592-e5cb" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
         <categoryLink name="ARCANITE" id="ebc2-a306-d54e-ac5b" hidden="false" primary="false" targetId="4fa7-56fe-431f-fd98"/>
         <categoryLink name="INFANTRY" id="9906-ac78-d00a-84f2" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
-        <categoryLink name="WARD (6+)" id="0b4d-b50e-a6d5-c07f" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <entryLinks>
         <entryLink name="General" id="0768-be9a-2078-3134" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

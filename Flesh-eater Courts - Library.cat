@@ -1706,7 +1706,6 @@ This reaction can be used more than once per phase but only once per command, **
         <categoryLink name="HERO" id="cb0a-5e0c-e5e-5947" hidden="false" primary="true" targetId="6e72-1656-d554-528a"/>
         <categoryLink name="FLESH-EATER COURTS" id="4651-45f0-8f26-9971" hidden="false" primary="false" targetId="8d10-dc24-7ece-50df"/>
         <categoryLink name="ABHORRANT" id="3744-5b14-8958-8063" hidden="false" primary="false" targetId="b59b-b9ff-5e6e-87b2"/>
-        <categoryLink name="FLY" id="665a-6444-19fe-cfac" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
         <categoryLink name="WIZARD (1)" id="a440-9ca1-b8ed-f8ee" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
         <categoryLink name="WARD (6+)" id="2982-ead5-fe-3310" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
         <categoryLink name="INFANTRY" id="4a72-8aef-f55b-b899" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
