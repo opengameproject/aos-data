@@ -2031,7 +2031,7 @@ If the chanting roll for an enemy **^^Priest^^** within 12&quot; of this unit is
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">6</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">3+</characteristic>
-            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">5</characteristic>
+            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
         <profile name="Bone-crushing Strikes" id="e8b2-91c2-d917-3dcb" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

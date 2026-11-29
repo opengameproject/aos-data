@@ -1322,6 +1322,7 @@
         <categoryLink name="KHARADRON OVERLORDS" id="8e4b-140b-5fd6-5c42" hidden="false" primary="false" targetId="9c8d-276-b7d2-f1fd"/>
         <categoryLink name="DUARDIN" id="31bf-571f-f5fa-b63c" hidden="false" primary="false" targetId="72e3-7b1b-cb94-4cbd"/>
         <categoryLink name="SKYFARER" id="dd02-828f-614d-9036" hidden="false" primary="false" targetId="e13e-4c7c-54fd-908"/>
+        <categoryLink name="FLY" id="088b-6f8d-154c-b1cc" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <profiles>
         <profile name="Endrinriggers" id="399b-50ba-ca54-c497" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
@@ -2868,6 +2869,7 @@
         <categoryLink name="KHARADRON OVERLORDS" id="093b-6e4a-f1b8-a606" hidden="false" primary="false" targetId="9c8d-276-b7d2-f1fd"/>
         <categoryLink name="DUARDIN" id="9454-db46-14fb-f193" hidden="false" primary="false" targetId="72e3-7b1b-cb94-4cbd"/>
         <categoryLink name="SKYFARER" id="a8d0-2f31-600c-6f46" hidden="false" primary="false" targetId="e13e-4c7c-54fd-908"/>
+        <categoryLink name="FLY" id="dfb8-0056-fb8a-951f" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <entryLinks>
         <entryLink name="General" id="b928-9238-fec8-cc27" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>
@@ -4298,6 +4300,7 @@ Any **^^Kharadron Overlords^^** units</description>
         <categoryLink name="KHARADRON OVERLORDS" id="283d-b044-a4f8-2fc1" hidden="false" primary="false" targetId="9c8d-276-b7d2-f1fd"/>
         <categoryLink name="DUARDIN" id="dbc3-b691-8e5f-28e9" hidden="false" primary="false" targetId="72e3-7b1b-cb94-4cbd"/>
         <categoryLink name="SKYFARER" id="bd77-2349-1d2a-2ad2" hidden="false" primary="false" targetId="e13e-4c7c-54fd-908"/>
+        <categoryLink name="FLY" id="fbde-c858-1d14-0bb7" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <entryLinks>
         <entryLink name="General" id="ec9c-219c-9bda-a158" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>
@@ -4413,11 +4416,12 @@ Any **^^Kharadron Overlords^^** units</description>
         <categoryLink name="KHARADRON OVERLORDS" id="d2da-dd97-e0bc-b23b" hidden="false" primary="false" targetId="9c8d-276-b7d2-f1fd"/>
         <categoryLink name="DUARDIN" id="4610-cecd-140b-469e" hidden="false" primary="false" targetId="72e3-7b1b-cb94-4cbd"/>
         <categoryLink name="SKYFARER" id="8f71-453c-4e58-773e" hidden="false" primary="false" targetId="e13e-4c7c-54fd-908"/>
+        <categoryLink name="FLY" id="7bb5-e198-030f-79c3" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <modifiers>
         <modifier field="error" type="add" value="A roster cannot contain both the standard and Scourge of Aqshy variant of the same unit.">
           <conditions>
-            <condition childId="c2f9-9e81-959a-2251" childName="Null-Khemist" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+            <condition childId="4c3c-1a00-2c49-87ce" childName="Endrinriggers" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="hidden" type="set" value="false">
@@ -4484,7 +4488,7 @@ Any **^^Kharadron Overlords^^** units</description>
           <selectionEntries>
             <selectionEntry name="Skyrigger Heavy Weapon and Gun Butt" id="3c7f-9328-7d07-8f2c" defaultAmount="0,0,1" hidden="false" import="true" type="upgrade">
               <constraints>
-                <constraint id="6e15-9b3c-12cf-d97f" field="selections" includeChildSelections="true" scope="4c3c-1a00-2c49-87ce" shared="true" type="max" value="1"/>
+                <constraint id="6e15-9b3c-12cf-d97f" field="selections" includeChildSelections="true" scope="ee63-f534-d8c0-b0ca" shared="true" type="max" value="1"/>
                 <constraint id="14d0-39c8-fdac-51fa" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <modifiers>
@@ -4642,7 +4646,7 @@ Any **^^Kharadron Overlords^^** units</description>
             </selectionEntry>
             <selectionEntry name="Aethermatic Volley Gun and Gun Butt" id="e105-4abb-6075-1378" defaultAmount="0,1,0" hidden="false" import="true" type="upgrade">
               <constraints>
-                <constraint id="80ec-8164-3c00-cf0b" field="selections" includeChildSelections="true" scope="4c3c-1a00-2c49-87ce" shared="true" type="max" value="1"/>
+                <constraint id="80ec-8164-3c00-cf0b" field="selections" includeChildSelections="true" scope="ee63-f534-d8c0-b0ca" shared="true" type="max" value="1"/>
                 <constraint id="290b-edef-f6f1-7551" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <modifiers>
@@ -4707,7 +4711,7 @@ Any **^^Kharadron Overlords^^** units</description>
                 <entryLink name="Champion" id="b9fd-184e-681a-c70a" defaultAmount="1,0,0" hidden="false" import="true" targetId="9c21-1746-9873-a5b5" type="selectionEntry">
                   <constraints>
                     <constraint id="465e-07de-c1da-c1c3" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                    <constraint id="8b00-2225-a1c9-de1f" field="selections" includeChildSelections="true" scope="4c3c-1a00-2c49-87ce" shared="true" type="max" value="1"/>
+                    <constraint id="8b00-2225-a1c9-de1f" field="selections" includeChildSelections="true" scope="ee63-f534-d8c0-b0ca" shared="true" type="max" value="1"/>
                   </constraints>
                 </entryLink>
               </entryLinks>
