@@ -466,6 +466,72 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Auric Runeson on Magmadroth (Scourge of Aqshy)" id="b40d-8dd5-1561-fdaf" hidden="false" import="true" targetId="0a46-d819-220d-e887" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="LOFNIR DROTHKEEPERS" id="2a07-0817-7c4d-03f2" hidden="false" primary="false" targetId="a895-7fd3-6fad-5410"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="300"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="a532-ea01-0aa3-3244" hidden="false" import="true" targetId="2a31-bd56-4b2d-ca1b" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="6710-0c77-89f3-7015" hidden="false" import="true" targetId="83d4-51bf-0a2c-425b" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="b0d6-eda8-0f29-b14f" hidden="false" import="true" targetId="2e4b-7d8e-4a15-a250" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="7a69-f5ed-7f32-c723" hidden="false" import="true" targetId="a3cc-2ffc-2ad0-d9c9" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="2922-fa4d-3781-9ae4" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="fc73-8e1d-e329-1f2a" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="e73e-536a-1a5b-ffd9" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier field="category" type="add" value="a7a5-cc08-d7d9-dd96"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.a14f-1160-84ad-3a73" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.7dac-ee81-3ae6-61fe" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink name="Ormyr and Ashtongue" id="b04d-acdf-ca1d-0220" hidden="false" import="true" targetId="7765-aa23-d128-c08f" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="LOFNIR DROTHKEEPERS" id="72b6-bd6a-6544-1b7e" hidden="false" primary="false" targetId="a895-7fd3-6fad-5410"/>
@@ -535,6 +601,37 @@
         <entryLink name="Battle Wounds + Scars" id="4169-551f-86da-46c5" hidden="false" import="true" targetId="2e4b-7d8e-4a15-a250" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="4de0-d458-742c-b921" hidden="false" import="true" targetId="a3cc-2ffc-2ad0-d9c9" type="selectionEntryGroup"/>
         <entryLink name="Renown" id="1ef1-f95d-97c8-c3cd" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Vulkyn Flameseekers (Scourge of Aqshy)" id="bcd8-f93e-149b-6ea1" hidden="false" import="true" targetId="f12e-95c3-ff6e-e5e2" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="LOFNIR DROTHKEEPERS" id="8b4f-319b-b270-d4ae" hidden="false" primary="false" targetId="a895-7fd3-6fad-5410"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="190"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reinforced" id="5d28-ed34-0670-a1a1" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Battle Wounds + Scars" id="d417-1c2f-3b22-99d9" hidden="false" import="true" targetId="2e4b-7d8e-4a15-a250" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="081a-5de4-92bd-eb36" hidden="false" import="true" targetId="a3cc-2ffc-2ad0-d9c9" type="selectionEntryGroup"/>
+        <entryLink name="Renown" id="2009-e688-92d2-43b7" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
       </entryLinks>
       <modifiers>
         <modifier field="points" type="multiply" value="2">
