@@ -79,7 +79,6 @@
           </conditions>
           <modifiers>
             <modifier affects="self.entries.recursive.9190-23b-eab9-9904" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
-            <modifier affects="self.entries.recursive.a00d-5f4a-9e65-a4d3" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
           </modifiers>
         </modifierGroup>
       </modifierGroups>

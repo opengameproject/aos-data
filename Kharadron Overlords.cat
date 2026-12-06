@@ -2406,7 +2406,7 @@ This unit can use this ability more than once per phase but you can only roll on
           </modifiers>
           <rules>
             <rule name="Enhancement Restrictions" id="772c-cb1e-4305-a7ee" hidden="true">
-              <description>Great Endrinworks are a special type of enhancement for **^^Skyvessels^^**. During army composition, when you add enhancements, you can pick 1 Great Endrinwork and give it to a **^^Skyvessel^^** on your army roster.</description>
+              <description>Artycle References are unique enhancements that can be given to non-**^^Hero^^** **^^Kharadron Overlords Infantry^^** units. A unit can only have 1 Artycle Reference.</description>
             </rule>
           </rules>
           <selectionEntries>

@@ -5624,7 +5624,7 @@ Any **^^Hedonites of Slaanesh Daemon^^** units.</description>
                     <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
                   </costs>
                   <modifiers>
-                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="set" value="4+"/>
+                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="decrement" value="1"/>
                   </modifiers>
                   <rules>
                     <rule name="Finely Cured Leathers" id="312b-05b5-0494-72b4" hidden="true">

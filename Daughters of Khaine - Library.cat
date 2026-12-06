@@ -716,17 +716,17 @@ This unit&apos;s combat attacks that target a **constricted** enemy unit score
           </characteristics>
         </profile>
       </profiles>
+      <rules>
+        <rule name="Base Size" id="05c7-39ee-68b6-244c" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
       <selectionEntries>
         <selectionEntry name="Avatar of Khaine" id="4030-77a0-cb29-6ebc" hidden="false" import="true" type="model">
           <constraints>
             <constraint id="dbce-f963-ce19-244e" field="selections" scope="parent" shared="true" type="min" value="1"/>
             <constraint id="7a6f-8578-ca18-9dea" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
-          <rules>
-            <rule name="Base Size" id="05c7-39ee-68b6-244c" hidden="true">
-              <description>40mm</description>
-            </rule>
-          </rules>
           <selectionEntries>
             <selectionEntry name="Blade of the Bloody-Handed God" id="ab82-e15d-6a7e-0eaa" hidden="false" import="true" type="upgrade">
               <constraints>
