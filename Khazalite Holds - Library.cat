@@ -4515,5 +4515,1814 @@ Cover, Impassable, Obscuring**</description>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Anvil of Apotheosis: Khazalite Holds Hero" id="3c92-b0bf-8143-a392" collapsible="true" flatten="false" hidden="true" import="true" publicationId="f98d-040f-7b3e-eaf1" type="unit">
+      <categoryLinks>
+        <categoryLink name="HERO" id="1a89-7157-6004-496c" hidden="false" primary="true" targetId="6e72-1656-d554-528a"/>
+        <categoryLink name="INFANTRY" id="f7dd-32d0-3c78-a37c" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
+        <categoryLink name="ORDER" id="8c30-23f5-1244-6842" hidden="false" primary="false" targetId="ee22-3575-6590-25c"/>
+        <categoryLink name="KHAZALITE HOLDS" id="bda9-d621-2988-a575" hidden="false" primary="false" targetId="a14f-1160-84ad-3a73"/>
+        <categoryLink name="DUARDIN" id="14b1-68cf-19a0-7b07" hidden="false" primary="false" targetId="72e3-7b1b-cb94-4cbd"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="2091-6e3a-6f58-a79c" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="General" id="0c37-e251-c067-c5b9" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.a14f-1160-84ad-3a73" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="error" type="add" value="Destiny point limit exceeded.">
+          <conditions>
+            <condition childId="any" field="bc33-05f5-8d3f-af43" scope="self" shared="true" type="lessThan" value="0"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                <condition childId="e7bb-96f9-c2d4-445a" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Anvil of Apotheosis: Khazalite Holds Hero" id="4990-b2f1-44c3-ccf7" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
+          <characteristics>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">4&quot;</characteristic>
+            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">5</characteristic>
+            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
+            <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Anvil of Apotheosis: Khazalite Holds Hero" id="6588-818c-6601-520b" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="3ab4-13cf-7eef-447f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4e89-f979-fce2-6241" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Ancestral Weapon" id="297f-60c5-8698-861c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="3053-5866-f218-2dab" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="e824-f4ff-362c-59a3" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="b252-c6f0-6e0d-c849" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true"/>
+                    <modifier field="e824-f4ff-362c-59a3" type="set" value="0"/>
+                    <modifier field="3053-5866-f218-2dab" type="set" value="0"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Ancestral Weapon" id="3dbf-2d23-9c9e-4d4f" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+                  <characteristics>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">4</characteristic>
+                    <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
+                    <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">2</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                  </characteristics>
+                  <modifiers>
+                    <modifier field="60e-35aa-31ed-e488" type="increment" value="1">
+                      <conditions>
+                        <condition childId="30d1-68b7-2cfc-4f80" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="60e-35aa-31ed-e488" type="increment" value="2">
+                      <conditions>
+                        <condition childId="34df-0e68-4a67-882f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Revered Runic Weapon" id="45d4-c1a9-14a9-b2f1" defaultAmount="0" hidden="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="039b-77e7-a557-d9f8" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="086c-e687-b666-da67" automatic="true" field="selections" scope="parent" shared="true" type="max" value="0"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="b252-c6f0-6e0d-c849" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="false"/>
+                    <modifier field="086c-e687-b666-da67" type="set" value="1"/>
+                    <modifier field="039b-77e7-a557-d9f8" type="set" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Revered Runic Weapon" id="ce5b-0067-18d7-12b7" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+                  <characteristics>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">5</characteristic>
+                    <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
+                    <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">2</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Auto-wound)</characteristic>
+                  </characteristics>
+                  <modifiers>
+                    <modifier field="60e-35aa-31ed-e488" type="increment" value="1">
+                      <conditions>
+                        <condition childId="30d1-68b7-2cfc-4f80" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="60e-35aa-31ed-e488" type="increment" value="2">
+                      <conditions>
+                        <condition childId="34df-0e68-4a67-882f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Forge-spark Lightning" id="249f-6b34-bbeb-a4d9" defaultAmount="0" hidden="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="156f-affe-a3c8-84af" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="2c9d-1e7d-d34d-ce16" automatic="true" field="selections" scope="parent" shared="true" type="max" value="0"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="c0fa-c7a6-23cd-4fe5" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="false"/>
+                    <modifier field="2c9d-1e7d-d34d-ce16" type="set" value="1"/>
+                    <modifier field="156f-affe-a3c8-84af" type="set" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Forge-spark Lightning" id="43a3-67bd-5af7-0310" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+                  <characteristics>
+                    <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">12&quot;</characteristic>
+                    <characteristic name="Atk" typeId="aa17-4296-2887-e05d">6</characteristic>
+                    <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">4+</characteristic>
+                    <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">2+</characteristic>
+                    <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">2</characteristic>
+                    <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
+                    <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Crit (2 Hits), Companion</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Karak War Council&apos;s Armoury" id="dc56-9d76-9e37-69f8" defaultAmount="0" hidden="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="2a32-0b81-016d-5d9d" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="037f-3b4b-ff15-9bed" automatic="true" field="selections" scope="parent" shared="true" type="max" value="0"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="c0fa-c7a6-23cd-4fe5" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="false"/>
+                    <modifier field="037f-3b4b-ff15-9bed" type="set" value="1"/>
+                    <modifier field="2a32-0b81-016d-5d9d" type="set" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Karak War Council&apos;s Armoury" id="e7b6-0797-8ae9-6615" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+                  <characteristics>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">6</characteristic>
+                    <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
+                    <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">2</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                  </characteristics>
+                  <modifiers>
+                    <modifier field="60e-35aa-31ed-e488" type="increment" value="1">
+                      <conditions>
+                        <condition childId="30d1-68b7-2cfc-4f80" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="60e-35aa-31ed-e488" type="increment" value="2">
+                      <conditions>
+                        <condition childId="34df-0e68-4a67-882f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Roaring Fyrestream" id="e0f1-5064-a40d-3991" defaultAmount="0" hidden="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="3fbb-126b-ed97-1520" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="0367-41b5-82d1-2a81" automatic="true" field="selections" scope="parent" shared="true" type="max" value="0"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="319d-3a76-9c80-0401" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="false"/>
+                    <modifier field="0367-41b5-82d1-2a81" type="set" value="1"/>
+                    <modifier field="3fbb-126b-ed97-1520" type="set" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Roaring Fyrestream" id="277a-e0b1-3f09-c45e" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+                  <characteristics>
+                    <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">10&quot;</characteristic>
+                    <characteristic name="Atk" typeId="aa17-4296-2887-e05d">4</characteristic>
+                    <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">3+</characteristic>
+                    <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">3+</characteristic>
+                    <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">1</characteristic>
+                    <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">D3</characteristic>
+                    <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Anti-**^^Infantry^^** (+1 Rend), Companion</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Magmadroth&apos;s Maw, Claws and Horn" id="2a87-40a9-32ec-08c7" defaultAmount="0" hidden="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="ea7d-3f94-2ba9-0b10" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="368a-1a9a-f249-66de" automatic="true" field="selections" scope="parent" shared="true" type="max" value="0"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="319d-3a76-9c80-0401" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="false"/>
+                    <modifier field="368a-1a9a-f249-66de" type="set" value="1"/>
+                    <modifier field="ea7d-3f94-2ba9-0b10" type="set" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Magmadroth&apos;s Maw, Claws and Horn" id="405e-29b0-9a89-eda4" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+                  <characteristics>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">6</characteristic>
+                    <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                    <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">2+</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">3</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Companion</characteristic>
+                  </characteristics>
+                  <modifiers>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^Infantry^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="cae0-7747-f65b-23df" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^Cavalry^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="4243-204d-9912-28e6" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^Monster^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="8935-d952-57e2-f25d" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^War Machine^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="1592-7126-33c5-16d8" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^Hero^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="f9db-1bb2-3cca-2811" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^Wizard^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="1e47-296f-d558-1671" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="Anti-**^^Priest^^** (+1 Rend)">
+                      <conditions>
+                        <condition childId="bfd3-4b3c-59a3-c47e" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Artificer Thrundok Rifle" id="cd83-6551-98ce-0680" defaultAmount="0" hidden="true" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8fb9-5779-acf9-c643" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+                <constraint id="54b4-476d-ce06-436a" automatic="true" field="selections" scope="parent" shared="true" type="max" value="0"/>
+              </constraints>
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <conditions>
+                    <condition childId="481f-b6b9-447c-126c" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="false"/>
+                    <modifier field="54b4-476d-ce06-436a" type="set" value="1"/>
+                    <modifier field="8fb9-5779-acf9-c643" type="set" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <profiles>
+                <profile name="Artificer Thrundok Rifle" id="e108-d23e-a25d-9d88" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+                  <characteristics>
+                    <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">18&quot;</characteristic>
+                    <characteristic name="Atk" typeId="aa17-4296-2887-e05d">2</characteristic>
+                    <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">3+</characteristic>
+                    <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">4+</characteristic>
+                    <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">1</characteristic>
+                    <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">2</characteristic>
+                    <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">-</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="The Anvil of Apotheosis" id="eaa7-d753-c041-f066" hidden="false" sortIndex="1">
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Destiny Point Limit" id="e8b1-4953-7619-3ff5" collapsible="true" hidden="false" sortIndex="1">
+              <constraints>
+                <constraint id="0fd3-ed27-c9de-a860" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="03d2-3b46-5e5e-aa5f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Clan Noble" id="468a-028e-901e-55a0" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="150"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="10"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry name="Distinguished Council Member" id="442e-135a-b480-6d4e" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="250"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="30"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry name="Honoured Royal" id="100a-dd1d-139f-3636" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="350"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="50"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Archetype" id="35ef-3854-4460-a713" collapsible="true" hidden="false" sortIndex="2">
+              <constraints>
+                <constraint id="60dd-1192-1395-e3b4" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="54e8-8c3a-c99b-566d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Kromdron Warleader" id="87e4-7048-eca8-b30b" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="0"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="category" scope="root-entry" type="add" value="58f1-f918-6688-b7ad"/>
+                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="set" value="3+"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Kromdron Warleader" id="20fd-9629-9344-ad19" hidden="true">
+                      <description>Your hero gains the **^^Kromdron^^** keyword and the regiment options below. Change their Save characteristic to 3+.
+Any **^^Khazalite Holds^^** units</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Auric Scion" id="1a28-51fa-4827-0aa3" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="0"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="category" scope="root-entry" type="add" value="c55f-5aac-f84a-889b"/>
+                    <modifier field="category" scope="root-entry" type="add" value="70a4-383f-421f-52cd"/>
+                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="set" value="5+"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Auric Scion" id="f40c-3c93-7729-9c58" hidden="true">
+                      <description>Your hero gains the **^^Grimmdron^^** and **^^Ward (6+)^^** keywords and the regiment options below. Change their Save characteristic to 5+.
+Any **^^Khazalite Holds^^** units</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Master Runewright" id="8b96-7a64-336b-592d" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="category" scope="root-entry" type="add" value="58f1-f918-6688-b7ad"/>
+                    <modifier field="category" scope="root-entry" type="add" value="6f28-c3f6-4b1b-8aff"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Master Runewright" id="b8a6-46ae-9073-dbd8" hidden="true">
+                      <description>Your hero gains the **^^Kromdron^^** and **^^Wizard (1)^^** keywords and the regiment options below.
+Any **^^Khazalite Holds^^** units</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Zharrgrim Priest" id="75cd-eb9f-33a3-5433" hidden="false" import="true" sortIndex="4" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="category" scope="root-entry" type="add" value="c55f-5aac-f84a-889b"/>
+                    <modifier field="category" scope="root-entry" type="add" value="70a4-383f-421f-52cd"/>
+                    <modifier field="category" scope="root-entry" type="add" value="3fe-84f4-cec6-a1c1"/>
+                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="set" value="5+"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Zharrgrim Priest" id="f6e1-b85b-ccc9-5737" hidden="true">
+                      <description>Your hero gains the **^^Grimmdron^^**, **^^Ward (6+)^^** and **^^Priest (1)^^** keywords and the regiment options below. Change their Save characteristic to 5+.
+Any **^^Khazalite Holds^^** units</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Venerated Advisor" id="b252-c6f0-6e0d-c849" hidden="false" import="true" sortIndex="5" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="category" scope="root-entry" type="add" value="58f1-f918-6688-b7ad"/>
+                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="set" value="3+"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Venerated Advisor" id="a66b-ac64-02ea-6417" hidden="true">
+                      <description>Your hero gains the **^^Kromdron^^** keyword and the regiment options below. Replace their **Ancestral Weapon** with the **Revered Runic Weapon**. Change their Save characteristic to 3+.
+Any **^^Khazalite Holds^^** units</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Origins" id="a150-f7d0-ab6f-7061" collapsible="true" hidden="false" sortIndex="3">
+              <constraints>
+                <constraint id="e5df-5abb-0fdf-c29f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Wayfinder" id="f1b4-977b-6c13-c084" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-2"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Wayfinder" id="7322-25b3-da45-faa3" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Any Turn</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is not in combat, it can move D3&quot;. It cannot move into combat.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Runecraft Instructor" id="997f-bcb5-dcd3-da8b" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-2"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Runecraft Instructor" id="808f-d3a9-7090-b942" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Reaction: You declared a **^^Spell^^** ability for another friendly **^^Khazalite Holds^^** unit wholly within 6&quot; of this unit</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add D3 to the casting roll.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Master of Earthworks" id="7cc3-e6d5-98a7-e5ab" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Master of Earthworks" id="71dc-a1b6-ce9b-d76f" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This unit has **^^Ward (5+)^^** if it has not charged this turn.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Brewer" id="e9c7-812b-2307-801f" hidden="false" import="true" sortIndex="4" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Brewer" id="1536-339a-5e41-02bf" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Rallying</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this unit uses the &apos;Rally&apos; command, for each rally roll of 4+, you receive 2 rally points instead of 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Flaws" id="0476-dc04-bc03-7d1f" collapsible="true" hidden="false" sortIndex="4">
+              <constraints>
+                <constraint id="f4f7-b0bf-e807-e6cd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Overly Grim and Dolesome" id="20dc-a22b-ad3d-8ae2" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="2"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Overly Grim and Dolesome" id="0ba7-23b0-7811-6d0b" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Purple</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Damage</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This unit has a maximum control score of 1.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Dishonoured" id="d1fc-3157-1fcc-707d" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="2"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Dishonoured" id="1327-5108-a546-378d" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Damage</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">You cannot give another unit a **grudge mark** using the &apos;Thorgrim&apos;s Beard! There Are Grudges To Be Settled!&apos; ability as a result of this unit being destroyed.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Cold as Stone" id="f473-407d-2291-eb9c" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="4"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Cold as Stone" id="c058-109b-1bae-f13c" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Damage</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the number of **grudge marks** this unit has.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Hard of Hearing" id="1aff-cb1e-21e6-746e" hidden="false" import="true" sortIndex="4" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="4"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Hard of Hearing" id="4933-bdc8-c3ce-9a6d" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Damage</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared a command for this unit</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability.</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 4+, that command has no effect, it still counts as having been used and the command points spent to use it are still lost.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Battle Mounts" id="b62e-d8e3-14ef-4da1" collapsible="true" hidden="false" sortIndex="5">
+              <constraints>
+                <constraint id="d65f-59d3-7bd9-f0a3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="War Throne" id="c0fa-c7a6-23cd-4fe5" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-20"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditions>
+                        <condition childId="58f1-f918-6688-b7ad" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier affects="profiles.Unit" field="fed0-d1b3-1bb8-c501" scope="root-entry" type="set" value="10&quot;"/>
+                    <modifier affects="profiles.Unit" field="96be-54ae-ce7b-10b7" scope="root-entry" type="set" value="16"/>
+                    <modifier affects="profiles.Unit" field="6c6f-8510-9ce1-fc6e" scope="root-entry" type="set" value="5"/>
+                    <modifier affects="profiles.Unit" field="1981-ef09-96f6-7aa9" scope="root-entry" type="set" value="3+"/>
+                    <modifier field="category" scope="root-entry" type="remove" value="75d6-6995-dfcc-3898"/>
+                    <modifier field="category" scope="root-entry" type="add" value="f7bc-b618-4b5d-2bae"/>
+                  </modifiers>
+                  <profiles>
+                    <profile name="Battle Damaged" id="e04a-e8d6-51a1-7eaf" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Damage</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Karak War Council&apos;s Armoury** is 4.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="War Throne" id="2151-b455-781c-d2a5" hidden="true">
+                      <description>**^^Kromdron Hero^^** only. Add the **Forge-spark Lightning** and **Karak War Council&apos;s Armoury** weapons and the &apos;Battle Damaged&apos; ability to your hero&apos;s warscroll.
+In addition, make the following changes to your hero&apos;s warscroll:
+• Change the Move characteristic to 10&quot;.
+• Change the Health characteristic to 16.
+• Change the Control characteristic to 5.
+• Change the Save characteristic to 3+.
+• Replace the **^^Infantry^^** keyword with the **^^War Machine^^** keyword.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Magmadroth" id="319d-3a76-9c80-0401" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-15"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditions>
+                        <condition childId="c55f-5aac-f84a-889b" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier affects="profiles.Unit" field="fed0-d1b3-1bb8-c501" scope="root-entry" type="set" value="10&quot;"/>
+                    <modifier affects="profiles.Unit" field="96be-54ae-ce7b-10b7" scope="root-entry" type="set" value="14"/>
+                    <modifier affects="profiles.Unit" field="6c6f-8510-9ce1-fc6e" scope="root-entry" type="set" value="5"/>
+                    <modifier field="category" scope="root-entry" type="remove" value="75d6-6995-dfcc-3898"/>
+                    <modifier field="category" scope="root-entry" type="add" value="6d54-625c-d063-13e2"/>
+                  </modifiers>
+                  <profiles>
+                    <profile name="Volcanic Blood" id="9ba5-4f23-900c-a0ee" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the **^^Fight^^** ability has been resolved.</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile name="Battle Damaged" id="04ae-8d65-1a17-eaf5" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Damage</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Magmadroth&apos;s Maw, Claws and Horn** is 4.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Magmadroth" id="f202-af8f-634f-b430" hidden="true">
+                      <description>**^^Grimmdron Hero^^** only. Add the **Roaring Fyrestream** and **Magmadroth&apos;s Maw, Claws and Horn** weapons and the &apos;Volcanic Blood&apos; and &apos;Battle Damaged&apos; abilities to your hero&apos;s warscroll.
+In addition, make the following changes to your hero&apos;s warscroll:
+• Change the Move characteristic to 10&quot;.
+• Change the Health characteristic to 14.
+• Change the Control characteristic to 5.
+• Replace the **^^Infantry^^** keyword with the **^^Monster^^** keyword.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Battle Mount Upgrades" id="b757-6c3b-8cdb-0828" collapsible="true" hidden="false" sortIndex="6">
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditions>
+                    <condition childId="b62e-d8e3-14ef-4da1" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="lessThan" value="1"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Huge Presence" id="2fbb-45bb-7dbb-b621" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <constraints>
+                    <constraint id="e343-9ddb-aa21-968c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-1"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Huge Presence" id="d51e-e5b9-e9b1-eb68" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Purple</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Control</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the control scores of enemy units while they are in combat with this unit.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Huge Presence" id="5928-cc6d-38bb-c8c1" hidden="true">
+                      <description>Add the &apos;Huge Presence&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Fyrestrider" id="bc98-da29-c9be-4e2a" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <constraints>
+                    <constraint id="e7d0-e6eb-a019-f431" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-2"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditions>
+                        <condition childId="319d-3a76-9c80-0401" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="lessThan" value="1"/>
+                      </conditions>
+                    </modifier>
+                    <modifier affects="profiles.Unit" field="fed0-d1b3-1bb8-c501" scope="root-entry" type="increment" value="2"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Fyrestrider" id="2dd3-68c7-7a80-6e46" hidden="true">
+                      <description>**^^Magmadroth^^** only. Add 2&quot; to the Move characteristic of your hero.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Crushing Momentum" id="6ff7-9711-7893-6e18" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <constraints>
+                    <constraint id="ff64-434b-827f-0b3d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Crushing Momentum" id="9e23-dad9-6c0c-1ce7" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Orange</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Charge Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit has not used any **^^Rampage^^** abilities this turn and has charged this turn, pick an enemy unit in combat with it to be the target.</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, inflict an amount of mortal damage on the target equal to the roll.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Crushing Momentum" id="74ad-5a8d-2b6e-e9be" hidden="true">
+                      <description>Add the &apos;Crushing Momentum&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Unrelenting" id="86a0-72fb-bef7-14fc" hidden="false" import="true" sortIndex="4" type="upgrade">
+                  <constraints>
+                    <constraint id="b77e-a69c-c37f-2ba9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Unrelenting" id="275e-8dda-377e-cf34" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has any **grudge marks**, ignore the effects of the &apos;Battle Damaged&apos; ability on this unit.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Unrelenting" id="3925-1513-9c1c-510a" hidden="true">
+                      <description>Add the &apos;Unrelenting&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Foeseeker" id="c296-5372-e446-7d61" hidden="false" import="true" sortIndex="5" type="upgrade">
+                  <constraints>
+                    <constraint id="c602-ac95-67af-2911" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <rules>
+                    <rule name="Foeseeker" id="798c-e24c-8771-9e25" hidden="true">
+                      <description>Your hero&apos;s **Companion** melee weapon has **Anti-X (+1 Rend)**, where **X** is a faction keyword or 1 of the following keywords: **^^Infantry^^**, **^^Cavalry^^**, **^^Monster^^**, **^^War Machine^^**, **^^Hero^^**, **^^Wizard^^** or **^^Priest^^**.</description>
+                    </rule>
+                  </rules>
+                  <selectionEntryGroups>
+                    <selectionEntryGroup name="Foeseeker Keyword" id="6233-e732-278c-acc6" flatten="true" hidden="false">
+                      <constraints>
+                        <constraint id="00cc-309b-a5c1-2376" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                        <constraint id="6352-cd0f-ea7b-747b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <selectionEntries>
+                        <selectionEntry name="INFANTRY" id="cae0-7747-f65b-23df" hidden="false" import="true" sortIndex="1" type="upgrade"/>
+                        <selectionEntry name="CAVALRY" id="4243-204d-9912-28e6" hidden="false" import="true" sortIndex="2" type="upgrade"/>
+                        <selectionEntry name="MONSTER" id="8935-d952-57e2-f25d" hidden="false" import="true" sortIndex="3" type="upgrade"/>
+                        <selectionEntry name="WAR MACHINE" id="1592-7126-33c5-16d8" hidden="false" import="true" sortIndex="4" type="upgrade"/>
+                        <selectionEntry name="HERO" id="f9db-1bb2-3cca-2811" hidden="false" import="true" sortIndex="5" type="upgrade"/>
+                        <selectionEntry name="WIZARD" id="1e47-296f-d558-1671" hidden="false" import="true" sortIndex="6" type="upgrade"/>
+                        <selectionEntry name="PRIEST" id="bfd3-4b3c-59a3-c47e" hidden="false" import="true" sortIndex="7" type="upgrade"/>
+                      </selectionEntries>
+                    </selectionEntryGroup>
+                  </selectionEntryGroups>
+                </selectionEntry>
+                <selectionEntry name="Vitriolic Bite" id="d543-372c-d36e-bb10" hidden="false" import="true" sortIndex="6" type="upgrade">
+                  <constraints>
+                    <constraint id="ed93-5382-f26e-e3a8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditions>
+                        <condition childId="319d-3a76-9c80-0401" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="lessThan" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <profiles>
+                    <profile name="Vitriolic Bite" id="7a3a-db1a-3a1f-8eb6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit has not used any **^^Rampage^^** abilities this turn and has charged this turn, pick an enemy unit in combat with it to be the target.</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, inflict an amount of mortal damage on the target equal to the roll.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Vitriolic Bite" id="8920-2c74-f4b5-12d8" hidden="true">
+                      <description>**^^Magmadroth^^** only. Add the &apos;Vitriolic Bite&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Hauler" id="e48d-8a42-15c0-75ea" hidden="false" import="true" sortIndex="7" type="upgrade">
+                  <constraints>
+                    <constraint id="ed5d-d272-4ecc-f40d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-6"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditions>
+                        <condition childId="319d-3a76-9c80-0401" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="lessThan" value="1"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <profiles>
+                    <profile name="Hauler" id="d839-68e1-7d09-6bc8" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared a non-**^^Charge Move^^** ability for this unit in your movement phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick a friendly **^^Khazalite Holds Infantry^^** unit that is wholly within 6&quot; of this unit, is not in combat and has not been set up this turn to be the target.
+
+Remove the target from the battlefield. After this unit ends its move, you must set up the target unit on the battlefield, wholly within 6&quot; of this unit and not in combat. Unless this unit has any **grudge marks**, the target cannot use **^^Charge^^** abilities for the rest of the turn.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Hauler" id="5db9-159e-c37f-a649" hidden="true">
+                      <description>**^^Magmadroth^^** only. Add the &apos;Hauler&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Battle-ken" id="3b17-6395-e5cc-a928" hidden="false" import="true" sortIndex="8" type="upgrade">
+                  <constraints>
+                    <constraint id="5363-dac0-ec86-eae4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-6"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Battle-ken" id="6ad8-03db-70ad-ab64" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove this unit from the battlefield, then set it up again anywhere on the battlefield more than 9&quot; from all enemy units.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Battle-ken" id="95bb-4094-a07b-63c4" hidden="true">
+                      <description>Add the &apos;Battle-ken&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Upgrades" id="86dd-f926-1f01-bd1f" collapsible="true" hidden="false" sortIndex="7">
+              <selectionEntries>
+                <selectionEntry name="Grumpy" id="4220-4618-3090-3d7b" hidden="false" import="true" sortIndex="1" type="upgrade">
+                  <constraints>
+                    <constraint id="001b-5fe5-a2f2-e96b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-1"/>
+                  </costs>
+                  <modifiers>
+                    <modifier affects="profiles.Unit" field="6c6f-8510-9ce1-fc6e" scope="root-entry" type="increment" value="1"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Grumpy" id="fd69-e4c3-28cd-e01d" hidden="true">
+                      <description>Add 1 to your hero&apos;s Control characteristic.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Battle-hardened" id="30d1-68b7-2cfc-4f80" hidden="false" import="true" sortIndex="2" type="upgrade">
+                  <constraints>
+                    <constraint id="9981-1752-3d9a-59c6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-2"/>
+                  </costs>
+                  <rules>
+                    <rule name="Battle-hardened" id="47a6-0be5-8a1b-b1d6" hidden="true">
+                      <description>Add 1 to the Attacks characteristic of your hero&apos;s non-**Companion** melee weapons.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Broader than Most" id="8f18-e556-4b03-509d" hidden="false" import="true" sortIndex="3" type="upgrade">
+                  <constraints>
+                    <constraint id="d603-f61a-f0f5-be9b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-2"/>
+                  </costs>
+                  <modifiers>
+                    <modifier affects="profiles.Unit" field="96be-54ae-ce7b-10b7" scope="root-entry" type="increment" value="2"/>
+                  </modifiers>
+                  <rules>
+                    <rule name="Broader than Most" id="844f-298e-87aa-9719" hidden="true">
+                      <description>Add 2 to your hero&apos;s Health characteristic.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Artificer Thrundok Rifle" id="481f-b6b9-447c-126c" hidden="false" import="true" sortIndex="4" type="upgrade">
+                  <constraints>
+                    <constraint id="9696-8245-02a0-dc7c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-2"/>
+                  </costs>
+                  <rules>
+                    <rule name="Artificer Thrundok Rifle" id="1cf7-2529-15b8-a6c0" hidden="true">
+                      <description>Add the **Artificer Thrundok Rifle** weapon to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="List of Personal Grudges" id="b736-e8cc-f4a8-c272" hidden="false" import="true" sortIndex="5" type="upgrade">
+                  <constraints>
+                    <constraint id="ea81-0bd3-778e-3541" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-3"/>
+                  </costs>
+                  <profiles>
+                    <profile name="List of Personal Grudges" id="2172-c5c5-e538-6b7a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has any **grudge marks**, ignore the first damage point that would be allocated to this unit in each phase.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="List of Personal Grudges" id="0fdb-b79c-b0a3-ac64" hidden="true">
+                      <description>Add the &apos;List of Personal Grudges&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Fearsome Rebuke" id="13af-d25e-290b-4c78" hidden="false" import="true" sortIndex="6" type="upgrade">
+                  <constraints>
+                    <constraint id="7988-ccb3-c8b2-6fb7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Fearsome Rebuke" id="8f74-5f93-c077-4dd3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot use commands while they are in combat with this unit if it has any **grudge marks**.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Fearsome Rebuke" id="d436-1a8e-3bf2-0f8d" hidden="true">
+                      <description>Add the &apos;Fearsome Rebuke&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Weapon Master" id="34df-0e68-4a67-882f" hidden="false" import="true" sortIndex="7" type="upgrade">
+                  <constraints>
+                    <constraint id="69bd-7796-3951-a5ab" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
+                  </costs>
+                  <rules>
+                    <rule name="Weapon Master" id="e46c-7c90-61b0-7621" hidden="true">
+                      <description>Add 2 to the Attacks characteristic of your hero&apos;s non-**Companion** melee weapons.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Leader by Example" id="2ee5-30f1-f805-5fb4" hidden="false" import="true" sortIndex="8" type="upgrade">
+                  <constraints>
+                    <constraint id="dc60-05df-59ff-f31b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-4"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Leader by Example" id="786e-ebfb-ff6c-b3e4" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to hit rolls for friendly **^^Khazalite Holds^^** units within 3&quot; of this unit if this unit has used a **^^Fight^^** ability this turn.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Leader by Example" id="76e6-25e6-519f-12e3" hidden="true">
+                      <description>Add the &apos;Leader by Example&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Pathseeker" id="96b3-21a1-5fe4-8c59" hidden="false" import="true" sortIndex="9" type="upgrade">
+                  <constraints>
+                    <constraint id="ea54-2ad1-fe63-f82a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-5"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Pathseeker" id="0620-c994-102f-de9f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Your Movement Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to D3+3 visible friendly units wholly within 12&quot; of this unit to be the target(s).</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, you can roll 2D6 instead of D6 when making run rolls for the targets.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Pathseeker" id="a428-b1a3-4fd2-7b7f" hidden="true">
+                      <description>Add the &apos;Pathseeker&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+                <selectionEntry name="Runespeaker" id="2b81-7b36-dab0-6981" hidden="false" import="true" sortIndex="10" type="upgrade">
+                  <constraints>
+                    <constraint id="89bd-e434-7a05-4eb2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                    <cost name="Destiny Point Limit" typeId="bc33-05f5-8d3f-af43" value="-6"/>
+                  </costs>
+                  <modifiers>
+                    <modifier field="hidden" type="set" value="true">
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="3fe-84f4-cec6-a1c1" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                            <condition childId="6f28-c3f6-4b1b-8aff" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <profiles>
+                    <profile name="Runespeaker" id="594b-da1c-ee28-8696" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to casting rolls, chanting rolls and banishment rolls for this unit.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <rules>
+                    <rule name="Runespeaker" id="2f87-f6de-f6a2-9ed0" hidden="true">
+                      <description>**^^Wizard^^** or **^^Priest^^** only. Add the &apos;Runespeaker&apos; ability to your hero&apos;s warscroll.</description>
+                    </rule>
+                  </rules>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
   </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Paths" id="5890-e134-b0bf-44e1" flatten="true" hidden="false" publicationId="f98d-040f-7b3e-eaf1">
+      <selectionEntries>
+        <selectionEntry name="Path of Karak Nobility" id="5345-07d6-a89c-969d" hidden="true" import="true" publicationId="f98d-040f-7b3e-eaf1" type="upgrade">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="6e72-1656-d554-528a" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="a14f-1160-84ad-3a73" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule name="Path Restrictions" id="3512-fc02-626b-408b" hidden="true">
+              <description>**^^Khazalite Holds Hero^^** only</description>
+            </rule>
+          </rules>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Aspiring" id="e8a4-578d-dead-1cfe" hidden="false" sortIndex="1">
+              <constraints>
+                <constraint id="0d58-4dc8-ef43-09d8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="5"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Well Stocked" id="901a-72f4-efb4-a171" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="1f42-2824-3d48-f083" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Well Stocked" id="b448-1157-90bb-7d0d" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Rallying</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If another friendly **^^Khazalite Holds^^** unit wholly within 12&quot; of this unit uses the &apos;Rally&apos; command, you can make 3 additional rally rolls of D6.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="The Wall" id="3745-9b52-efbb-5555" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="0bb9-83a7-c6b7-097d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="The Wall" id="c740-cdf4-41a9-2dfe" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Hero Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to save rolls for this unit for the rest of the turn.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Elite" id="51f8-9293-f4f6-423e" hidden="false" sortIndex="2">
+              <constraints>
+                <constraint id="5851-5170-a04d-1abe" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="15"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Hungry for Trouble" id="512d-8243-9776-7d06" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="bab5-d09f-ae33-beae" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Hungry for Trouble" id="7dd7-c0a5-6dcc-11f3" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Give this unit 1 **grudge mark**.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="I&apos;ve Got My Eye on You..." id="d977-2cde-b39a-7389" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="94e6-82df-3615-3800" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="I&apos;ve Got My Eye on You..." id="f57c-9106-bb3e-9754" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Hero Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy unit within 12&quot; of this unit to be the target.</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, for the rest of the turn, while the target is visible to this unit, subtract 1 from hit rolls for the target&apos;s attacks.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Mighty" id="4f38-1367-984b-f0be" hidden="false" sortIndex="3">
+              <constraints>
+                <constraint id="21c4-e95a-ea92-8a8c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="30"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Rune of Reprisal" id="ecd7-8f5f-892e-6b24" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="208a-94c0-486e-7ca6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Rune of Reprisal" id="764b-de0c-ace5-9320" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice for each enemy **^^Manifestation^^** on the battlefield. On a 3+, inflict an amount of mortal damage on the unit that summoned that **^^Manifestation^^** equal to the roll.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Refusal to Concede" id="632e-0233-a90c-17f3" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="2ff5-90f3-9790-d0c2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Refusal to Concede" id="313d-ba32-0240-2211" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Combat Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (6)** this unit.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Legendary" id="6592-2452-59a3-1c17" hidden="false" sortIndex="4">
+              <constraints>
+                <constraint id="995e-9245-0c00-dbc6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="45"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Volcanic Fury" id="83c8-f125-13ab-4ed9" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="b1a0-79e6-e110-5c34" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Volcanic Fury" id="bde9-ecf7-8bf1-7e01" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Combat Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is in combat or charged this turn, it can make a pile-in move. Then, if it is in combat, you must pick an enemy unit to be the target.</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Inflict 2D6 mortal damage on the target, or 12 mortal damage if the target is **Faction Terrain**.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Attack^^**, **^^Fight^^**</characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Grudgebearer" id="1fa2-b60e-e695-fd87" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="4f13-0bae-1475-5be6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Grudgebearer" id="063a-5d8c-dfa4-2ac7" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Your Hero Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit has any **grudge marks**, other friendly **^^Khazalite Holds Duardin^^** units count as having 1 **grudge mark** while they are wholly within 9&quot; of and visible to this unit.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+        <selectionEntry name="Path of the Clanfolk" id="fde9-7739-354b-0188" hidden="true" import="true" publicationId="f98d-040f-7b3e-eaf1" type="upgrade">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="6e72-1656-d554-528a" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                    <condition childId="a14f-1160-84ad-3a73" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule name="Path Restrictions" id="0256-ae6b-86f0-d1a4" hidden="true">
+              <description>Non-**^^Hero Khazalite Holds^^** units only</description>
+            </rule>
+          </rules>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Aspiring" id="c2b7-8e74-0751-e275" hidden="false" sortIndex="1">
+              <constraints>
+                <constraint id="e5ac-f9d9-2395-cd29" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="5"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Here and No Further!" id="82f0-c8ed-b751-82bc" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="c7ea-eb52-1962-19ff" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Here and No Further!" id="98fb-8a0f-a2a8-7be5" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Control</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Combat Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Until the start of your next turn, add 10 to this unit&apos;s control score while it has neither moved nor been set up this turn.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="You&apos;ll Stay and Fight!" id="26e2-912a-a84c-5f12" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="7c3a-6a9e-0b6c-0626" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="You&apos;ll Stay and Fight!" id="7fbe-5692-41b3-9af8" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Gray</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot use **^^Retreat^^** abilities while they are in combat with this unit.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Elite" id="d13e-fb36-4251-1f99" hidden="false" sortIndex="2">
+              <constraints>
+                <constraint id="1470-1f10-b63d-3550" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="15"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Mechanical Advantage" id="ef11-918a-ecb6-ad89" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="5fbf-a416-3826-4961" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Mechanical Advantage" id="4450-8ae5-f56a-6f96" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Orange</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Charge Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit within 1&quot; of this unit that charged this turn to be the target.</characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice for each model in this unit. Roll an additional 6 dice if this unit did not charge this turn. For each 6+, inflict 1 mortal damage on the target.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Low to the Ground" id="8bfe-9378-cb19-0c8e" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="8618-8b8e-759a-310f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Low to the Ground" id="78e4-5817-e29f-89a8" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Blue</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit is not a **^^War Machine^^**, it cannot be picked to be the target of shooting attacks while it is wholly within 3&quot; of a terrain feature. If this unit is a **^^War Machine^^**, subtract 1 from hit rolls for shooting attacks that target this unit while it is wholly within 3&quot; of a terrain feature.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Mighty" id="9400-e144-bc11-9392" hidden="false" sortIndex="3">
+              <constraints>
+                <constraint id="fc51-4120-975b-eadd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="30"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Nothing Gets Past Us" id="39c6-02c6-7713-7918" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="d044-76c1-4a77-c2ef" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Nothing Gets Past Us" id="d2ce-446a-f38b-49b2" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Gray</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot be set up within 12&quot; of this unit.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Trailfinders" id="60e3-2696-4d3e-62fd" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="8dd4-8f6a-d9f1-d9c3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Trailfinders" id="63a0-ed03-d36d-feef" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Enemy Movement Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This unit can move up to D6&quot;. It cannot end that move in combat.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Legendary" id="c8c4-2215-dfa1-9062" hidden="false" sortIndex="4">
+              <constraints>
+                <constraint id="477a-38cc-6dba-73b1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                            <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                      <conditions>
+                        <condition childId="e7d5-5062-46d5-38dd" field="selections" scope="root-entry" shared="true" type="lessThan" value="45"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+              <selectionEntries>
+                <selectionEntry name="Finest in the Clan" id="dab1-e429-fb2a-853e" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="0bfc-0b23-a338-39b9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Finest in the Clan" id="67ed-015a-d4da-765b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                      <attributes>
+                        <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                        <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                        <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Combat Phase</characteristic>
+                        <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"></characteristic>
+                        <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This unit can use 2 **^^Fight^^** abilities this phase. After the first is used, however, this unit has **Strike-last** for the rest of the turn.</characteristic>
+                        <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"></characteristic>
+                        <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+                <selectionEntry name="Stonesouls" id="a1e4-7793-2e1b-f31c" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="be3c-a929-5133-363d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Stonesouls" id="dd69-0a55-890d-c45a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                      <attributes>
+                        <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
+                        <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+                        <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                      </attributes>
+                      <characteristics>
+                        <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"></characteristic>
+                        <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the Damage characteristic of melee weapons used for combat attacks that target this unit.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
 </catalogue>
