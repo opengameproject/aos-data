@@ -625,7 +625,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must spend 1 **asydrazor point** each time a friendly **^^First Phalanx^^** unit uses this ability. Pick a friendly unit in combat to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Fore the rest of the turn:
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn:
 • That unit can use a **^^Retreat^^** ability and still use **^^Shoot^^** and/or **^^Charge^^** abilities later in the turn.
 • No mortal damage is inflicted on that unit by **^^Retreat^^** abilities.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asydrazor^^**</characteristic>
