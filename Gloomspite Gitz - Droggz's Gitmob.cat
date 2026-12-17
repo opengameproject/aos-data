@@ -146,7 +146,7 @@
         <constraint id="cb2a-abf9-ad63-d079" field="selections" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="f49a-096a-501b-3502" hidden="false" import="true" targetId="116d-3b48-e4bf-079a" type="selectionEntryGroup"/>
@@ -209,7 +209,7 @@
         <categoryLink name="Restrict General" id="bcbc-12cb-f4c3-e463" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="7ce2-04d9-40a0-ea13" hidden="false" import="true" targetId="53dc-2972-55e9-7267" type="selectionEntryGroup"/>
@@ -275,7 +275,7 @@
         <categoryLink name="Restrict General" id="8c37-6a05-d280-7559" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="c638-87fb-557d-d5e4" hidden="false" import="true" targetId="53dc-2972-55e9-7267" type="selectionEntryGroup"/>
@@ -387,7 +387,7 @@
         <categoryLink name="Restrict General" id="700a-d1b7-c20d-6b2e" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="7ad1-81c1-1632-e79c" hidden="false" import="true" targetId="53dc-2972-55e9-7267" type="selectionEntryGroup"/>
@@ -440,7 +440,7 @@
         <constraint id="4cb0-04e5-acc4-0af7" field="selections" includeChildForces="true" scope="roster" shared="false" type="min" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="77fb-dd01-9afd-8368" hidden="false" import="true" targetId="116d-3b48-e4bf-079a" type="selectionEntryGroup"/>
@@ -691,6 +691,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="273b-e769-60d0-36b1" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="9eea-5f83-1ba0-8463" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1ddf-6824-0785-a874" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f38a-8ce4-bc33-49cb" type="set" value="-1">

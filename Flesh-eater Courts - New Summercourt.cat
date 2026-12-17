@@ -159,7 +159,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="49a6-cc9b-c382-904e" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="c6e2-2f9f-e2c6-9b4b" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -226,7 +226,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="c4d6-824d-eb64-6445" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="e6f6-0e78-c3c5-6837" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -343,7 +343,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="3124-b876-1e38-9b97" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="390"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="7d0d-41f0-2182-a4dc" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -394,7 +394,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="4c2a-ccda-3e9b-67e3" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="390"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="6dca-64d9-8a4a-bade" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -445,7 +445,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="1be0-d005-4dad-c115" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="6377-e174-9dda-2389" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -566,7 +566,7 @@
     </entryLink>
     <entryLink name="Charnel Throne" id="4b2f-5f5c-30b8-580c" hidden="false" import="true" targetId="766f-2e05-b46a-4aa" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="10"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <modifiers>
         <modifier field="points" type="set" value="0">
@@ -671,7 +671,7 @@
         <constraint id="da45-a9b2-671f-4371" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="8f88-4ff0-cb38-a28b" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -810,7 +810,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="0882-67f7-d2ea-8110" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="1bfe-6542-ce79-63e8" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -880,7 +880,7 @@
         <constraint id="06e3-6f2d-cb3e-0ef8" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="5319-bac1-cff2-167e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1032,7 +1032,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="ba87-61de-64bc-3649" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="de93-2607-421d-615d" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -1232,7 +1232,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="7552-964e-3942-f561" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="797d-2513-6cce-b7c6" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -1297,7 +1297,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="f187-6e07-ead1-0354" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="9f02-042e-5ee7-8722" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -1362,7 +1362,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="88f0-d518-3bf9-d318" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="35f8-1e90-4098-0dd4" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -1387,7 +1387,7 @@
         <categoryLink name="NEW SUMMERCOURT" id="9e70-b817-8f02-200d" hidden="false" primary="false" targetId="e30c-f8d4-6b29-6879"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="8096-62f8-5bd5-351f" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -1415,7 +1415,7 @@
         <constraint id="bdcb-a6be-7483-e7dc" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="450"/>
+        <cost name="pts" typeId="points" value="430"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="5a0d-eec6-b648-7c0e" hidden="false" import="true" targetId="7d0c-6e58-e410-3fc5" type="selectionEntryGroup"/>
@@ -1546,7 +1546,7 @@ Once all of the standard bearers in the target unit have been slain, subtract 5 
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability if the friendly **Ushoran** is in combat with the friendly general. Pick the enemy general to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability if the friendly **Ushoran** is in combat with the enemy general. Pick the enemy general to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Your opponent must decide whether the target will accept or refuse Ushoran&apos;s challenge.
 ***Accept:*** For the rest of the turn, when the friendly **Ushoran** and the target are picked to use a **^^Fight^^** ability, all of their attacks must target each other.
 ***Refuse:*** The target has **^^Strike-last^^** for the rest of the turn.</characteristic>
@@ -1602,7 +1602,7 @@ Once all of the standard bearers in the target unit have been slain, subtract 5 
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Knights^^** unit that has been destroyed to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 6&quot; of a battlefield edge and more than 9&quot; from all enemy units.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within friendly territory, wholly within 6&quot; of a battlefield edge and more than 9&quot; from all enemy units.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1634,6 +1634,7 @@ Once all of the standard bearers in the target unit have been slain, subtract 5 
       <entryLinks>
         <entryLink name="Artefacts of Power" id="2dfb-5455-8fdb-5b8c" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="34fd-6045-aece-6943" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="5da9-2e09-1758-1cb6" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="af7c-467e-9b88-751a" type="set" value="-1">

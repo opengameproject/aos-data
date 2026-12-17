@@ -1243,8 +1243,7 @@
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy **^^Hero^^** to be the **nemesis** for the rest of the battle. You can pick an enemy unit in reserve.</characteristic>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">• If the enemy nemesis is destroyed by the **^^Hero^^** with this trait, give 1 grudge mark to each friendly **^^Fyrd of Fyrepeak^^** unit on the battlefield after removing the destroyed unit.
-• If this **^^Hero^^** is within 12&quot; of the enemy nemesis when it is destroyed without having destroyed it themselves, give 1 grudge mark to each visible friendly **^^Fyrd of Fyrepeak^^** unit wholly within 12&quot; of them after removing the destroyed unit.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If the enemy nemesis is destroyed by this unit, after removing the destroyed unit from play, give each friendly **^^Fyrd of Fyrepeak^^** unit on the battlefield 1 **grudge mark**. If this unit is within 12&quot; of the enemy nemesis when it is destroyed but it did not destroy the enemy **nemesis**, after removing the destroyed unit from play, give each visible friendly **^^Fyrd of Fyrepeak^^** unit wholly within 12&quot; of this unit.1 **grudge mark**.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
@@ -1260,6 +1259,9 @@
         <constraint id="c360-27a3-e895-dff5" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="0570-534d-bcf6-843b" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="8e76-d755-66a7-60bc" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="c360-27a3-e895-dff5" type="set" value="-1">
           <conditions>

@@ -127,7 +127,7 @@
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit has not already **engineered the outcome** this battle round, instead of making a casting roll, unbinding roll, banishment roll, hit roll, wound roll, or save roll for a visible friendly **^^Disciples of Tzeentch^^** unit wholly within 12&quot; of this unit, this unit can **engineer the outcome**.
-If the roll would have been a D6 roll, you can use a value of 6 for the roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified.</characteristic>
+If the roll would have been a D6 roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified.</characteristic>
           </characteristics>
         </profile>
         <profile name="Mastery of Magic" id="3190-ba6f-d691-6ee7" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -264,7 +264,7 @@ In addition, if a friendly **^^Disciples of Tzeentch Wizard^^** wholly within 12
           <characteristics>
             <characteristic name="Timing" typeId="736-6e3a-d0b5-a1b0">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Cost" typeId="a49e-3082-e2a6-e802">1</characteristic>
-            <characteristic name="Declare" typeId="b77f-7548-840e-c086">Pick a friendly non-**^^Hero^^** non-**^^Unique Disciples of Tzeentch Daemon^^** unit that has been destroyed to be the target.</characteristic>
+            <characteristic name="Declare" typeId="b77f-7548-840e-c086">Pick a friendly non-**^^Hero Disciples of Tzeentch Daemon^^** unit that has been destroyed to be the target.</characteristic>
             <characteristic name="Effect" typeId="2111-3ca8-61dd-a5f0">Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12&quot; of this unit and more than 9&quot; from all enemy units.</characteristic>
             <characteristic name="Keywords" typeId="445d-f443-5448-e7ce"/>
           </characteristics>
@@ -965,7 +965,7 @@ While a friendly **Idolarc** is next to an enemy unit, subtract 1&quot; from tha
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Shooting Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 2 visible **Flamers of Tzeentch** units wholly within 12&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 2 visible friendly **Flamers of Tzeentch** units wholly within 12&quot; of this unit to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to wound rolls for the targets&apos; shooting attacks for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1448,7 +1448,7 @@ This unit can be affected by this ability multiple times and the effects are cum
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Thaumaturgic Hunger" id="265b-b879-3cf-7839" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Thaumaturge Hunger" id="265b-b879-3cf-7839" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
@@ -1662,13 +1662,13 @@ This unit can be affected by this ability multiple times and the effects are cum
         </profile>
         <profile name="Masters of the Silver Towers" id="65d7-7943-73eb-eff1" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
             <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot end a charge move within 1/2&quot; of a friendly **Argent Shard** that is wholly within 12&quot; of this unit and was set up on the battlefield in the same turn.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Any number of friendly **Argent Shards** can use the &apos;Sorcerous Duplication&apos; ability in the same phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="Arcane Imprisonment" id="bfd6-8c94-ffde-524c" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
@@ -1809,13 +1809,13 @@ This unit can be affected by this ability multiple times and the effects are cum
         </profile>
         <profile name="Masters of the Silver Towers" id="52ed-0540-9465-91c0" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
             <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot end a charge move within 1/2&quot; of a friendly **Argent Shard** that is wholly within 12&quot; of this unit and was set up on the battlefield in the same turn.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Any number of friendly **Argent Shards** can use the &apos;Sorcerous Duplication&apos; ability in the same phase.</characteristic>
           </characteristics>
         </profile>
         <profile name="All Belongs to Tzeentch" id="156c-f17a-1a1d-eaea" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -1919,7 +1919,7 @@ This unit can be affected by this ability multiple times and the effects are cum
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **^^Arcanite^^** unit wholly within 12&quot; of this unit to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, for the rest of the turn, the target can use **^^Charge^^** abilities even if it used a **^^Run^^** ability in the same turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, until the start of your next turn, the target can use **^^Charge^^** abilities even if it used a **^^Run^^** ability in the same turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1932,8 +1932,8 @@ This unit can be affected by this ability multiple times and the effects are cum
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6&quot; of the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target&apos;s melee weapons have the **Companion** ability for the rest of the turn.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy **^^Monster^^** or **^^Cavalry^^** unit within 6&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target&apos;s melee weapons have the **Companion** weapon ability for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -2138,7 +2138,7 @@ If the spell is unbound, add 1 to casting rolls for this unit for the rest of th
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Reaction: You declared a **^^Spell^^** ability for a **^^Wizard^^** within 30&quot; of this unit and the casting roll equalled or exceeded the spell&apos;s casting value and that spell has not been unbound</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Make an unbinding roll of 2D6. If the roll exceeds the casting value, the spell is unbound and its effect is not resolved.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved.
 If the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Unbind^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -3025,7 +3025,7 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
             <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
           </characteristics>
         </profile>
-        <profile name="Compendium of Darkness" id="199-21e8-f95c-535f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Compendium of Dark Knowledge" id="199-21e8-f95c-535f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -3184,6 +3184,7 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
         <categoryLink name="DISCIPLES OF TZEENTCH" id="39d8-e5a8-0cd0-124c" hidden="false" primary="false" targetId="d64d-ec64-3cf-cc4"/>
         <categoryLink name="DAEMON" id="1657-ef56-09b0-a1cc" hidden="false" primary="false" targetId="dc0b-e417-51f4-10f0"/>
         <categoryLink name="WIZARD (1)" id="db66-8ae6-257e-a1cf" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
+        <categoryLink name="WARD (6+)" id="93d6-8053-463d-0aba" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <constraints>
         <constraint id="4d59-2121-a333-2e98" field="selections" scope="roster" shared="true" type="max" value="1"/>
@@ -3292,7 +3293,6 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
     <selectionEntry name="Fluxmaster, Herald of Tzeentch on Disc" id="6cc5-f54c-2ca6-78cf" hidden="false" import="true" publicationId="9dee-a6b2-4b42-bfee" type="unit">
       <categoryLinks>
         <categoryLink name="HERO" id="181e-e775-ef6c-3e5e" hidden="false" primary="true" targetId="6e72-1656-d554-528a"/>
-        <categoryLink name="UNIQUE" id="4b96-2030-c828-3a89" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
         <categoryLink name="CHAOS" id="7942-7d0a-c205-4fdc" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
         <categoryLink name="Legends" id="92a7-8807-457f-e0b0" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
         <categoryLink name="WIZARD (1)" id="ddde-86d3-bf2d-ebb3" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
@@ -3539,7 +3539,7 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
       <profiles>
         <profile name="Eyes of the Nine" id="ce73-5327-539b-3a4c" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">6&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">2</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">5+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
@@ -3870,15 +3870,18 @@ Then, if this unit charged this turn, inflict D3 mortal damage on each enemy **^
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Keeper of the Pandaemonium" id="eacf-6ed8-4f05-6617" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Keeper of the Pandaemonium" id="eacf-6ed8-4f05-6617" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Purple</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Rallying</attribute>
-            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Rallying</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">You can return D3 slain models to this unit.</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Any Turn</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">You can return D3 slain models to this unit.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
       </profiles>

@@ -1532,7 +1532,7 @@
           </constraints>
           <rules>
             <rule name="Base Size" id="1114-2988-b729-28b5" hidden="true">
-              <description>190x92mm</description>
+              <description>120x92mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -2544,6 +2544,7 @@ Cover, Unstable**</description>
         <categoryLink name="CHAMPION" id="2847-e3bc-ab56-61ba" hidden="false" primary="false" targetId="f679-3bcb-d664-9ac3"/>
         <categoryLink name="BEASTS OF CHAOS" id="bf36-5b73-54bb-b2bb" hidden="false" primary="false" targetId="e902-e0b8-b5ea-d527"/>
         <categoryLink name="BRAYHERD" id="c73b-5c87-521c-6246" hidden="false" primary="false" targetId="bf15-f13d-cca6-29d8"/>
+        <categoryLink name="CHAOS" id="e349-1ab9-5e08-eba1" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
       </categoryLinks>
       <constraints>
         <constraint id="d865-78dd-0b96-adfd" field="selections" scope="roster" shared="true" type="max" value="1"/>

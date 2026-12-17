@@ -3809,7 +3809,7 @@ If this unit is contesting an objective you control that is not within friendly 
           </attributes>
           <characteristics>
             <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">9&quot;</characteristic>
-            <characteristic name="Health" typeId="d1b9-3068-515-131e">7</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
             <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">5+</characteristic>
             <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
           </characteristics>
@@ -5314,7 +5314,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
       <profiles>
         <profile name="Horns of Hashut" id="72c9-a4b9-6132-95ef" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">6&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">1</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
@@ -5798,7 +5798,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
                   </characteristics>
@@ -5881,7 +5881,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
                   </characteristics>
@@ -6007,7 +6007,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
                   </characteristics>
@@ -6110,7 +6110,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Anti-**^^Infantry^^** (+1 Rend)</characteristic>
                   </characteristics>
@@ -6232,7 +6232,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Anti-**^^Hero^^** (+1 Rend)</characteristic>
                   </characteristics>
@@ -6321,9 +6321,9 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
           </modifiers>
           <rules>
             <rule name="Base Size" id="80b2-19cf-05ed-a9a3" hidden="true">
-              <description>3/13 32mm (Champion)
+              <description>1/13 32mm (Champion)
 2/13 28.5mm
-5/13 25mm</description>
+7/13 25mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -6745,6 +6745,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
         <categoryLink name="UNDIVIDED" id="6438-2947-fc2c-b987" hidden="false" primary="false" targetId="9ff6-420e-8f6d-f6dd"/>
         <categoryLink name="DARKOATH" id="15f3-98d3-f325-2b88" hidden="false" primary="false" targetId="56-43e3-895c-2c26"/>
         <categoryLink name="SLAVES TO DARKNESS" id="d979-fe03-a571-a87f" hidden="false" primary="false" targetId="94d9-cc36-9083-1bea"/>
+        <categoryLink name="CHAOS" id="da51-98d4-1437-6e8d" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
       </categoryLinks>
       <constraints>
         <constraint id="64de-1bde-3222-4cb4" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
@@ -6774,16 +6775,7 @@ Add 1 to the Attacks characteristic of this unit&apos;s Rune-etched Weapons wh
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">
-If this unit is contesting an objective you control that is not within friendly territory, this unit has **^^Ward (5+)^^** for the rest of the battle.              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
-                    <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is contesting an objective you control that is wholly within enemy territory, this unit has **^^Ward (5+)^^** for the rest of the battle.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -7307,7 +7299,7 @@ This unit has **^^Ward (5+)^^** while it is contesting an objective you control.
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
-                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7353,7 +7345,7 @@ This unit has **^^Ward (5+)^^** while it is contesting an objective you control.
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
-                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7384,7 +7376,7 @@ This unit has **^^Ward (5+)^^** while it is contesting an objective you control.
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
-                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7415,7 +7407,7 @@ This unit has **^^Ward (5+)^^** while it is contesting an objective you control.
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
-                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

@@ -447,7 +447,7 @@
         <categoryLink name="CRONESEER&apos;S PARIAHS" id="53dc-b3d-1c2-978" hidden="false" primary="false" targetId="b5ae-3746-e5a6-7010"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="39a2-9ffb-ea79-8e0a" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -704,7 +704,7 @@
     </entryLink>
     <entryLink name="Sisters of Slaughter" id="76b1-231a-25dc-a4cf" hidden="false" import="true" targetId="0683-943c-7667-2b67" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="0999-30e8-a0c3-1f5a" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -748,7 +748,7 @@
     </entryLink>
     <entryLink name="Blood Hags" id="a193-d84d-d7b5-495a" hidden="false" import="true" targetId="d65a-2556-6d7f-ad62" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="b851-9d8f-0332-f165" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -972,6 +972,7 @@ While a friendly  **Slaughter Queen on Cauldron of Blood** or **Hag Queen on Ca
       <entryLinks>
         <entryLink name="Artefacts of Power" id="cfc1-7758-700d-5a2b" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="c0d9-a606-4fc8-3ea2" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="e773-2765-fbf0-ba2d" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="c08f-075e-b3dc-a2fc" type="set" value="-1">

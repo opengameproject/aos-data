@@ -75,7 +75,7 @@
   <entryLinks>
     <entryLink name="Warstomper Mega-Gargant" id="d1bb-dfda-17e7-3252" hidden="false" import="true" targetId="5201-4045-7632-5a40" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="390"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="17a8-f669-e8fc-4269" hidden="false" import="true" targetId="f9fd-74a0-3624-d68" type="selectionEntryGroup"/>
@@ -139,7 +139,7 @@
     </entryLink>
     <entryLink name="Beast-smasher Mega-Gargant" id="5db3-6f5c-461f-e685" hidden="false" import="true" targetId="4a1b-3873-aa68-6d28" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="340"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="885c-f0b9-bf40-7c6e" hidden="false" import="true" targetId="f9fd-74a0-3624-d68" type="selectionEntryGroup"/>
@@ -203,7 +203,7 @@
     </entryLink>
     <entryLink name="Gatebreaker Mega-Gargant" id="f7a8-24c0-ab46-7b33" hidden="false" import="true" targetId="7e9e-7d9f-d3ab-d143" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="2d38-ca99-c16f-81c8" hidden="false" import="true" targetId="f9fd-74a0-3624-d68" type="selectionEntryGroup"/>
@@ -267,7 +267,7 @@
     </entryLink>
     <entryLink name="Gatebreaker Mega-Gargant (Scourge of Aqshy)" id="3002-79d3-4e14-81d2" hidden="false" import="true" targetId="87c2-9b68-f753-4b5c" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="ba34-6795-5700-d497" hidden="false" import="true" targetId="f9fd-74a0-3624-d68" type="selectionEntryGroup"/>
@@ -331,7 +331,7 @@
     </entryLink>
     <entryLink name="King Brodd" id="8ebd-1be0-110-25d0" hidden="false" import="true" targetId="e2fb-7f41-171f-9418" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="430"/>
+        <cost name="pts" typeId="points" value="390"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="eeb6-1a67-d6b4-d649" hidden="false" import="true" targetId="4050-c9ec-780e-5dd6" type="selectionEntryGroup"/>
@@ -415,7 +415,7 @@
     </entryLink>
     <entryLink name="Kraken-eater Mega-Gargant" id="32c3-4546-10aa-6006" hidden="false" import="true" targetId="8eda-91ee-7eaa-877a" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="370"/>
+        <cost name="pts" typeId="points" value="340"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="e5e4-539d-a8ec-d708" hidden="false" import="true" targetId="f9fd-74a0-3624-d68" type="selectionEntryGroup"/>
@@ -484,7 +484,7 @@
     </entryLink>
     <entryLink name="Mancrusher Gargant" id="266a-faa1-d955-fb24" hidden="false" import="true" targetId="2e41-3174-d7a3-cded" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="3b07-9bc8-2dfe-eba7" hidden="false" import="true" targetId="ab13-cdc6-8e89-defd" type="selectionEntryGroup"/>
@@ -507,7 +507,7 @@
     </entryLink>
     <entryLink name="Mancrusher Gargant (Scourge of Aqshy)" id="e074-e05d-7ef1-1bcd" hidden="false" import="true" targetId="101d-650a-0429-db5c" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="62e6-3fa7-b85c-6e9e" hidden="false" import="true" targetId="ab13-cdc6-8e89-defd" type="selectionEntryGroup"/>
@@ -530,7 +530,7 @@
     </entryLink>
     <entryLink name="Ma Maegran, Chooser of the Mighty" id="8365-5e62-ee83-77b6" hidden="false" import="true" targetId="76d5-8ec5-a7ae-f2ad" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="370"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="f7b5-f2eb-c4cf-d48c" hidden="false" import="true" targetId="4050-c9ec-780e-5dd6" type="selectionEntryGroup"/>
@@ -613,7 +613,7 @@
     </entryLink>
     <entryLink name="Boss-stompers" id="5240-0918-f72e-7405" hidden="false" import="true" targetId="6c99-2bd0-d6d3-1f75" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="370"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="e433-500a-a0b0-5310" hidden="false" import="true" targetId="ab13-cdc6-8e89-defd" type="selectionEntryGroup"/>
@@ -635,7 +635,7 @@
     </entryLink>
     <entryLink name="Rock-hurlers" id="c111-e238-7e8f-8b1d" hidden="false" import="true" targetId="6668-edb8-b4d6-0ef3" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="4f67-fc83-69e7-e77d" hidden="false" import="true" targetId="ab13-cdc6-8e89-defd" type="selectionEntryGroup"/>
@@ -840,7 +840,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Big^^** or **^^Little^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • The target is **building momentum** for the rest of the turn.
 • If the target is within 3&quot; of a battlefield edge, remove it from the battlefield and set it up in reserve **beyond the horizon**.
@@ -858,7 +858,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Charge Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Big^^** or **^^Little^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • If the target is **building momentum**, it is no longer **building momentum** and is **getting ready** for the rest of the turn instead.
 • For the rest of the turn, each time the target makes a pile-in move, add 3&quot; to the distance it can move.</characteristic>
@@ -866,7 +866,7 @@
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Wrathful Rampaging" id="800f-8fa4-8f5b-3bf1" hidden="false" publicationId="b765-4747-cddc-385e" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Wrathful Rampage" id="800f-8fa4-8f5b-3bf1" hidden="false" publicationId="b765-4747-cddc-385e" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -875,7 +875,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Sons of Behemat^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • If the target is **^^Little^^** and is **getting ready**, it is no longer **getting ready** and has **^^Strike-First^^** for the rest of the turn instead.
 • If the target is **^^Big^^** and is **getting ready**, it is no longer **getting ready**. Instead, either it has **^^Strike-First^^** for the rest of the turn or it is **prepping the big one** for the rest of the turn.</characteristic>
@@ -906,7 +906,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Your Turn</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Big^^** or **^^Little^^** units to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.
 • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.
 • If the target is **prepping the big one**, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer **prepping the big one**. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
@@ -1151,6 +1151,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="6776-2338-2904-2bf9" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="1425-ae78-bc9a-42cf" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="b26d-d07f-8d7a-2f04" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="1423-3cc1-5626-7a31" type="set" value="-1">
@@ -1327,14 +1328,13 @@
     </selectionEntryGroup>
     <selectionEntryGroup name="Realm-shaking Rampages" id="8108-0727-27d6-589b" hidden="false">
       <constraints>
-        <constraint id="96b9-33d9-f523-ce98" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="2589-4fa5-d871-235d" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
       <selectionEntryGroups>
         <selectionEntryGroup name="Realm-shaking Rampages" id="bd92-7246-51a4-b33f" hidden="false">
           <rules>
             <rule name="Enhancement Restrictions" id="2f53-ceae-d7d1-abb7" hidden="true">
-              <description>Non-**^^Unique^^** **^^Big^^** units only. A unit can only have 1 Realm-shaking Rampage, but, unless specified otherwise, a unit can use multiple **^^Rampage^^** abilities in the same turn.</description>
+              <description>Non-**^^Unique^^** **^^Big^^** units only. A unit can only have 1 Realm-shaking Rampage, but, unless specified otherwise, a unit can use multiple **^^Rampage^^** abilities in the same turn. Any number of units can be given a Realm-shaking Rampage.</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -1343,7 +1343,7 @@
                 <constraint id="317c-6adb-0360-5907" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -1389,7 +1389,7 @@ If the target is set up in combat:
                 <constraint id="cf2a-a532-3d7e-90a5" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -1430,7 +1430,7 @@ If the target is set up in combat:
                 <constraint id="454d-83a1-6579-53c3" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -1471,7 +1471,7 @@ If the target is set up in combat:
                 <constraint id="e15d-2dbb-4de6-34ac" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -1512,7 +1512,7 @@ If the target is set up in combat:
                 <constraint id="d200-a5df-bcf9-2d23" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -1555,7 +1555,7 @@ Remove the target from the battlefield and set it up again in combat with this u
                 <constraint id="674d-ffe6-77af-f08a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>

@@ -49,7 +49,7 @@
         <categoryLink name="MAGNATE&apos;S CREW" id="16ef-cbd5-e23b-5841" hidden="false" primary="false" targetId="f6a3-f0dc-a863-aba3"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="260"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="e7e8-0dbe-4e5f-e0f8" hidden="false" import="true" targetId="53af-b652-4f93-d0a3" type="selectionEntryGroup"/>
@@ -231,7 +231,7 @@
         <constraint id="3d89-6e9a-2229-0bc9" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="430"/>
+        <cost name="pts" typeId="points" value="440"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="c573-ab2d-f9d5-3257" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -294,7 +294,7 @@
         <constraint id="6509-057b-1e55-5f92" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="290"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="a259-85da-ad48-4307" hidden="false" import="true" targetId="fd4f-ac20-87e7-f06d" type="selectionEntryGroup"/>
@@ -742,7 +742,7 @@
         <constraint id="abe7-20d2-b9bb-791a" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="430"/>
+        <cost name="pts" typeId="points" value="440"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="fcfc-b12e-74c7-7e52" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -1065,6 +1065,7 @@ The target(s) cannot use **^^Charge^^** abilities for the rest of the turn.</cha
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b241-928b-f253-bb9e" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="e446-c9af-e603-1f88" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1f1f-b4a3-546c-e606" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="1988-b857-1ee8-3c88" type="set" value="-1">

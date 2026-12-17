@@ -291,7 +291,7 @@
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Protection Of The Everqueen" id="b3f2-fbf6-5483-7d40" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+        <profile name="Protection of the Everqueen" id="b3f2-fbf6-5483-7d40" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
           <attributes>
             <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
             <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Defensive</attribute>
@@ -304,7 +304,7 @@
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
           </characteristics>
         </profile>
-        <profile name="Hands Of The Everqueen" id="95a7-7f72-7aee-d38c" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Hand of the Everqueen" id="95a7-7f72-7aee-d38c" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -547,7 +547,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit in combat with this unit to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll, then you can remove this unit from the battlefield and set it up again on the battlefield within 1&quot; of the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll, then you can remove this unit from the battlefield and set it up again within 1&quot; of the target.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -639,7 +639,7 @@
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
-        <profile name="Wyldwood Revenants" id="dc61-1f39-51f9-52da" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Rousing Accompaniment" id="dc61-1f39-51f9-52da" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -1062,7 +1062,7 @@
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">5</characteristic>
           </characteristics>
         </profile>
-        <profile name="Eldest Of Elders" id="e098-e999-62c9-9fdb" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Eldest of Elders" id="e098-e999-62c9-9fdb" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -1087,7 +1087,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Sweeping Blows** is 3.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Awaken Slumbering Spirits" id="3cca-f963-57d-c0a8" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Awakening Slumbering Spirits" id="3cca-f963-57d-c0a8" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Rallying</attribute>
@@ -2061,7 +2061,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit while it is wholly within the **creeping overgrowth**.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Tanglethorn Thicket" id="f8bc-87ef-48a3-3228" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Tanglethorn Thickets" id="f8bc-87ef-48a3-3228" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -2405,7 +2405,7 @@
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
           </characteristics>
         </profile>
-        <profile name="Waypiper&apos;s Dance" id="cfe2-4d56-64ae-1b9a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Warriors of the Woods" id="cfe2-4d56-64ae-1b9a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
@@ -2714,7 +2714,7 @@
         <categoryLink name="SYLVANETH" id="8b3-6c6-2fec-2a22" hidden="false" primary="false" targetId="9190-23b-eab9-9904"/>
       </categoryLinks>
       <profiles>
-        <profile name="Budding Forest" id="3885-ae8f-a0ed-7b62" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Budding Forests" id="3885-ae8f-a0ed-7b62" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
@@ -3003,7 +3003,7 @@ Cover, Unstable, Obscuring**</description>
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">6&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">2</characteristic>
-            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">5+</characteristic>
+            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">6+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
           </characteristics>
         </profile>

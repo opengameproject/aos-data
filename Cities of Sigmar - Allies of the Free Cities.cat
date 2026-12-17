@@ -2460,7 +2460,7 @@
         <constraint id="5028-0533-302b-d119" field="selections" scope="parent" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="8463-dfb7-519d-bc6d" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -2575,7 +2575,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="265e-afa0-b336-1682" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="4ad9-fd8a-9631-6976" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -2685,7 +2685,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="6973-ff49-a455-40eb" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="37e3-6e23-5694-a415" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -2870,7 +2870,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="3118-555b-0d48-7eb4" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="420"/>
+        <cost name="pts" typeId="points" value="400"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="d89c-40e6-f881-ba75" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -2923,7 +2923,7 @@
         <categoryLink name="ALLIES OF THE FREE CITIES" id="5036-b443-c2ac-eac1" hidden="false" primary="false" targetId="1d86-e6a8-bb97-b2b9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="9ac1-18c1-9fe6-5d54" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -3181,6 +3181,7 @@
         <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
+        <entryLink name="Reinforced" id="2377-2513-f53e-420e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
         <entryLink name="Renown" id="507d-84e1-cddf-c719" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
         <entryLink name="Battle Wounds + Scars" id="0ee5-86d4-04c2-b510" hidden="false" import="true" targetId="372a-2b38-54b9-9488" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="6166-3fea-9d27-21ae" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
@@ -3233,6 +3234,7 @@
         <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
+        <entryLink name="Reinforced" id="c7b4-ee89-4bb5-4b22" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
         <entryLink name="Renown" id="fc6e-7daf-61b7-399f" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
         <entryLink name="Battle Wounds + Scars" id="3513-02f4-0b9c-b0c5" hidden="false" import="true" targetId="372a-2b38-54b9-9488" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="c88f-bcae-f3c9-fd24" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
@@ -3285,6 +3287,7 @@
         <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
+        <entryLink name="Reinforced" id="986f-07ae-07e7-4ec4" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
         <entryLink name="Renown" id="cfae-787f-e126-554b" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
         <entryLink name="Battle Wounds + Scars" id="176c-5c38-dd17-30c9" hidden="false" import="true" targetId="372a-2b38-54b9-9488" type="selectionEntryGroup"/>
         <entryLink name="Paths" id="9ae1-2df9-4398-7701" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
@@ -3339,11 +3342,6 @@
         <entryLink name="Paths" id="6d51-8277-9bfb-f95f" hidden="false" import="true" targetId="1ee3-939f-a7dc-72e4" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
-        <modifier field="points" type="multiply" value="2">
-          <conditions>
-            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
         <modifier field="hidden" type="set" value="true">
           <conditionGroups>
             <conditionGroup type="and">
@@ -3637,7 +3635,7 @@ The unit using this ability and the targets:
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit is **under orders**, each time a shooting attack made by this unit scores a critical hit, subtract 1&quot; from the target unit&apos;s Move characteristic until the start of your next turn (this effect is cumulative). This ability cannot reduce the target unit&apos;s unmodified Move characteristic below half its starting value.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit is **under orders**, each time a shooting attack made by this unit scores a critical hit, subtract 1&quot; from the target unit&apos;s Move characteristic until the start of your next turn (this effect is cumulative). This ability cannot reduce the target unit&apos;s Move characteristic below half its starting value.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -3735,7 +3733,7 @@ The unit using this ability and the targets:
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
           </characteristics>
         </profile>
-        <profile name="Allies Drothmasters" id="6001-d560-3da4-70d4" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Allied Drothmasters" id="6001-d560-3da4-70d4" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
@@ -4146,6 +4144,7 @@ Subtract 2 from the Damage characteristic of the target&apos;s **Companion** me
       <entryLinks>
         <entryLink name="Artefacts of Power" id="18d0-d5cf-3488-3a32" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="369c-bfb3-a2ab-61f1" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c706-d1d2-4f15-0e85" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="7ea6-f5bd-a2d4-fa65" type="set" value="-1">

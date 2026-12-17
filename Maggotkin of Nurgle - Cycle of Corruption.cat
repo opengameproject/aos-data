@@ -125,7 +125,7 @@
         <constraint id="3506-e174-e886-68d3" field="selections" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="4425-7fad-6daf-1046" hidden="false" import="true" targetId="a45f-bae4-1a8b-9d8d" type="selectionEntryGroup"/>
@@ -175,7 +175,7 @@
         <categoryLink name="CYCLE OF CORRUPTION" id="4faf-d485-b73b-5811" hidden="false" primary="false" targetId="bb0d-ce53-6e33-9053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="91d5-8291-7658-a6e2" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -237,7 +237,7 @@
         <categoryLink name="CYCLE OF CORRUPTION" id="5f8e-82ef-4622-28fd" hidden="false" primary="false" targetId="bb0d-ce53-6e33-9053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="005a-b31c-e2f2-cd53" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -496,7 +496,7 @@
         <categoryLink name="CYCLE OF CORRUPTION" id="1490-4398-b27f-2f6c" hidden="false" primary="false" targetId="bb0d-ce53-6e33-9053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="5ba5-3580-72d6-83e7" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -562,7 +562,7 @@
         <categoryLink name="CYCLE OF CORRUPTION" id="66d9-24ce-33bc-d4aa" hidden="false" primary="false" targetId="bb0d-ce53-6e33-9053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="190"/>
+        <cost name="pts" typeId="points" value="180"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="22cb-e361-bfc8-ae80" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -924,7 +924,7 @@
         <categoryLink name="CYCLE OF CORRUPTION" id="8742-baeb-13d7-49c4" hidden="false" primary="false" targetId="bb0d-ce53-6e33-9053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="170"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="ba65-d866-ccaa-6fab" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -974,7 +974,7 @@
         <categoryLink name="CYCLE OF CORRUPTION" id="c040-b895-437d-fa61" hidden="false" primary="false" targetId="bb0d-ce53-6e33-9053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="bac1-89d6-ddb7-109e" hidden="false" import="true" targetId="4a77-e450-35b2-2c22" type="selectionEntryGroup"/>
@@ -1233,7 +1233,7 @@
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Start of Battle Round</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability at the start of each battle round.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If it is the first battle round, roll a dice to determine which **^^Cycle^^** ability is ripe for the rest of the battle round.
-**1** &apos;Unnatural Fecundity&apos;
+**1** &apos;Unnatural Vitality&apos;
 **2** &apos;Fecund Vigour&apos;
 **3** &apos;Burgeoning Filth&apos;
 **4** &apos;Plague of Misery&apos;
@@ -1341,6 +1341,7 @@ If there are no friendly **Feculent Gnarlmaws** on the battlefield, you can set 
       </constraints>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="5871-a121-8332-3703" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="192c-5719-6f58-ecf4" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="b886-dd3f-049b-8e01" type="set" value="-1">

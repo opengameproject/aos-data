@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Khazalite Holds - Throng of Valankrom" id="e616-dbba-d91e-7af4" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="106" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Khazalite Holds - Valankrom&apos;s War Throng" id="e616-dbba-d91e-7af4" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="106" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Khazalite Holds - Library" id="9f96-2c13-7053-9586" targetId="da58-25c5-27a7-6dc9" type="catalogue"/>
     <catalogueLink name="❖ Lores" id="1a3d-8cf1-9740-bd04" importRootEntries="true" targetId="0a11-cd61-2a4e-8e04" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
-    <categoryEntry name="THRONG OF VALANKROM" id="3ecb-cc02-7242-59b8" hidden="false"/>
+    <categoryEntry name="VALANKROM&apos;S WAR THRONG" id="3ecb-cc02-7242-59b8" hidden="false"/>
     <categoryEntry name="Grimnir&apos;s Chosen" id="9afd-c824-933c-298c" hidden="false">
       <constraints>
         <constraint id="7141-33fc-4def-cfa4" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="0"/>
@@ -95,14 +95,14 @@
     </categoryEntry>
   </categoryEntries>
   <entryLinks>
-    <entryLink name="Battle Traits: Throng of Valankrom" id="bb59-e54f-4f88-a41a" hidden="false" import="true" targetId="9383-85ef-0a75-0138" type="selectionEntry">
+    <entryLink name="Battle Traits: Valankrom&apos;s War Throng" id="bb59-e54f-4f88-a41a" hidden="false" import="true" targetId="9383-85ef-0a75-0138" type="selectionEntry">
       <constraints>
         <constraint id="b526-3eac-ce1b-46ef" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
     </entryLink>
     <entryLink name="Valayan Guardians with Runic Halberds" id="1c85-5fbe-4ae9-5e3e" hidden="false" import="true" targetId="9bbf-f4bd-f7ea-56a0" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="f2f0-e23c-4236-21d6" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="f2f0-e23c-4236-21d6" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="110"/>
@@ -130,7 +130,7 @@
     </entryLink>
     <entryLink name="Valayan Guardians with Rune Axes and Shields" id="17a4-db4a-cbce-d480" hidden="false" import="true" targetId="059e-492c-a1c8-d283" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="d867-a9c0-9fad-f02a" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="d867-a9c0-9fad-f02a" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="110"/>
@@ -158,7 +158,7 @@
     </entryLink>
     <entryLink name="Clanshields" id="7176-5c67-fa47-fcc3" hidden="false" import="true" targetId="e2f7-d41a-cd04-d364" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="4f0b-6215-be4a-2aa9" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="4f0b-6215-be4a-2aa9" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="110"/>
@@ -186,7 +186,7 @@
     </entryLink>
     <entryLink name="Gholems of Gazul" id="e2c2-66bd-87e2-491d" hidden="false" import="true" targetId="9d0c-d57a-0e91-fb2a" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="f190-4dcb-7e21-cf06" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="f190-4dcb-7e21-cf06" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="210"/>
@@ -214,7 +214,7 @@
     </entryLink>
     <entryLink name="Gholems of Valaya" id="27a1-0064-beb2-7b6a" hidden="false" import="true" targetId="a6bf-109c-18c1-2f68" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="74ea-b20f-9b33-33c4" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="74ea-b20f-9b33-33c4" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="200"/>
@@ -242,7 +242,7 @@
     </entryLink>
     <entryLink name="Stonebreaker Mortar" id="140a-f5a0-592e-03be" hidden="false" import="true" targetId="8c87-3c4d-de63-fb6c" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="4651-3040-59fe-c59b" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="4651-3040-59fe-c59b" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="140"/>
@@ -262,7 +262,7 @@
     </entryLink>
     <entryLink name="Oathkeeper Cannon" id="d686-fc4a-70cf-c6fc" hidden="false" import="true" targetId="90b6-9ffd-4370-06d5" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="ebda-9a0d-55f2-3a8c" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="ebda-9a0d-55f2-3a8c" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="150"/>
@@ -282,7 +282,7 @@
     </entryLink>
     <entryLink name="Clangunners with Thrundok Rifles" id="1d0f-cc85-b794-6142" hidden="false" import="true" targetId="077c-ec00-c83a-d41c" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="403c-7e9a-307a-7036" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="403c-7e9a-307a-7036" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="140"/>
@@ -310,7 +310,7 @@
     </entryLink>
     <entryLink name="Clangunners with Thrundrin Shotcannons" id="997f-1bd0-6132-e2cd" hidden="false" import="true" targetId="c4eb-5a95-ea8f-de6a" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="b537-0635-85e1-6c4d" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="b537-0635-85e1-6c4d" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="130"/>
@@ -338,7 +338,7 @@
     </entryLink>
     <entryLink name="Thrynn" id="b69d-f0d8-5d01-0571" hidden="false" import="true" targetId="c45f-e777-5f39-2af4" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="1e53-21dc-1b55-97b0" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="1e53-21dc-1b55-97b0" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="120"/>
@@ -398,7 +398,7 @@
     </entryLink>
     <entryLink name="Runewright" id="eddd-f65f-3e17-5625" hidden="false" import="true" targetId="ba62-39fb-f819-420e" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="dd2b-9f9d-d182-5be1" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="dd2b-9f9d-d182-5be1" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="110"/>
@@ -458,7 +458,7 @@
     </entryLink>
     <entryLink name="Hjulda Drakkblud" id="79d6-7f60-0e6b-55b8" hidden="false" import="true" targetId="fa40-e01d-4189-3db3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="4c88-8939-6635-4e0c" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="4c88-8939-6635-4e0c" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="140"/>
@@ -518,7 +518,7 @@
     </entryLink>
     <entryLink name="Thrynn on War Throne" id="7a80-61fb-2502-4acd" hidden="false" import="true" targetId="a9e8-f885-cc0c-cb3a" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="fa29-03b7-d023-4737" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="fa29-03b7-d023-4737" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="340"/>
@@ -565,7 +565,7 @@
     </entryLink>
     <entryLink name="High Kyng Valankrom" id="39e0-463f-d933-165f" hidden="false" import="true" targetId="f7d6-d17e-fa39-e5b3" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="THRONG OF VALANKROM" id="4377-25e2-901e-5b3e" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="4377-25e2-901e-5b3e" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
       </categoryLinks>
       <constraints>
         <constraint id="4739-5d21-7f2f-ee04" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
@@ -654,7 +654,7 @@
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>
-    <selectionEntry name="Battle Traits: Throng of Valankrom" id="9383-85ef-0a75-0138" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Battle Traits: Valankrom&apos;s War Throng" id="9383-85ef-0a75-0138" hidden="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="8417-c0c7-0738-d0ca" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>
@@ -667,15 +667,15 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Deployment Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **^^Gholem^^** unit within 3&quot; of your **High Kyng Valankrom** to be the venerated sentinels.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **^^Gholem^^** unit within 3&quot; of the friendly **High Kyng Valankrom** to be the venerated sentinels.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the battle:
-• While the friendly venerated sentinels are within the combat range of your **High Kyng Valankrom**, both units have **^^Ward (5+)^^**.
-• Add 1 to hit rolls for attacks made by the friendly venerated sentinels that target an enemy unit in combat with your **High Kyng Valankrom**.</characteristic>
+• While the friendly venerated sentinels are within the friendly **High Kyng Valankrom&apos;s** combat range both those units have **^^Ward (5+)^^**.
+• Add 1 to hit rolls for the friendly venerated sentinels attacks that target an enemy unit in combat with the friendly **High Kyng Valankrom**.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="High Kyng&apos;s Grudgebearer" id="2897-5727-2046-6198" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Grudgebearing High Kyng" id="2897-5727-2046-6198" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -683,13 +683,13 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to D3 visible enemy units visible to your **High Kyng Valankrom** to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to D3 enemy units that are visible to the friendly **High Kyng Valankrom** to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target is a **wrongdoer** for the rest of the battle.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Make Them Pay for Their Affronts" id="7aea-aea7-a988-4130" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Hold Them to Account for Their Misdeeds" id="7aea-aea7-a988-4130" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -697,13 +697,13 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy unit within 12&quot; of your **High Kyng Valankrom** to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit within 12&quot; of and visible to the friendly **High Kyng Valankrom** to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target is a **wrongdoer** for the rest of the battle.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="The Gall of It!" id="0956-77e1-f5cc-924c" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="The Audacity!" id="0956-77e1-f5cc-924c" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -711,13 +711,13 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Any Turn</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick each enemy unit that used an ability that inflicted any damage points on your **High Kyng Valankrom** this turn to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick each enemy unit that used an ability that inflicted any damage on the friendly **High Kyng Valankrom** this turn to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target is a **wrongdoer** for the rest of the battle.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Never Forget Their Perfidy" id="204d-92e1-b8e2-9ee2" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Remember Their Perfidy" id="204d-92e1-b8e2-9ee2" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
@@ -725,7 +725,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **^^Throng of Valankrom^^** units count as having 1 grudge mark while they are in combat with an enemy **wrongdoer** unit.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **^^Valankrom&apos;s War Throng^^** units are treated as having 1 grudge mark while they are in combat with an enemy **wrongdoer**</characteristic>
           </characteristics>
         </profile>
         <profile name="Dreng Tromm!" id="14a9-b26a-dd1e-611a" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -736,10 +736,10 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If your **High Kyng Valankrom** has been destroyed, add 1 to the Attacks characteristic of melee weapons used by friendly **^^Throng of Valankrom^^** units for the rest of the battle.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If the friendly **High Kyng Valankrom** has been destroyed, add 1 to the Attacks characteristic of friendly **^^Valankrom&apos;s War Throng^^** units melee weapons for the rest of the battle.</characteristic>
           </characteristics>
         </profile>
-        <profile name="The Hour of Judgement" id="16f9-5db8-b339-7d97" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Time for a Reckoning" id="16f9-5db8-b339-7d97" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Blue</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Shooting</attribute>
@@ -747,8 +747,8 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Your Shooting Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Throng of Valankrom^^** unit to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the phase, the target counts as having 1 grudge mark, but it can only pick enemy **wrongdoer** units as the targets of its shooting attacks.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Valankrom&apos;s War Throng^^** unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the phase, the target is treated as having 1 grudge mark, but can only pick enemy **wrongdoer** units to be the targets of its shooting attacks.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -770,19 +770,19 @@
         </modifier>
       </modifiers>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Heroic Traits: Throng of Valankrom" id="f40b-99b9-d1c8-2e40" hidden="false" publicationId="f98d-040f-7b3e-eaf1">
+        <selectionEntryGroup name="Heroic Traits: Valankrom&apos;s War Throng" id="f40b-99b9-d1c8-2e40" hidden="false" publicationId="f98d-040f-7b3e-eaf1">
           <rules>
             <rule name="Enhancement Restrictions" id="c9b9-a643-c58a-8584" hidden="true">
               <description>**^^Hero^^** only</description>
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="Fearless and Honour-bound" id="19e2-00ba-9d48-3412" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Honour-Bound and Fearless" id="19e2-00ba-9d48-3412" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="e940-7408-e64d-ea49" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Fearless and Honour-bound" id="048e-577c-225a-4e7d" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Honour-Bound and Fearless" id="048e-577c-225a-4e7d" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
                   <attributes>
                     <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
                     <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
@@ -790,7 +790,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to charge rolls for friendly **^^Throng of Valankrom^^** units while they are wholly within 12&quot; of and visible to this unit.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to charge rolls for friendly **^^Valankrom&apos;s War Throng^^** units while they are wholly within 12&quot; of and visible to this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -804,6 +804,9 @@
         <constraint id="96c6-ef68-d909-f20e" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="ac64-ee73-bb82-0aee" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="c296-baa0-42cd-06e3" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="96c6-ef68-d909-f20e" type="set" value="-1">
           <conditions>
@@ -812,7 +815,7 @@
         </modifier>
       </modifiers>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Artefacts of Power: Throng of Valankrom" id="c475-5c83-cf0b-bf45" hidden="false" publicationId="f98d-040f-7b3e-eaf1">
+        <selectionEntryGroup name="Artefacts of Power: Valankrom&apos;s War Throng" id="c475-5c83-cf0b-bf45" hidden="false" publicationId="f98d-040f-7b3e-eaf1">
           <rules>
             <rule name="Enhancement Restrictions" id="545c-c8c3-0a61-0df7" hidden="true">
               <description>**^^Hero^^** only</description>
@@ -849,12 +852,12 @@
         <constraint id="ed1a-1c30-8e70-b617" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
       <selectionEntries>
-        <selectionEntry name="Throng of Valankrom Spell Lore" id="da9a-6d1d-89b2-278f" defaultAmount="1" hidden="false" import="true" publicationId="f98d-040f-7b3e-eaf1" type="upgrade">
+        <selectionEntry name="Valankrom&apos;s War Throng Spell Lore" id="da9a-6d1d-89b2-278f" defaultAmount="1" hidden="false" import="true" publicationId="f98d-040f-7b3e-eaf1" type="upgrade">
           <constraints>
             <constraint id="c500-8188-b25f-27a4" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Throng of Valankrom Spell Lore" id="1047-cdbc-20e1-73e5" hidden="false" import="true" targetId="9917-2690-731c-7210" type="selectionEntryGroup"/>
+            <entryLink name="Valankrom&apos;s War Throng Spell Lore" id="1047-cdbc-20e1-73e5" hidden="false" import="true" targetId="9917-2690-731c-7210" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>

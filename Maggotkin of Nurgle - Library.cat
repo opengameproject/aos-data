@@ -706,7 +706,7 @@ If you picked an enemy unit to be the target, roll a dice. If the roll equals or
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Charge Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is not in combat, pick the closest enemy unit to it to be the target. If 2 or more enemy units are tied to be the closest, you can pick which is the target. Then, make a charge roll of 2D6.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This unit can move a distance up to the value of the charge roll. During that move, this unit can move into combat and can pass through models in the target unit, but it must end that move within 1/2&quot; of the target. Then, inflict D3 mortal damage on the target. If it does so, this unit has charged.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This unit can move a distance up to the value of the charge roll. It can move through the combat ranges of enemy units and must end that move within 1/2&quot; of the target. Then, inflict D3 mortal damage on the target. If it does so, this unit has charged.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**, **^^Charge^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1114,7 +1114,7 @@ If you picked an enemy unit to be the target, roll a dice. If the roll equals or
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to the Rend characteristic of this unit&apos;s **Flyrider&apos;s Arsenal** for attacks that target enemy units contesting an objective.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to the Rend characteristic of this unit&apos;s **Flyrider&apos;s Arsenal** for attacks that target units contesting an objective.</characteristic>
           </characteristics>
         </profile>
         <profile name="Dispersed Formation" id="c4e4-c562-0d69-a419" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -1249,7 +1249,7 @@ If you picked an enemy unit to be the target, roll a dice. If the roll equals or
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Charge Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit charged this turn, roll a dice. On a 3+, pick an enemy unit within 1&quot; of it to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit charged this phase, roll a dice. On a 3+, pick a visible enemy unit within 1&quot; of it to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a number of dice equal to the number of models in the target unit. For each 5+, inflict 1 mortal damage on the target.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1644,8 +1644,8 @@ If you picked an enemy unit to be the target, roll a dice. If the roll equals or
           <characteristics>
             <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
             <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
-            <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a visible friendly unit wholly within 12&quot; of this unit to be the target, then make a casting roll of 2D6.</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn, other than the **Companion** ability, weapon abilities for attacks that target that friendly unit have no effect.</characteristic>
+            <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a visible friendly unit within 12&quot; of this unit to be the target, then make a casting roll of 2D6.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn, other than the **Companion** weapon ability, weapon abilities for attacks that target that friendly unit have no effect.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2"/>
           </characteristics>
         </profile>
@@ -2027,7 +2027,7 @@ If you picked an enemy unit to be the target, roll a dice. If the roll equals or
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit charged this turn, pick this unit and up to 2 friendly **Pusgoyle Blightlords** units wholly within 12&quot; of this unit to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to the Rend characteristic of the targets&apos; **Rot Fly&apos;s Mouthparts and Sting** melee weapons for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to the Rend characteristic of the targets&apos; **Rot Fly&apos;s Mouthparts and Sting** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -2230,8 +2230,8 @@ If you picked an enemy unit to be the target, roll a dice. If the roll equals or
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit that charged this turn and is in combat with this unit or with a friendly **Plague Drones** wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit that charged this turn and is in combat with this unit or with a friendly **Plague Drones** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll D3. On 2+, inflict an amount of mortal damage on the target equal to the roll.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -3947,7 +3947,7 @@ While an enemy unit is within 6&quot; of a **^^Polluted^^** terrain feature, eac
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove this unit from the battlefield and set it up again more than 9&quot; from all enemy units and wholly within 3&quot; of:
 • An objective or terrain feature that has a friendly **Pestilent Pollutant**, or
-• A **^^Polluted^^** terrain feature (see Gelgus Pust&apos;s &apos;Master Contaminator&apos; ability), or
+• A **^^Polluted^^** terrain feature (see Gelgus Pust&apos;s warscroll), or
 • An objective you control</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

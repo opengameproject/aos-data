@@ -159,7 +159,7 @@
         <categoryLink name="PIONEER" id="732c-5315-f0fb-f79c" hidden="false" primary="false" targetId="5bd1-c828-0657-2a56"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="80"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="a142-bf5a-b56c-93fc" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -842,6 +842,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="3c4d-f06c-a340-0a68" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="70bd-34ee-9c49-f562" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="65d6-cd04-d1a2-9df5" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="fc6f-8826-16ff-421a" type="set" value="-1">

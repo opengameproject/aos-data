@@ -50,7 +50,7 @@
             <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
             <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
             <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a visible enemy unit within 18&quot; of this unit to be the target, then make a casting roll of 2D6.</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">Until the start of your next turn, each time the target is picked to use a **^^Core^^** ability, roll a D3. as a reaction. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that **^^Core^^** ability.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
           </characteristics>
         </profile>
@@ -1142,7 +1142,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, add 1 to the Rend characteristic of the target&apos;s weapons until the start of your next turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1217,7 +1217,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from wound rolls for combat attacks made by enemy units while they are in combat with this unit.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Necrotic Impetus" id="846c-e117-b178-2ddf" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Necrotic Blast" id="846c-e117-b178-2ddf" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -1614,7 +1614,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Reaction: You declared a **^^Shoot^^** ability for this unit.</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">After that **^^Shoot^^** ability has been resolved, if all of this unit&apos;s attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if this unit is wholly within 12&quot; of a friendly **Mortisan Ossifector**, and add 1 to the roll if any other friendly **Mortek Crawler** units picked that enemy unit to be the target of all of their shooting attacks this turn. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">After that **^^Shoot^^** ability has been resolved, if all of this unit&apos;s attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if this unit is wholly within 12&quot; of a friendly **Mortisan Ossifector**, and add 1 to the roll if any other friendly **Mortek Crawlers** picked that enemy unit to be the target of all of their shooting attacks this turn. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1932,7 +1932,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **^^Ossiarch Bonereapers Wizard^^** wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, add 1 to casting rolls for the target for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -2078,7 +2078,7 @@ After a roll, if the target has 8 or more **necrotic withering points**, it is a
         <categoryLink name="FACTION TERRAIN" id="24ba-b3cc-621f-a843" primary="true" targetId="cdd6-ffa1-9b32-4cb8"/>
       </categoryLinks>
       <profiles>
-        <profile name="Deathly Aura" id="12b7-ab68-ac10-6ca3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Deadly Aura" id="12b7-ab68-ac10-6ca3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
@@ -2347,7 +2347,7 @@ Cover, Unstable**</description>
       <profiles>
         <profile name="Kainan&apos;s Reapers" id="a84e-ba98-4238-3de7" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">8&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">2</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
@@ -2375,7 +2375,7 @@ Cover, Unstable**</description>
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit&apos;s **Mir Kainan** is on the battlefield, this unit has **^^Wizard (1)^^**, **^^Relentless Discipline (2)^^** and can be picked as the target of the &apos;Immortal Elite&apos; ability as if it had the **^^Hero^^**
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit&apos;s **Mir Kainan** is on the battlefield, it has **^^Wizard (1)^^**, **^^Relentless Discipline (2)^^** and can be picked as the target of the &apos;Immortal Elite&apos; ability as if it had the **^^Hero^^**
 keyword.</characteristic>
           </characteristics>
         </profile>
@@ -3282,13 +3282,13 @@ If an ability would heal or return slain models to an enemy unit while any of th
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="Reaper&apos; Blades" id="1cc3-a89e-f88d-cb26" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Reaper&apos;s Blades" id="1cc3-a89e-f88d-cb26" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="5d2c-5d54-5b84-310a" field="selections" scope="parent" shared="true" type="min" value="1"/>
                 <constraint id="0406-dc42-f3e1-1e86" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Reaper&apos; Blades" id="f487-dc2c-08c1-58fa" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+                <profile name="Reaper&apos;s Blades" id="f487-dc2c-08c1-58fa" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">3</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
@@ -3410,13 +3410,13 @@ Remove this unit from the battlefield and set it up again within 1&quot; of the 
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="Reaper&apos; Blades" id="58e8-1905-4ab9-b321" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Reaper&apos;s Blades" id="58e8-1905-4ab9-b321" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="62ba-2787-f4d3-81b7" field="selections" scope="parent" shared="true" type="min" value="1"/>
                 <constraint id="efbd-08d0-5a5c-bdd9" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Reaper&apos; Blades" id="4a20-f116-cf12-3dd5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+                <profile name="Reaper&apos;s Blades" id="4a20-f116-cf12-3dd5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">3</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
@@ -3516,8 +3516,9 @@ Each time a visible enemy unit within 12&quot; of this unit is destroyed, roll 
           </constraints>
           <rules>
             <rule name="Base Size" id="0145-9891-98f2-dafd" hidden="true">
-              <description>3/5 32mm
-2/8 25mm</description>
+              <description>1/5 32mm
+2/5 28.5mm
+2/5 25mm</description>
             </rule>
           </rules>
           <selectionEntries>

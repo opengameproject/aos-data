@@ -719,7 +719,7 @@
         <constraint id="6a25-97a6-8bd8-2af0" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="250"/>
+        <cost name="pts" typeId="points" value="230"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="40b7-d17b-297b-a470" hidden="false" import="true" targetId="2c9a-a9ac-2c3e-6120" type="selectionEntryGroup"/>
@@ -1003,7 +1003,7 @@
     </entryLink>
     <entryLink name="Tuskboss on Maw-grunta" id="78d7-8f09-109b-b33e" hidden="false" import="true" targetId="3520-fc6a-d4fc-1c1f" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="270"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="cc85-81b6-846a-e6f1" hidden="false" import="true" targetId="d69e-de87-d713-aa20" type="selectionEntryGroup"/>
@@ -1269,7 +1269,7 @@
         <constraint id="c063-426f-759b-a9fd" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="be1e-15e9-766b-dc50" hidden="false" import="true" targetId="4f54-904a-d2f4-5695" type="selectionEntryGroup"/>
@@ -2670,7 +2670,7 @@
     </entryLink>
     <entryLink name="Snatchaboss on Sludgeraker Beast" id="dabc-85c6-3533-3ab4" hidden="false" import="true" targetId="60a9-d871-f253-146c" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="c460-a68d-0bf1-ac9f" hidden="false" import="true" targetId="d69e-de87-d713-aa20" type="selectionEntryGroup"/>
@@ -3544,6 +3544,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="9745-a06f-e590-a252" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="5a25-25b6-9904-bae6" flatten="true" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="8f11-21aa-a4e9-2de4" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="5d82-1287-4309-bb8f" type="set" value="-1">

@@ -231,7 +231,7 @@
     </entryLink>
     <entryLink name="Brokk Grungsson, Lord-Magnate of Barak-Nar" id="c39a-7785-e9ba-6b2" hidden="false" import="true" targetId="e071-391c-e920-ac59" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="260"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="47f7-b47d-719b-2418" hidden="false" import="true" targetId="bc80-e576-07c4-aac3" type="selectionEntryGroup"/>
@@ -505,7 +505,7 @@
     </entryLink>
     <entryLink name="Arkanaut Company" id="4380-6f1-9400-8062" hidden="false" import="true" targetId="a86c-b6ef-d754-bcb7" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="80"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="879c-f9ff-9b6f-accb" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -537,7 +537,7 @@
         <constraint id="9725-271b-dad6-0ed2" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="290"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="80c3-2d75-f52c-317d" hidden="false" import="true" targetId="89d2-c6e7-76d7-b21b" type="selectionEntryGroup"/>
@@ -645,7 +645,7 @@
         <constraint id="45d2-fbf7-e581-fa6d" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="430"/>
+        <cost name="pts" typeId="points" value="440"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="5b9e-5966-a4cd-6ac9" hidden="false" import="true" targetId="89d2-c6e7-76d7-b21b" type="selectionEntryGroup"/>
@@ -1578,6 +1578,7 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its m
       <entryLinks>
         <entryLink name="Artefacts of Power" id="f296-3cdf-4534-0a2b" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="2f2f-fb10-5713-6f0c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="288d-f39b-4c27-c110" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="75b3-a230-c39b-d8e2" type="set" value="-1">
@@ -1908,7 +1909,7 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its m
               </attributes>
               <characteristics>
                 <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **Grundstok Gunhaulers** can transport up to 2 friendly **^^Kharadron Overlords Infantry^^** units instead of 1 and with a combined model count of up to 6 instead of 5 (see Battle Traits).</characteristic>
+                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **Grundstok Gunhaulers** can transport up to 2 friendly **^^Kharadron Overlords Infantry^^** units instead of 1 and with a combined model count of up to 6 instead of 5 (see Kharadron Overlords Battle Traits).</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1945,9 +1946,9 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its m
                 <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Deployment Phase</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly non-**^^Unique Kharadron Overlords Hero^^** that does not have an artefact of power.</characteristic>
-                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Give that **^^Hero^^** 1 artefact of power from the &apos;Inventions of the Sky-ports&apos; or the &apos;Ingenious Innovations&apos;.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Deployment Phase</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly non-**^^Unique Kharadron Overlords Hero^^** that does not have an artefact of power.The target can be in reserve.</characteristic>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Give that **^^Hero^^** 1 artefact of power from the &apos;Inventions of the Sky-ports&apos; or the &apos;Ingenious Innovations&apos;.**Designer&apos;s Note:** *This artefact of power is given to the unit during the deployment phase, not during army composition.*</characteristic>
                 <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                 <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>

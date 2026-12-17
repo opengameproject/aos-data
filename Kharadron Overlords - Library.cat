@@ -2593,7 +2593,7 @@
                     <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">4+</characteristic>
                     <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">2</characteristic>
                     <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
-                    <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">-</characteristic>
+                    <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Shoot in Combat</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

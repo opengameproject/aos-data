@@ -792,7 +792,7 @@
         <categoryLink name="non-AELF" id="9ce5-d938-1e29-f021" hidden="false" primary="false" targetId="ea04-345e-bd3b-607c"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="90e6-d409-593d-6148" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -824,7 +824,7 @@
         <categoryLink name="non-AELF" id="4665-efab-c467-c7c6" hidden="false" primary="false" targetId="ea04-345e-bd3b-607c"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="67cb-16d0-b0e3-ea11" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -853,7 +853,7 @@
     </entryLink>
     <entryLink name="Witch Aelves" id="ca55-4603-aae7-9faa" hidden="false" import="true" targetId="f3b2-f764-110e-fbe5" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="24f6-f774-11b0-b23f" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1112,7 +1112,7 @@
     </entryLink>
     <entryLink name="Blood Hags" id="6ded-92cd-e86b-0ee0" hidden="false" import="true" targetId="d65a-2556-6d7f-ad62" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="9221-8841-f5d5-69fd" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1141,7 +1141,7 @@
     </entryLink>
     <entryLink name="Sisters of Slaughter" id="75d1-9354-2d36-49b2" hidden="false" import="true" targetId="0683-943c-7667-2b67" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="488e-db65-51f7-49cc" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1223,7 +1223,7 @@
     </entryLink>
     <entryLink name="Melusai Ironscale (Scourge of Aqshy)" id="88ec-930c-80e0-f6bd" hidden="false" import="true" targetId="1e3d-3078-af9f-43d8" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="9161-0eed-6386-5b45" hidden="false" import="true" targetId="9734-20e7-d9c1-322e" type="selectionEntryGroup"/>
@@ -1479,6 +1479,7 @@ Only one blood rite can be performed per unit destroyed.</characteristic>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="e846-c7ec-8b31-6b69" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="9154-bd02-7008-b732" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c06d-4195-54bd-e119" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f7e5-0547-d2b3-4017" type="set" value="-1">
@@ -1538,6 +1539,9 @@ Only one blood rite can be performed per unit destroyed.</characteristic>
               <constraints>
                 <constraint id="2852-b3db-a4fa-22b2" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
+              <costs>
+                <cost name="pts" typeId="points" value="20"/>
+              </costs>
               <profiles>
                 <profile name="Witchbrew" id="4966-071f-46db-2e0e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
@@ -1653,7 +1657,7 @@ Only one blood rite can be performed per unit destroyed.</characteristic>
             <constraint id="bf9d-9126-da69-6301" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="points" value="20"/>
+            <cost name="pts" typeId="points" value="30"/>
           </costs>
           <profiles>
             <profile name="The Breath of Khaine" id="0dbf-063e-65b5-3879" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -1716,7 +1720,7 @@ Only one blood rite can be performed per unit destroyed.</characteristic>
             <constraint id="9a1e-4c2e-f1b4-c147" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <costs>
-            <cost name="pts" typeId="points" value="10"/>
+            <cost name="pts" typeId="points" value="0"/>
           </costs>
           <profiles>
             <profile name="Final Frenzy" id="7791-117b-28d4-bc4a" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -1881,6 +1885,9 @@ Roll a dice. On a 1, inflict D3 mortal damage on this unit. On a 2+, if there 
               </profiles>
             </selectionEntry>
             <selectionEntry name="Loyal Unto Death" id="f212-a892-cb3d-3501" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="10"/>
+              </costs>
               <categoryLinks>
                 <categoryLink name="INFANTRY" id="2e1e-33e7-60a0-bec0" primary="false" targetId="75d6-6995-dfcc-3898"/>
               </categoryLinks>
@@ -1905,6 +1912,9 @@ Roll a dice. On a 1, inflict D3 mortal damage on this unit. On a 2+, if there 
               </profiles>
             </selectionEntry>
             <selectionEntry name="Honoured Among Sects" id="d6bf-cfa1-b439-9898" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="pts" typeId="points" value="10"/>
+              </costs>
               <categoryLinks>
                 <categoryLink name="INFANTRY" id="96d5-8796-921f-a822" primary="false" targetId="75d6-6995-dfcc-3898"/>
               </categoryLinks>

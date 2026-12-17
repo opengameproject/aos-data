@@ -1905,7 +1905,7 @@
         <categoryLink name="THRONGANKOR ALLIANCE" id="5927-2262-3f9e-bebd" hidden="false" primary="false" targetId="126d-ca9c-4f27-d28e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="260"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <modifierGroups>
         <modifierGroup type="and">
@@ -2173,7 +2173,7 @@
         <categoryLink name="THRONGANKOR ALLIANCE" id="7304-07ec-6d80-4f09" hidden="false" primary="false" targetId="126d-ca9c-4f27-d28e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="80"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="075a-862f-7ca5-2c75" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -2204,7 +2204,7 @@
         <constraint id="3a3b-4826-df75-0f9c" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="290"/>
       </costs>
       <modifierGroups>
         <modifierGroup type="and">
@@ -2309,7 +2309,7 @@
         <constraint id="7b2f-d0ca-c805-e870" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="430"/>
+        <cost name="pts" typeId="points" value="440"/>
       </costs>
       <modifierGroups>
         <modifierGroup type="and">
@@ -3234,6 +3234,9 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its mo
         <constraint id="78f4-9cbe-8ff7-5e5a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
         <constraint id="bbb7-1082-ffcc-3b60" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
       </constraints>
+      <entryLinks>
+        <entryLink name="Artefacts of Power" id="b1a9-a0a6-09ca-d9c4" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
+      </entryLinks>
       <modifiers>
         <modifier field="78f4-9cbe-8ff7-5e5a" type="set" value="-1">
           <conditions>

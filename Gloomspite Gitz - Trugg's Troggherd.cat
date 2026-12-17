@@ -111,7 +111,7 @@
         <categoryLink name="TRUGG&apos;S TROGGHERD" id="8471-a68a-8640-8acd" hidden="false" primary="false" targetId="d960-e20e-e995-7986"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="160"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="e50-ee6f-c75b-af46" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -173,7 +173,7 @@
         <categoryLink name="TRUGG&apos;S TROGGHERD" id="5c79-a14c-26e0-17e2" hidden="false" primary="false" targetId="d960-e20e-e995-7986"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="340"/>
+        <cost name="pts" typeId="points" value="320"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="62f8-760f-5255-699b" hidden="false" import="true" targetId="6cf2-b737-c12a-a5b9" type="selectionEntryGroup"/>
@@ -346,6 +346,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="0806-b137-ab27-8fee" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="2d8f-8626-4473-6e10" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="704f-2627-c909-ad92" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="3774-9117-dc92-3830" type="set" value="-1">

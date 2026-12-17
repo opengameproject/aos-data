@@ -2642,6 +2642,7 @@ Cover, Impassable**</description>
         <categoryLink name="DESTRUCTION" id="9179-af5b-ea4d-f0d7" hidden="false" primary="false" targetId="9057-5a29-dda5-3c28"/>
         <categoryLink name="OGOR" id="e071-f5f0-8a4b-790d" hidden="false" primary="false" targetId="ddcb-3c91-472f-c35a"/>
         <categoryLink name="OGOR MAWTRIBES" id="c0ed-1923-e8b0-712c" hidden="false" primary="false" targetId="743-1bd8-e3d-ced2"/>
+        <categoryLink name="UNIQUE" id="bb5e-f809-9777-4cf8" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
       </categoryLinks>
       <constraints>
         <constraint id="cef0-accc-07c4-e1a0" field="selections" scope="roster" shared="true" type="max" value="1"/>
@@ -3009,7 +3010,7 @@ Cover, Impassable**</description>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This unit&apos;s **Sabrefang**, **Gnoblars** and **Trap** are **Mantrapper accomplice** tokens. After setting up this unit on the battlefield for the first time, place all its tokens next to it.
 
-If an enemy unit is destroyed or removed from the battlefield while any of this unit&apos;s **Mantrapper accomplices** are next to it (see the &apos;Just a Little Closer...&apos; ability), remove that **Mantrapper accomplice** from the battlefield.</characteristic>
+If an enemy unit is destroyed or removed from the battlefield while any of this unit&apos;s **Mantrapper accomplices** are next to it remove those **Mantrapper accomplices** from the battlefield.</characteristic>
           </characteristics>
         </profile>
         <profile name="Just a Little Closer..." id="9700-5486-35bc-f5c9" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -4366,7 +4367,7 @@ Add 1 to casting rolls for visible friendly **^^Mawseekers Wizards^^** while the
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick this unit and up to 2 friendly **Frost Sabres** units in this unit&apos;s regiment if none of those units have been deployed.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick this unit and up to 2 friendly **Frost Sabres** units if those units have not been deployed.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Set up those units in reserve **outflanking the prey**. They have now been deployed.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Deploy^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -4994,7 +4995,7 @@ Add 1 to casting rolls for visible friendly **^^Mawseekers Wizards^^** while the
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18&quot; of it. After you have done so, this **Great Mawpot** is empty.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If the **Great Mawpot** is full, **Heal (D3)** each visible friendly unit wholly within 18&quot; of it. After you have done so, the **Great Mawpot** is empty.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

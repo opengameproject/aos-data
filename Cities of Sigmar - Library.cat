@@ -40,7 +40,7 @@
             <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Your Hero Phase</characteristic>
+            <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Once Per Turn (Army), Your Hero Phase</characteristic>
             <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">5</characteristic>
             <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Pick a friendly **^^Cities of Sigmar Duardin^^** unit wholly within 12&quot; of this unit to be the target, then make a chanting roll of D6.</characteristic>
             <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">If the chanting roll was 10+, you can pick another eligible unit to be a second target. Until the start of your next turn, add 1 to the Rend characteristic of each target&apos;s melee weapons.</characteristic>
@@ -403,7 +403,7 @@
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Sigmarite^^** unit wholly within 12&quot; of this unit and under orders to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is in combat, apply the effect below. Otherwise, roll a dice. On a 3+, apply the effect below.
 Add 5 to the target&apos;s control score until the start of your next turn.</characteristic>
@@ -586,7 +586,7 @@ Add 5 to the target&apos;s control score until the start of your next turn.</cha
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Charge Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit charged this turn, pick this unit and up to 2 non-**^^Hero Sigmarite Cavalry^^** units that charged this turn and are wholly within 12&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit charged this turn, pick this unit and up to 2 visible friendly non-**^^Hero Sigmarite Cavalry^^** units that charged this turn and are wholly within 12&quot; of this unit to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For each target:
 • Make a pile-in move.
 • Then, pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.</characteristic>
@@ -814,7 +814,7 @@ Add 5 to the target&apos;s control score until the start of your next turn.</cha
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is in combat, pick each visible friendly **^^Sigmarite^^** unit wholly within 12&quot; of it to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to hit rolls and wound rolls for the targets&apos; combat attacks for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -2630,7 +2630,7 @@ This unit and the friendly target can use the &apos;Charge&apos; ability even if
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared a **^^Fight^^** ability for this unit</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick a friendly **^^Cities of Sigmar Duardin^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit&apos;s combat range to be the target. The target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick a friendly non-**^^Hero Cities of Sigmar Duardin^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit&apos;s combat range to be the target. The target can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -3361,7 +3361,7 @@ This unit and the friendly target can use the &apos;Charge&apos; ability even if
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Your Movement Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit used a **^^Move^^** ability this phase, pick an enemy unit that does not have **^^Fly^^** and that this unit passed across this turn to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
@@ -4474,7 +4474,7 @@ next turn:
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon&apos;s Claws** is 4.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon&apos;s Jaws Claws** is 4.</characteristic>
           </characteristics>
         </profile>
         <profile name="Indiscriminate Slaughter" id="5ef-778e-b78-43b5" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -4780,7 +4780,7 @@ next turn:
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, add 1 to the Attacks characteristic of this unit&apos;s **Drakespawn&apos;s Ferocious Jaws** while it is in combat with any enemy units that had any damage points allocated to them this phase or that had any models slain this phase.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the phase, add 1 to the Attacks characteristic of this unit&apos;s **Drakespawn&apos;s Ferocious Jaws** while it is in combat with any enemy units that had any damage points allocated to them this phase or that had any models slain this phase.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -4920,7 +4920,7 @@ next turn:
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **^^Cities of Sigmar Aelf^^** unit wholly within 6&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Cities of Sigmar Aelf^^** unit wholly within 6&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to casting rolls for this unit for the rest of the turn. Then, roll a dice. On a 4+, 1 model in the target unit is slain.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -5565,7 +5565,7 @@ next turn:
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick this unit if it is **in the shadows**.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Set up this unit anywhere on the battlefield more than 6&quot; from the enemy **mark** and more than 9&quot; from all other enemy units. Then, set up the **Callis and Toll** unit **in the shadows** wholly within 6&quot; of this unit, more than 6&quot; from the enemy **mark** and more than 9&quot; from all other enemy units.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Set up this unit on the battlefield more than 6&quot; from the enemy **mark** and more than 9&quot; from all other enemy units. Then, set up the friendly **Callis and Toll** unit **in the shadows** wholly within 6&quot; of this unit, more than 6&quot; from the enemy **mark** and more than 9&quot; from all other enemy units.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -5578,7 +5578,7 @@ next turn:
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While a friendly **Callis and Toll** unit is wholly within this unit&apos;s combat range, both this unit and that friendly unit have **^^Ward (5+)^^**.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While a friendly **Callis and Toll** unit is within this unit&apos;s combat range, both this unit and that friendly unit have **^^Ward (5+)^^**.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -5686,7 +5686,7 @@ next turn:
           </modifiers>
           <rules>
             <rule name="Base Size" id="69c9-fb68-92b4-c5fd" hidden="true">
-              <description>25mm</description>
+              <description>28.5mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -5730,8 +5730,8 @@ next turn:
           <rules>
             <rule name="Base Size" id="8ae4-50e4-1d4e-3f7b" hidden="true">
               <description>1/11 40mm
-3/11 28.5mm
-2/11 25mm</description>
+3/11 32mm
+2/11 28.5mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -6977,7 +6977,7 @@ next turn:
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">D3</characteristic>
-                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+                    <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Auto-wound)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7087,7 +7087,7 @@ next turn:
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
-                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">D3</characteristic>
+                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">2</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
                   </characteristics>
                 </profile>
@@ -7118,18 +7118,15 @@ next turn:
             <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
           </characteristics>
         </profile>
-        <profile name="Unnatural Edge" id="be7e-1a47-ad08-d3f4" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Spiritual Locus" id="be7e-1a47-ad08-d3f4" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
-            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
-            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
-            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this **^^Manifestation^^** charged this turn, pick an enemy unit in combat with it to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, ignore positive modifiers to save rolls for the target for the rest of the turn.</characteristic>
-            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
-            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a friendly **Jacobus Vyne** uses a **^^Spell^^** or **^^Shoot^^** ability, you can measure range and visibility from this **^^Manifestation^^** instead of from that friendly unit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -7361,7 +7358,7 @@ next turn:
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">2+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
-                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">D3</characteristic>
+                    <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">2</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (2 Hits)</characteristic>
                   </characteristics>
                 </profile>
@@ -7453,7 +7450,7 @@ Cover, Impassable**</description>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 other visible friendly **^^Sigmarite^^** units in combat with any enemy units that are in combat with this unit to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target can use **^^Shoot^^** and/or **^^Charge^^** abilitie even if it used a **^^Retreat^^** ability this turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target can use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Retreat^^** ability in the same turn. In addition, no mortal damage is inflicted on the targets by **^^Retreat^^** abilities for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -8455,7 +8452,7 @@ While this unit is within the combat range of a friendly **^^Sigmarite Infantry^
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Immediately after resolving this unit&apos;s &apos;Full Power!&apos; ability, you must roll a number of dice equal to the number of **heat tokens** this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit&apos;s **heat tokens**.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Immediately after resolving this unit&apos;s &apos;Full Charge!&apos; ability, you must roll a number of dice equal to the number of **heat tokens** this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit&apos;s **heat tokens**.</characteristic>
           </characteristics>
         </profile>
         <profile name="All Aboard!" id="a24a-0a0a-4abf-6c6b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -8633,7 +8630,7 @@ While this unit is within the combat range of a friendly **^^Sigmarite Infantry^
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is **under orders**, roll a dice. On a 3+, pick 1 of the following effects.
 ***Nullshot*:** Subtract 1 from ward rolls for damage points inflicted by attacks made with this unit&apos;s **Godbreaker Cannon** this phase.
 ***Heavy Shot*:** Add 1 to the Rend characteristic of this unit&apos;s **Godbreaker Cannon** this phase.
-***Grapeshot*:** After that **^^Shoot^^** ability has been resolve, if all of the attacks made with this unit&apos;s **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit&apos;s combat range.</characteristic>
+***Grapeshot*:** After that **^^Shoot^^** ability has been resolved, if all of the attacks made with this unit&apos;s **Godbreaker Cannon** targeted the same enemy unit, inflict D3 mortal damage on each other enemy unit within that enemy unit&apos;s combat range.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -12094,7 +12091,7 @@ Until the start of your next turn, add 1 to casting rolls for friendly **^^Citie
                         <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                       </attributes>
                       <characteristics>
-                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any HeroPhase</characteristic>
+                        <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Hero Phase</characteristic>
                         <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
                         <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, ward rolls cannot be made for damage points inflicted on enemy units by this unit&apos;s attacks.</characteristic>
                         <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>

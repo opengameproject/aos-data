@@ -44,7 +44,7 @@
     </entryLink>
     <entryLink name="Charnel Throne" id="5079-3b62-4db7-edee" hidden="false" import="true" targetId="766f-2e05-b46a-4aa" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="10"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <modifiers>
         <modifier field="points" type="set" value="0">

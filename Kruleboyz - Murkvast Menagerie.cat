@@ -94,7 +94,7 @@
         <categoryLink name="Restrict General" id="5b7b-6201-cdab-0793" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="5c46-c30d-df9a-3ace" hidden="false" import="true" targetId="5646-716f-fd3b-fffe" type="selectionEntryGroup"/>
@@ -890,6 +890,7 @@ After this ability has been resolved, this unit cannot use any other **^^Rampage
       <entryLinks>
         <entryLink name="Artefacts of Power" id="0a64-1ae5-dd7e-fd6d" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="de01-f17c-5741-7362" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2853-8bdb-ee10-f489" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="178f-84ab-8e25-e79b" type="set" value="-1">

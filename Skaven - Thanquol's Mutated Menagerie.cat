@@ -178,7 +178,7 @@
         <categoryLink name="MUTATED MENAGERIE" id="7099-9f60-65a4-0cce" hidden="false" primary="false" targetId="420f-2e14-2ae1-222c"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="f13d-5207-7b10-0bb2" hidden="false" import="true" targetId="3c9e-96df-fcd3-acc5" type="selectionEntryGroup"/>
@@ -437,6 +437,7 @@ After this ability has been resolved, this unit cannot use any other **^^Rampage
       <entryLinks>
         <entryLink name="Artefacts of Power" id="0cf3-c7dc-ba4e-e894" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="3956-de0f-4cf1-6305" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="89e2-29f3-8632-d40b" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="d536-99f6-25bf-009c" type="set" value="-1">

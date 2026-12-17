@@ -830,7 +830,7 @@
         <categoryLink name="1+ Slann Starmaster" id="6c78-8f74-a68b-a5a1" hidden="false" primary="false" targetId="704e-f976-b04e-d5dd"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="230"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="9aab-df07-a63d-d037" hidden="false" import="true" targetId="f219-c9af-2c1f-d72a" type="selectionEntryGroup"/>
@@ -988,6 +988,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="3e83-b144-9e3f-53f1" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="c33c-9b5a-845b-61a4" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="6ff2-5652-f380-1e9f" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="3175-74e3-3a0e-6c3b" type="set" value="-1">

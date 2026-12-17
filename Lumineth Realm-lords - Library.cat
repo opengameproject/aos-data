@@ -251,9 +251,9 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick whether Ellania leads or Ellathor leads.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If Ellania leads, until the start of your next turn, add 1 to this unit&apos;s power level and it has **^^Ward (4+)^^**. 
-If Ellathor leads, until the start of your next turn, add the current battle round number to the Damage characteristic of **Altairi**.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick whether Ellania will take the lead or Ellathor will take the lead.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If Ellania takes the lead, until the start of your next turn, add 1 to this unit&apos;s power level and it has **^^Ward (4+)^^**. 
+If Ellathor takes the lead, until the start of your next turn, add the current battle round number to the Damage characteristic of **Altairi**.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1268,7 +1268,7 @@ If Ellathor leads, until the start of your next turn, add the current battle r
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Your Movement Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 visible friendly **^^Hurakan^^** units wholly within 12&quot; of this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 friendly **^^Hurakan^^** unit wholly within 12&quot; of this unit to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, each target can use a **^^Run^^** ability and still use **^^Shoot^^** and/or **^^Charge^^** abilities later in the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1519,7 +1519,7 @@ If Ellathor leads, until the start of your next turn, add the current battle r
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ignore negative modifiers to hit rolls and wound rolls for this unit&apos;s attacks.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ignore negative modifiers to hit rolls and wound rolls for this unit&apos;s combat attacks.</characteristic>
           </characteristics>
         </profile>
         <profile name="Valorous Intervention" id="ad4-642e-e6f1-aa39" hidden="false" typeId="55ac-f837-dded-5872" typeName="Ability (Command)">
@@ -1638,7 +1638,7 @@ If Ellathor leads, until the start of your next turn, add the current battle r
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Alarith Stoneguard** unit wholly within 12&quot; of this unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly **Alarith Stoneguard** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn:
 • Add 1 to the Rend characteristic of the target&apos;s melee weapons.
 • The target cannot make pile-in moves.</characteristic>
@@ -1911,7 +1911,7 @@ In addition, this unit can use **^^Spell^^** abilities from the Lore of Hysh, th
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You cannot use this ability in the first battle round.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Depict a rune of your choice on your **battle scripture**.
 **Designer&apos;s Note:** *This allows you to have that rune depicted earlier in the **battle scripture** for the purposes of other abilities. Do not resolve the effect of the &apos;Depict Rune&apos; ability as part of this ability.
-There is a smaller diamond in the battle scripture diamond in the Rules Reference where you can record this extra rune.*</characteristic>
+</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -2389,7 +2389,7 @@ There is a smaller diamond in the battle scripture diamond in the Rules Referenc
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 visible enemy units within 6&quot; of this unit this unit to be the targets.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 visible enemy units within 6&quot; of this unit to be the targets.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll and subtract 1 from wound rolls for the target&apos;s attacks for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -2694,7 +2694,7 @@ There is a smaller diamond in the battle scripture diamond in the Rules Referenc
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3 for each enemy unit within 6&quot; of this **^^Manifestation^^**. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has **^^Strike-last^^** for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3 for each enemy unit within 6&quot; of this **^^Manifestation^^**. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has **^^Strike-last^^** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

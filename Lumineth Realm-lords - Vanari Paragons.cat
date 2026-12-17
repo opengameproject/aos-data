@@ -300,7 +300,7 @@
         <categoryLink name="VANARI PARAGONS" id="a074-0ada-768a-7e9d" hidden="false" primary="false" targetId="b420-5ced-1234-236d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="e96c-77cf-946a-d67d" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -331,7 +331,7 @@
         <categoryLink name="VANARI PARAGONS" id="29fc-20f7-3c6a-b2e8" hidden="false" primary="false" targetId="b420-5ced-1234-236d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="0804-c29b-d9f2-ba07" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -428,7 +428,7 @@
         <categoryLink name="VANARI PARAGONS" id="7c9a-89ce-eca9-41b7" hidden="false" primary="false" targetId="b420-5ced-1234-236d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="20cb-b407-bd09-7c03" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -681,6 +681,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="1a53-f86b-9b20-8a1c" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="3b8a-a5f7-839e-f494" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="9104-d0d4-fe95-ba5b" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="47d0-ba54-9d52-bffb" type="set" value="-1">
@@ -710,7 +711,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
-                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lumineth Realm-lords^^** unit to be the target.</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lumineth Realm-lords^^** unit wholly within 12&quot; of this unit to be the target.</characteristic>
                     <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 2&quot; to the target&apos;s Move characteristic for the rest of the turn.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

@@ -170,7 +170,7 @@
         <categoryLink name="ROVING MAW" id="8349-7d26-b82a-bc3f" hidden="false" primary="false" targetId="91f7-e480-de1d-fb6a"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="210"/>
+        <cost name="pts" typeId="points" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="ed4c-9ce4-63bd-33cd" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -328,7 +328,7 @@
     <entryLink name="Battle Traits: The Roving Maw" id="55d5-303c-34ab-969d" hidden="false" import="true" targetId="5917-becd-a7c9-7d43" type="selectionEntry"/>
     <entryLink name="Gorger Mawpack" id="9cdc-56f1-dedf-afe7" hidden="false" import="true" targetId="8d6b-1912-d60a-5163" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="240"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="bd94-069b-9b46-f08a" hidden="false" import="true" targetId="01ae-fb0e-a054-b5f9" type="selectionEntryGroup"/>
@@ -350,7 +350,7 @@
     </entryLink>
     <entryLink name="Ironguts" id="0a71-7cbc-ee6b-2be7" hidden="false" import="true" targetId="7ea4-f81b-b7cc-b16e" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="306e-0598-15c4-1a1e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -411,7 +411,7 @@
         <categoryLink name="ROVING MAW" id="3f41-75fc-1522-94c9" hidden="false" primary="false" targetId="91f7-e480-de1d-fb6a"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="6150-d7fb-f39f-7abf" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -483,7 +483,7 @@
         <categoryLink name="ROVING MAW" id="a002-ee6e-a005-8138" hidden="false" primary="false" targetId="91f7-e480-de1d-fb6a"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="8a7f-21ba-737a-844e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -504,7 +504,7 @@
         <categoryLink name="ROVING MAW" id="9c27-cd04-5482-35e2" hidden="false" primary="false" targetId="91f7-e480-de1d-fb6a"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="220"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="b708-449e-0b80-e5c6" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -656,7 +656,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a model is slain by a friendly **Mawpit**&apos;s &apos;Throat of Ghur&apos; ability, you gain 1 **tasty morsel**.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a model is slain by a friendly **Mawpit**&apos;s &apos;Hungry Sinkhole&apos; ability, you gain 1 **tasty morsel**.</characteristic>
           </characteristics>
         </profile>
         <profile name="Trampling Charge" id="82af-ccca-55ab-39ff" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -685,6 +685,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="5fe3-4bac-c91a-8771" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="9cef-7f3c-5757-47bd" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="e779-877c-ab92-053e" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="ad12-394c-989b-4516" type="set" value="-1">
@@ -761,7 +762,7 @@
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Start of Battle Round</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is a Head Butcher, gain 1 **tasty morsel**.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is within 1&quot; of a friendly **Mawpit**, gain 1 **tasty morsel**.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>

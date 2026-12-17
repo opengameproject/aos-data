@@ -292,7 +292,7 @@
         <categoryLink name="DECADENT HOST" id="3ebc-3753-9764-01d5" hidden="false" primary="false" targetId="ad41-09e2-315f-626f"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="240"/>
+        <cost name="pts" typeId="points" value="230"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="28b0-1718-4f54-cb85" hidden="false" import="true" targetId="4f3a-d66e-c12c-f1b1" type="selectionEntryGroup"/>
@@ -458,7 +458,7 @@
         <constraint id="4e91-0ff0-5bd4-3e33" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="c877-f8d8-ba15-8cfe" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -551,7 +551,7 @@
         <categoryLink name="DECADENT HOST" id="18f6-bef1-b734-5a30" hidden="false" primary="false" targetId="ad41-09e2-315f-626f"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="99fb-455d-3419-897b" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -582,7 +582,7 @@
         <categoryLink name="DECADENT HOST" id="a114-fbf1-e88e-0795" hidden="false" primary="false" targetId="ad41-09e2-315f-626f"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="996c-7701-74b7-0452" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -613,7 +613,7 @@
         <categoryLink name="DECADENT HOST" id="9cc2-482d-7c87-c6fb" hidden="false" primary="false" targetId="ad41-09e2-315f-626f"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="170"/>
+        <cost name="pts" typeId="points" value="160"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="1dd8-27ac-eb4f-1407" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -872,7 +872,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick the friendly **Sigvald** to use this ability then pick a visible unit (friendly or enemy) within 3&quot; of him to be the target</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Indlict D3 mortal damage on the target. For each model slain by this ability this turn, add 2 to the Attacks characteristic of the friendly **Sigvald**&apos;s melee weapons for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Inflict D3 mortal damage on the target. For each model slain by this ability this turn, add 2 to the Attacks characteristic of the friendly **Sigvald**&apos;s melee weapons for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -959,6 +959,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="238e-7cce-c14a-b29c" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="72a9-10a7-fcc0-b9ef" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="73d9-530f-8b9b-e57e" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="4378-1724-818c-72b7" type="set" value="-1">

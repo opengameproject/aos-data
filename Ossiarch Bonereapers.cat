@@ -523,7 +523,7 @@
     </entryLink>
     <entryLink name="Katakros, Mortarch of the Necropolis" id="4587-ae29-90ef-4bbb" hidden="false" import="true" targetId="9294-b53c-e996-198c" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="450"/>
+        <cost name="pts" typeId="points" value="420"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="bab2-a253-e105-b1d3" collapsible="false" hidden="false" import="true" targetId="6fa6-ec1d-cf81-982d" type="selectionEntryGroup"/>
@@ -1125,7 +1125,7 @@
     </entryLink>
     <entryLink name="Liege-Kavalos on War Chariot" id="e6df-ec72-ecd3-2f9e" collapsible="false" hidden="false" import="true" targetId="81d0-9a4a-fb83-8626" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="6fc1-309a-fbc8-b09b" hidden="false" import="true" targetId="e875-609a-cd77-31e3" type="selectionEntryGroup"/>
@@ -1266,7 +1266,7 @@
     </entryLink>
     <entryLink name="Kavalos War Chariot" id="dd98-bd56-5896-0dca" hidden="false" import="true" targetId="322d-d9f2-cdc6-64e6" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="c78f-982d-6de0-4b51" hidden="false" import="true" targetId="70cc-ca33-377e-3078" type="selectionEntryGroup"/>
@@ -1323,7 +1323,7 @@
     </entryLink>
     <entryLink name="Mortis Reapers (Scourge of Aqshy)" id="cc86-92ca-623b-074c" hidden="false" import="true" targetId="9f12-c9b8-4399-838f" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="d538-75a9-9415-e707" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1504,7 +1504,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Start of Battle Round</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability if there are any **^^Ossiarch Bonereapers Heroes^^** on the battlefield. Pick a friendly **^^Ossiarch Bonereapers Hero^^** to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability if there are any friendly **^^Ossiarch Bonereapers Heroes^^** on the battlefield. Pick a friendly **^^Ossiarch Bonereapers Hero^^** to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">You gain a number of **relentless discipline** points equal to the number after the target&apos;s **^^Relentless Discipline^^** keyword. At the end of the battle round, any unspent **relentless discipline** points are lost.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -1592,6 +1592,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b3a3-d8a6-5ec1-b7be" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="6986-8c24-72f5-d7fa" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="59be-ea21-a3ca-e678" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="9a1c-d3d2-cd6d-ad20" type="set" value="-1">
@@ -1694,12 +1695,12 @@
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="Shard of the Necris" id="3753-e848-a8c2-1ae3" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Shard of Necris" id="3753-e848-a8c2-1ae3" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="35b4-b695-d698-93a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Shard of the Necris" id="5343-c059-de41-f307" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Shard of Necris" id="5343-c059-de41-f307" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
                   <attributes>
                     <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
                     <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
@@ -2214,7 +2215,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to charge rolls for this unit.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">You can re-roll charge rolls for this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -2251,7 +2252,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this unit uses a **^^Relentless Discipline^^** ability, roll a dice as a reaction. On a 5+, subtract 1 from the number of **relentless discipline points** that must be spent to use that ability.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The first time each battle round this unit uses a **^^Relentless Discipline^^** ability, no **relentless discipline points** are spent.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
