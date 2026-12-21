@@ -149,7 +149,7 @@
         <categoryLink name="LANCE OF OSSIA" id="50fc-741b-95a1-90bf" hidden="false" primary="false" targetId="d2c3-05dd-85ed-a61f"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="6156-0caa-e69d-d556" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -221,7 +221,7 @@
         <categoryLink name="LANCE OF OSSIA" id="ce7e-47ce-f997-4d17" hidden="false" primary="false" targetId="d2c3-05dd-85ed-a61f"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="4f78-d357-684e-afd0" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -339,7 +339,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 2&quot; to that unit&apos;s Move characteristic for the rest of the phase.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 2&quot; to the target&apos;s Move characteristic for the rest of the phase.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -377,8 +377,8 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Charge Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. That unit&apos;s melee weapons, including **Companion** weapons, have **Crit (2 Hits)** for the rest of the turn.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that charged this turn and that has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. The target&apos;s melee weapons, including **Companion** weapons, have **Crit (2 Hits)** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -392,7 +392,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that charged this turn and has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 1 to the Rend characteristic of that unit&apos;s weapons, including **Companion** weapons, for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 1 to the Rend characteristic of the target&apos;s weapons, including **Companion** weapons, for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -427,6 +427,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="371d-577a-d5d4-192d" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="13c4-b970-f128-d431" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="834a-a30f-e270-cf60" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="a6f6-9b0f-2e73-2524" type="set" value="-1">

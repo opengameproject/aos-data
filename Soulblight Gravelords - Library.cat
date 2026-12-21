@@ -1490,7 +1490,7 @@ More than 1 effect can apply to a unit at the same time; however, each effect c
         <profile name="Gorslav the Gravekeeper" id="e856-7f53-d9d3-75e5" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
-            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">4</characteristic>
+            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">6</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">6+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
@@ -1695,7 +1695,7 @@ More than 1 effect can apply to a unit at the same time; however, each effect c
       <profiles>
         <profile name="Watch Captain Halgrim" id="cefa-461a-f4c3-e470" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">6&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">4&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">5</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
@@ -1735,7 +1735,7 @@ More than 1 effect can apply to a unit at the same time; however, each effect c
           </constraints>
           <rules>
             <rule name="Base Size" id="74fb-6cf3-271a-bf98" hidden="true">
-              <description>40mm</description>
+              <description>32mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -1747,7 +1747,7 @@ More than 1 effect can apply to a unit at the same time; however, each effect c
               <profiles>
                 <profile name="Cursed Halberd and Sabre" id="69ff-ccd1-38f8-e63d" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
-                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">5</characteristic>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">4</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
@@ -2725,9 +2725,9 @@ Then, the target can move up to **X**&quot;, where **X** is your **fury level**.
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit in combat with this unit&apos;s **Curseblood** to be the target.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 4+, the target has **^^Strike-Last^^** for the rest of the turn.</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit in combat with this unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. Add 1 to the roll for each **Curseblood** in this unit. On a 4+, the target has **^^Strike-last^^** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

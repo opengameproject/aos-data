@@ -16,7 +16,7 @@
         <categoryLink name="STOMPER TRIBE" id="96be-17ea-d5e0-1f33" hidden="false" primary="false" targetId="a9bb-a3bc-6a8e-49b1"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="16ae-f164-ba7b-c5c6" hidden="false" import="true" targetId="6110-248c-0a15-2f55" type="selectionEntryGroup"/>
@@ -64,7 +64,7 @@
         <categoryLink name="STOMPER TRIBE" id="a169-d80e-0d3a-59d4" hidden="false" primary="false" targetId="a9bb-a3bc-6a8e-49b1"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="bc41-b0a4-cdf7-3c3b" hidden="false" import="true" targetId="6110-248c-0a15-2f55" type="selectionEntryGroup"/>
@@ -112,7 +112,7 @@
         <categoryLink name="STOMPER TRIBE" id="87d3-b715-989f-709e" hidden="false" primary="false" targetId="a9bb-a3bc-6a8e-49b1"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="370"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="d019-1b91-bfa9-f423" hidden="false" import="true" targetId="6110-248c-0a15-2f55" type="selectionEntryGroup"/>
@@ -137,7 +137,7 @@
         <categoryLink name="STOMPER TRIBE" id="ef5d-5eea-f9fe-d5a4" hidden="false" primary="false" targetId="a9bb-a3bc-6a8e-49b1"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="d280-41a4-85c4-bc14" hidden="false" import="true" targetId="6110-248c-0a15-2f55" type="selectionEntryGroup"/>
@@ -167,7 +167,7 @@
         <constraint id="c1db-04da-2bcb-9f77" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="390"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="f2ae-6d5d-bcaf-259e" hidden="false" import="true" targetId="71c0-a5b9-9a11-3e6f" type="selectionEntryGroup"/>
@@ -390,6 +390,7 @@ If the target is **^^Big^^**, add 1 to the Rend characteristic of its melee weap
       <entryLinks>
         <entryLink name="Artefacts of Power" id="07d9-7ae2-9eb8-f623" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="f464-3e01-2c6e-5541" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="4fbc-b9e4-148b-53f6" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="e07f-745e-dee9-639c" type="set" value="-1">

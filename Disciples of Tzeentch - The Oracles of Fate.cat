@@ -235,7 +235,7 @@
         <categoryLink name="ORACLES OF FATE" id="6acd-5158-40a2-d2bd" hidden="false" primary="false" targetId="b484-7858-040a-0989"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="380"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="9a8b-a3da-6dda-9b0d" hidden="false" import="true" targetId="f1ba-b8f9-dbd2-a3e1" type="selectionEntryGroup"/>
@@ -281,7 +281,7 @@
         <categoryLink name="ORACLES OF FATE" id="3622-a515-e2a3-ae6f" hidden="false" primary="false" targetId="b484-7858-040a-0989"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="390"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="e3f9-14c2-d1bc-c458" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -391,7 +391,7 @@
         <categoryLink name="ORACLES OF FATE" id="7872-eb29-ffdb-391f" hidden="false" primary="false" targetId="b484-7858-040a-0989"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="9b6b-5888-2362-7c6c" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -427,7 +427,7 @@
         <categoryLink name="ORACLES OF FATE" id="ec0c-8f98-2685-efc9" hidden="false" primary="false" targetId="b484-7858-040a-0989"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="5f50-e9e1-b12e-4d93" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
@@ -518,7 +518,7 @@
         <categoryLink name="ORACLES OF FATE" id="3084-b1bf-b9a9-3c10" hidden="false" primary="false" targetId="b484-7858-040a-0989"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="170"/>
+        <cost name="pts" typeId="points" value="160"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="489c-09b8-55c7-f9bc" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -862,7 +862,8 @@ During the battle, instead of making a roll from the list below for a friendly *
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can only use this ability if the total value of your unspent **destiny dice** is exactly 9.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Re-roll all of your unspent **destiny dice**. Then, until the start of your next turn:
 • Friendly **^^Oracles of Fate^^** units have **^^Ward (5+)^^**.
-• Subtract 1 from save rolls for enemy units.</characteristic>
+• Subtract 1 from save rolls for enemy units.
+**Designer&apos;s Note:** *Add together the values shown on each unspent destiny dice to find the total value.*</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -903,6 +904,7 @@ During the battle, instead of making a roll from the list below for a friendly *
       <entryLinks>
         <entryLink name="Artefacts of Power" id="e65e-606a-19cd-d45e" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="a4c4-bbc3-6b46-8e9b" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="9974-2150-b48b-ec2d" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f00d-9d68-fe4d-77e8" type="set" value="-1">

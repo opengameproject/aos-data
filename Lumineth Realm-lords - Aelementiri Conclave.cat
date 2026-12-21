@@ -86,7 +86,7 @@
         <categoryLink name="AELEMENTIRI CONCLAVE" id="c3f6-284b-78d2-6c78" hidden="false" primary="false" targetId="cab3-36a3-4dfd-908b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="390"/>
+        <cost name="pts" typeId="points" value="370"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="2652-ec98-825d-ec49" hidden="false" import="true" targetId="69d2-7b4b-7659-2cbb" type="selectionEntryGroup"/>
@@ -532,7 +532,7 @@
         <categoryLink name="AELEMENTIRI CONCLAVE" id="a548-8f18-da6c-1455" hidden="false" primary="false" targetId="cab3-36a3-4dfd-908b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="d034-5bbc-8058-3a19" hidden="false" import="true" targetId="e73f-aa2e-9185-d641" type="selectionEntryGroup"/>
@@ -644,7 +644,7 @@ You can have a maximum of 6 of each type of rune in your **library**.</character
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Entreat Spirit" id="e20c-1cec-3b4e-2c78" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Entreat Spirits" id="e20c-1cec-3b4e-2c78" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Rallying</attribute>
@@ -680,7 +680,7 @@ You can have a maximum of 6 of each type of rune in your **library**.</character
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Any Combat Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a terrain feature. Then, pick an enemy unit within 6&quot; of that terrain feature to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3 and apply the corresponding effect for the rest of the turn.
 **1 *Eruption of Earth:*** Inflict 3 mortal damage on the target.
@@ -714,6 +714,7 @@ You can have a maximum of 6 of each type of rune in your **library**.</character
       <entryLinks>
         <entryLink name="Artefacts of Power" id="627b-2187-95b3-3e02" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="2469-ebf9-fc38-7fc9" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="ed87-76d1-afd3-0fc7" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f7e4-195e-f289-af9b" type="set" value="-1">
@@ -817,18 +818,15 @@ You can have a maximum of 6 of each type of rune in your **library**.</character
                 <constraint id="72b0-d75a-db47-d195" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="World-mage" id="1417-d8e2-a362-2424" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                <profile name="World-mage" id="1417-d8e2-a362-2424" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
                   <attributes>
-                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
-                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
-                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
+                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                    <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
-                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to casting rolls for this unit for each unique rune depicted on your **battle scripture**.</characteristic>
-                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
-                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                    <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to casting rolls for this unit for each unique rune depicted on your **battle scripture**.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

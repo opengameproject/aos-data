@@ -1604,7 +1604,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Regiment of Renown: Big Drogg Fort-kicker" id="a968-112e-fa4a-b71b" hidden="false" import="true" targetId="b93e-b438-841b-f72f" type="selectionEntry"/>
+    <entryLink name="Regiment of Renown: Big Drogg Fort-Kicka" id="a968-112e-fa4a-b71b" hidden="false" import="true" targetId="b93e-b438-841b-f72f" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Big Grikk&apos;s Kruleshots" id="8826-8159-bd11-4632" hidden="false" import="true" targetId="f73f-20b6-b89b-a7c2" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Braggit&apos;s Bottle-snatchaz" id="91f2-e165-4f0c-247a" hidden="false" import="true" targetId="e614-f029-2fce-26ce" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Fjori&apos;s Flamebearers" id="1966-d5e3-d80c-d993" hidden="false" import="true" targetId="5074-0a0d-83c1-b701" type="selectionEntry"/>
@@ -1628,7 +1628,7 @@
     <entryLink name="Regiment of Renown: The Coven of Thryx" id="9a89-ef6b-be66-10b2" hidden="false" import="true" targetId="150d-a90c-85bb-d589" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: The Sorrowmourn Choir" id="6269-74a1-b000-ef89" hidden="false" import="true" targetId="7a14-7d1b-7e8f-6588" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: The Summerking&apos;s Entourage" id="0419-756b-ca1d-0f13" hidden="false" import="true" targetId="283d-b204-eddd-ec7e" type="selectionEntry"/>
-    <entryLink name="Regiment of Renown: The Sterneiste Garrison" id="d2a9-3c08-bed1-3fbd" hidden="false" import="true" targetId="e5a4-b5eb-ef83-f29d" type="selectionEntry"/>
+    <entryLink name="Regiment of Renown: The Sternieste Garrison" id="d2a9-3c08-bed1-3fbd" hidden="false" import="true" targetId="e5a4-b5eb-ef83-f29d" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Veremord&apos;s Shamblers" id="205e-83e4-8b38-c371" hidden="false" import="true" targetId="f74-33b3-d9a8-3e46" type="selectionEntry"/>
     <entryLink name="Snarlboss" id="efa3-624a-c6b2-d6f8" hidden="true" import="true" targetId="45fe-9a6e-85fa-1506" type="selectionEntry">
       <categoryLinks>
@@ -2663,7 +2663,7 @@
         </modifierGroup>
       </modifierGroups>
     </entryLink>
-    <entryLink name="Regiment of Renown: The Beast of Castle Sterneiste" id="c995-cfbf-2df9-499a" hidden="false" import="true" targetId="1aca-f058-8928-7317" type="selectionEntry"/>
+    <entryLink name="Regiment of Renown: The Beast of Castle Sternieste" id="c995-cfbf-2df9-499a" hidden="false" import="true" targetId="1aca-f058-8928-7317" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Blades of the Hollow King" id="3c7d-2d9a-c773-c63e" hidden="false" import="true" targetId="af08-07a2-a744-868a" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Da Hurtlin&apos; Hogz" id="4677-17eb-a645-9a23" hidden="false" import="true" targetId="0a1b-4e4d-ca7b-f5cc" type="selectionEntry"/>
     <entryLink name="Regiment of Renown: Da Kountin Krew" id="7b02-e9fb-6c26-4a00" hidden="false" import="true" targetId="a710-286f-6cf9-e552" type="selectionEntry"/>
@@ -5105,7 +5105,7 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Regiment of Renown: The Sterneiste Garrison" id="e5a4-b5eb-ef83-f29d" defaultAmount="0" hidden="true" import="true" publicationId="27d9-b0c5-1ecc-ba2f" type="upgrade">
+    <selectionEntry name="Regiment of Renown: The Sternieste Garrison" id="e5a4-b5eb-ef83-f29d" defaultAmount="0" hidden="true" import="true" publicationId="27d9-b0c5-1ecc-ba2f" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="f4bc-f76f-3ab8-362a" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>
@@ -5571,14 +5571,14 @@ While every model in the same unit in the Regiment of Renown is contesting the 
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If any enemy **^^Heroes^^** were slain this turn by the **Gunnar Brand** in this Regiment of Renown:
 • **Heal (5)** each unit in this Regiment of Renown.
-• Add 1 to the Attacks characteristic of melee weapons used by friendly units in this Regiment of Renown for the rest of the battle.</characteristic>
+• Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown for the rest of the battle.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Regiment of Renown: Big Drogg Fort-kicker" id="b93e-b438-841b-f72f" defaultAmount="0" hidden="true" import="true" publicationId="b765-4747-cddc-385e" type="upgrade">
+    <selectionEntry name="Regiment of Renown: Big Drogg Fort-Kicka" id="b93e-b438-841b-f72f" defaultAmount="0" hidden="true" import="true" publicationId="b765-4747-cddc-385e" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="b1c9-9c7f-a13a-bc47" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>
@@ -5790,7 +5790,7 @@ While every model in the same unit in the Regiment of Renown is contesting the 
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any HeroPhase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (1)** each unit in this Regiment of Renown.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
@@ -5821,9 +5821,9 @@ While every model in the same unit in the Regiment of Renown is contesting the 
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army),Deployment Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Deployment Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Effect: If the **Magister** in the Regiment of Renown has been deployed, set up one of the following **^^Manifestations^^** within 1&quot; of them:
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If the **Magister** in the Regiment of Renown has been deployed, set up one of the following **^^Manifestations^^** within 1&quot; of them:
 • 1 **Burning Sigil of Tzeentch**
 • 1 **Tome of Eyes**
 • 1 **Daemonic Simulacrum**</characteristic>
@@ -6159,8 +6159,8 @@ Subtract 3 from the control scores of friendly **^^Krittok&apos;s Clawpack^^** u
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this Regiment of Renown&apos;s **Lord- Aquilor** uses its &apos;Ride the Winds Aetheric&apos; ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets.
-In addition, add 1 to hit rolls for attacks made by this Regiment of Renown&apos;s **Lord-Aquilor** and **Vanguard-Palladors** units that target a **^^Hunted^^** enemy unit</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this Regiment of Renown&apos;s **Lord-Aquilor** uses its &apos;Ride the Winds Aetheric&apos; ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets.
+In addition, add 1 to hit rolls for attacks made by this Regiment of Renown&apos;s **Lord-Aquilor** and **Vanguard-Palladors** units that target a **^^Hunted^^** enemy unit**Designer&apos;s Note:** *See the &apos;Astral Compass&apos; ability on the Vanguard-Hunters warscroll to see how an enemy unit can become* **^^Hunted^^**.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6988,7 +6988,7 @@ Add 1 to wound rolls for units in this Regiment of Renown while they are contest
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Combat Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly unit in this Regiment of Renown that charged this turn and has not used any **^^Rampage^^** abilities this turn to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The target can move D6&quot;. It must end that move in combat. Then, add 1 to the target&apos;s **momentum points**. After this ability has been resolved, the target cannot use any other **^^Rampage^^** abilities for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
@@ -7135,7 +7135,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Regiment of Renown: The Beast of Castle Sterneiste" id="1aca-f058-8928-7317" defaultAmount="0" hidden="true" import="true" publicationId="e3a0-cfae-cbb3-0215" type="upgrade">
+    <selectionEntry name="Regiment of Renown: The Beast of Castle Sternieste" id="1aca-f058-8928-7317" defaultAmount="0" hidden="true" import="true" publicationId="e3a0-cfae-cbb3-0215" type="upgrade">
       <categoryLinks>
         <categoryLink name="Reference" id="1776-144a-8d11-3b3d" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>
@@ -7396,7 +7396,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The **^^Aelsling^^** in this Regiment of Renown has a Health characteristic of 17 instead of 14.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">The **^^Aelsling^^** has a Health characteristic of 17 instead of 14.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -7609,7 +7609,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to hit rolls and wound rolls for units in this Regiment of Renown that target a **^^Sentenced^^** unit.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to hit rolls and wound rolls for units in this Regiment of Renown for attacks that target a **^^Sentenced^^** unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Ethereal" id="f948-d8c0-a9c3-914a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -7652,7 +7652,7 @@ The melee weapons of units in this Regiment of Renown have **Anti-charge (+1 Ren
             <characteristic name="Declare" typeId="b77f-7548-840e-c086">If neither **^^War Machine^^** unit in this Regiment of Renown used any **^^shoot^^** abilities this turn, pick an enemy unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="2111-3ca8-61dd-a5f0">For the rest of the turn:
 • While that enemy unit is on the battlefield, the **^^War Machine^^** units in this **^^Regiment of Renown^^** can only pick that enemy unit to be the target of their shooting attacks.
-• Each of those **^^War Machine^^** units counts as if it has 3 **daemonic power points**.
+• Each of those **^^War Machine^^** units counts as if it had 3 **daemonic power points**.
 The first time you use this ability, you can use it without any command points being spent.</characteristic>
             <characteristic name="Keywords" typeId="445d-f443-5448-e7ce"/>
           </characteristics>
@@ -8603,7 +8603,7 @@ Then your opponent must set up the **bewildered target** wholly within 6&quot; o
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Any Turn</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this Regiment of Renown&apos;s **Plaguebearers** unit is wholly within 12&quot; of this unit&apos;s **Feculent Gnarlmaw**, pick that **Plaguebearers** unit to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this Regiment of Renown&apos;s **Plaguebearers** unit is wholly within 12&quot; of this Regiment of Renown&apos;s **Feculent Gnarlmaw**, pick that **Plaguebearers** unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (1)** the target. If  the target is contesting an objective, you can also return 1 slain model to the target unit.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -8707,7 +8707,7 @@ Power&apos; terrain ability to be the target.</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
         </profile>
-        <profile name="Unstoppable Battle Fury" id="8e9a-26f0-33a5-50e9" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+        <profile name="Forceful Command" id="8e9a-26f0-33a5-50e9" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
           <attributes>
             <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
             <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Offensive</attribute>
@@ -8818,7 +8818,7 @@ If this unit is destroyed, before removing it from play, set up the friendly *
 • **Sanctum of Amyntok**
 • **Hyshian Twinstones**
 • **Rune of Petrification**</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is already a friendly **^^Manifestation^^** from the list above on the battlefield, it is immediately banished and removed from play. Then, set up the **^^Manifestation^^** you picked within 1&quot; of the caster and visible to them. If that **^^Manifestation^^** is a **Sanctum of Amyntok**, it must instead be set up wholly within 12&quot; of the caster, more than 3&quot; from all enemy units, and with its 3 parts touching each other so that they form a ring.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is already a friendly **^^Manifestation^^** from the list above on the battlefield, it is immediately banished Then, set up the **^^Manifestation^^** you picked within 1&quot; of the caster and visible to them. If that **^^Manifestation^^** is a **Sanctum of Amyntok**, it must instead be set up wholly within 12&quot; of the caster, more than 3&quot; from all enemy units, and with its 3 parts touching each other so that they form a ring.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Summon^^**, **^^Spell^^**</characteristic>
           </characteristics>
         </profile>
@@ -9224,7 +9224,7 @@ Weapons used by an **overlooked** unit in this Regiment of Renown have **Crit (
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Hero Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick another friendly non-**^^Unique^^** unit wholly within 12&quot; of this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick 1 of the following effects to apply until the start of your next turn and while the target is wholly within 12&quot; of this unit:
 • You can re-roll run rolls for the target.

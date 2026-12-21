@@ -679,7 +679,7 @@
         <categoryLink name="NULL MYRIAD" id="35a6-98f0-9b81-755f" hidden="false" primary="false" targetId="4270-b1fd-ce98-4ee2"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="85d1-440c-e612-a244" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -872,7 +872,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **^^Null Myraid^^** units have **^^Ward (4+)^^** against damage points inflicted by **^^Spell^^** abilities, **^^Prayer^^** abilities and abilities used by **^^Manifestations^^**.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Supernatural Absorbtion" id="7f8d-81db-6b23-823e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Supernatural Absorption" id="7f8d-81db-6b23-823e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -933,6 +933,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="163e-6636-2a66-4536" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="39eb-12e4-0867-017a" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="5ee3-5d26-db71-3843" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="e111-3a59-dda4-22a6" type="set" value="-1">
@@ -965,7 +966,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Combat Phase</characteristic>
-                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy unit within 12 inches of this unit to be the target.</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible enemy unit within 12 of this unit to be the target.</characteristic>
                     <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. On a 3+, add 1 to hit rolls for combat attacks made by friendly **^^Null Myriad^^** units that target that unit for the rest of the turn.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

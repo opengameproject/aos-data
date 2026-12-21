@@ -776,7 +776,7 @@
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">2</characteristic>
-            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">6+</characteristic>
+            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">5+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
           </characteristics>
         </profile>
@@ -1164,6 +1164,7 @@
         <categoryLink name="INFANTRY" id="729c-d716-d42a-eb56" hidden="false" primary="true" targetId="75d6-6995-dfcc-3898"/>
         <categoryLink name="WARD (6+)" id="332a-fa65-b51d-727d" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
         <categoryLink name="BONESPLITTERZ" id="e782-10c1-4a4e-fcf6" hidden="false" primary="false" targetId="dcf6-0115-279f-7a80"/>
+        <categoryLink name="ORRUK" id="a7d6-f753-36b4-c65d" hidden="false" primary="false" targetId="86bf-1ccb-b937-c9d7"/>
       </categoryLinks>
       <constraints>
         <constraint id="8577-d9d3-70f4-ecbc" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>

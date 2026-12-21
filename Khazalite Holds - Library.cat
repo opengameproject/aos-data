@@ -2835,7 +2835,7 @@ If a rhythmic hammering roll equals or exceeds that spell&apos;s casting value, 
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Karak War Council&apos;s Armoury** is 4.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of **Karak War Council&apos;s Armoury** is 4.</characteristic>
           </characteristics>
         </profile>
         <profile name="Defend the Throne!" id="7821-32c9-2f83-45fb" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

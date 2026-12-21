@@ -96,7 +96,7 @@
         <categoryLink name="ETERNAL NIGHTMARE" id="2b9b-88c3-d482-5085" hidden="false" primary="false" targetId="d96a-d8e4-8dbe-eb17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="2b61-807a-2c59-bf9b" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -465,7 +465,7 @@
         <categoryLink name="Restrict General" id="4ae2-2169-fc66-bd77" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="160"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="c62c-1b4a-b5a0-7cb3" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -531,7 +531,7 @@
         <categoryLink name="Restrict General" id="8d25-b3ef-e785-2014" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="160"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="e4e8-5f77-b55b-0d34" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -1207,6 +1207,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="2fe6-65fb-eae4-0dd2" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="e481-72fc-7c8e-9f4c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="a014-1b05-921d-9674" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="2e83-7684-9930-6af1" type="set" value="-1">
@@ -1318,7 +1319,7 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time you declare a **^^Spell^^** ability for a friendly **Nagash** within 18&quot; of this unit, you can measure the range and visibility of that **^^Spell^^** ability from this unit instead of that **Nagash**.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Whenever you declare a **^^Spell^^** ability for a friendly **Nagash** within 18&quot; of this unit, you can measure the range and visibility of that **^^Spell^^** ability from this unit instead of that **Nagash**.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

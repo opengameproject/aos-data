@@ -138,7 +138,7 @@
         <categoryLink name="MEATFIST" id="5453-86dd-92be-d14f" hidden="false" primary="false" targetId="6630-2134-f9f8-2aa5"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="210"/>
+        <cost name="pts" typeId="points" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="20d0-8e89-a32b-da12" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -169,7 +169,7 @@
         <categoryLink name="MEATFIST" id="0803-84c9-f6d4-0e99" hidden="false" primary="false" targetId="6630-2134-f9f8-2aa5"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="57f5-fa83-e797-897e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -200,7 +200,7 @@
         <categoryLink name="MEATFIST" id="3ff5-72d0-6565-c754" hidden="false" primary="false" targetId="6630-2134-f9f8-2aa5"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="420"/>
+        <cost name="pts" typeId="points" value="400"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="94ea-d707-fe2d-efe4" hidden="false" import="true" targetId="7206-20b1-7a1e-7906" type="selectionEntryGroup"/>
@@ -255,7 +255,7 @@
         <categoryLink name="MEATFIST" id="7942-3a76-e8ec-58f6" hidden="false" primary="false" targetId="6630-2134-f9f8-2aa5"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="56c2-d00a-1d65-22db" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -562,6 +562,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="4a5e-c9a0-6540-17b2" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="bac6-5e75-6363-c5fe" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="bc6a-3214-4d27-7054" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="c86a-5656-c9cd-76a7" type="set" value="-1">

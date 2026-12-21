@@ -560,6 +560,7 @@ This unit has **^^Strike-last**^^ for the rest of the turn.</characteristic>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="01f5-85bc-b38e-4fed" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="f448-4e3b-cbb7-8ea6" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="4fa8-1f56-0caa-77a7" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="1314-0f31-dbbd-3bf2" type="set" value="-1">

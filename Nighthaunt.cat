@@ -293,7 +293,7 @@
     </entryLink>
     <entryLink name="Knight of Shrouds on Ethereal Steed" id="b7c3-7f7-72a2-ee8f" hidden="false" import="true" targetId="72d-cbfa-2680-9e66" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="160"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="9b9-61c8-e51c-bed5" hidden="false" import="true" targetId="9e6d-5798-809e-8d02" type="selectionEntryGroup"/>
@@ -341,7 +341,7 @@
     </entryLink>
     <entryLink name="Krulghast Cruciator" id="c81c-805a-e4d7-583e" hidden="false" import="true" targetId="d5e7-8080-3243-6c22" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="160"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="159c-8f32-4179-4b40" hidden="false" import="true" targetId="9e6d-5798-809e-8d02" type="selectionEntryGroup"/>
@@ -447,7 +447,7 @@
     </entryLink>
     <entryLink name="Lady Olynder, Mortarch of Grief" id="dc09-dae9-d3da-130e" hidden="false" import="true" targetId="ee75-82ec-9c18-397b" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="320"/>
+        <cost name="pts" typeId="points" value="300"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="b500-325c-a11d-0ff6" hidden="false" import="true" targetId="1cb4-1572-5a03-ef40" type="selectionEntryGroup"/>
@@ -489,7 +489,7 @@
     </entryLink>
     <entryLink name="Lord Executioner" id="1500-8766-b518-a243" hidden="false" import="true" targetId="8bd-370e-5881-48fb" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="160"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="89f4-e9e8-9e3b-12" hidden="false" import="true" targetId="9e6d-5798-809e-8d02" type="selectionEntryGroup"/>
@@ -991,7 +991,7 @@
     </entryLink>
     <entryLink name="Bladegheist Revenants" id="dd37-50db-7b5a-83d9" hidden="false" import="true" targetId="4b64-f4ae-a675-d024" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="62c3-babe-8bb-19ec" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1106,7 +1106,7 @@
     </entryLink>
     <entryLink name="Dreadblade Harrows" id="c3f5-874e-e747-7454" hidden="false" import="true" targetId="8639-e146-50ea-6d7" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="aa15-6eaf-65d7-55b2" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1766,6 +1766,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="6ec6-5f7e-d50a-f5a4" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="a3e4-e9f7-561d-949c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="f25f-e4ac-2389-0618" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="963e-e312-bc51-9dee" type="set" value="-1">
@@ -1919,7 +1920,7 @@ Then, roll XD6, where X is the number of **rage dice** spent. This unit can move
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick each enemy **^^Wizard^^** and ^^**Priest^^** within 12&quot; of this unit to be the targets.</characteristic>
                     <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a D3. On a 2+, for the rest of the phase:
 • Subtract 1 from casting rolls and chanting rolls for the targets.
-• Each time any of the targets fails to cast a spell or chant a prayer, inflict 1 mortal damage on the target.</characteristic>
+• Each time any of the targets fails to cast a spell or chant a prayer, inflict 1 mortal damage on that target.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>

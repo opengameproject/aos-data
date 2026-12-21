@@ -142,7 +142,7 @@
     </entryLink>
     <entryLink name="Archmage Teclis and Celennar, Spirit of Hysh" id="970e-5c77-322e-e83" hidden="false" import="true" targetId="c336-da82-9495-8766" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="640"/>
+        <cost name="pts" typeId="points" value="610"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="35af-139a-aaf8-c12a" hidden="false" import="true" targetId="8248-f1f1-6202-dbe2" type="selectionEntryGroup"/>
@@ -184,7 +184,7 @@
     </entryLink>
     <entryLink name="Avalenor, the Stoneheart King" id="3f82-ac47-1ba2-a307" hidden="false" import="true" targetId="f6dc-5ecd-a783-3fa4" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="390"/>
+        <cost name="pts" typeId="points" value="370"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="ccce-c4c8-0ffc-ef45" hidden="false" import="true" targetId="8248-f1f1-6202-dbe2" type="selectionEntryGroup"/>
@@ -803,7 +803,7 @@
     </entryLink>
     <entryLink name="Vanari Lord Regent on Lightcourser" id="15bc-e9e7-ab76-49df" hidden="false" import="true" targetId="2e0b-1a0a-3d2b-8fef" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="4b73-333d-a9aa-458c" hidden="false" import="true" targetId="a340-462e-ac27-73f8" type="selectionEntryGroup"/>
@@ -1084,7 +1084,7 @@
     </entryLink>
     <entryLink name="Vanari Bladelords" id="2b77-b177-9a2e-8681" hidden="false" import="true" targetId="b32e-9c8a-a294-9abe" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="a350-1771-6b88-e8b7" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1113,7 +1113,7 @@
     </entryLink>
     <entryLink name="Vanari Dawnriders" id="f46-de68-85f-9427" hidden="false" import="true" targetId="8f4-ae60-8a15-6d7d" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="1617-6ed1-ca5e-c6f7" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1495,7 +1495,7 @@
     </entryLink>
     <entryLink name="Alarith Stonemage (Scourge of Aqshy)" id="4e11-43bd-9cb2-a8af" hidden="false" import="true" targetId="a437-24d5-468c-7f1d" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="dd61-c952-4da0-b607" hidden="false" import="true" targetId="a340-462e-ac27-73f8" type="selectionEntryGroup"/>
@@ -1544,7 +1544,7 @@
     </entryLink>
     <entryLink name="Scinari Loreseeker (Scourge of Aqshy)" id="431d-4d8c-b719-516a" hidden="false" import="true" targetId="6c1c-46a5-96d3-3786" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="d905-1bfd-2ff0-856d" hidden="false" import="true" targetId="a340-462e-ac27-73f8" type="selectionEntryGroup"/>
@@ -1680,15 +1680,15 @@
 • While **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can use **^^Shoot^^** and/or **^^Charge^^** abilities even if it used a **^^Retreat^^** ability in the same turn.
 **Alaithi, Rune of the Mountain**: Pick up to 2 friendly **^^Lumineth Realm-lords^^** units for each instance of this rune depicted on your **battle scripture** to be the targets. Each target has **^^Ward (5+)^^**. In addition, the following **enhanced** effects apply:
 • While **Varinor, Rune of Strength** is depicted on your **battle scripture**, the targets&apos; melee weapons have **Anti-charge (+1 Rend)**.
-• While **Ydriliqi, Rune of the River** is depicted on your **battle scripture**,subtract 1 from wound rolls for attacks made by enemy units while they are in combat with any of the targets.
-**Ydriliqi, Rune of the River**: Pick up to 2 friendly **^^Lumineth Realm-lords** units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 2 from charge rolls for enemy units while they are within 12&quot; of any of the targets. In addition, the following **enhanced** effects apply:
+• While **Ydriliqi, Rune of the River** is depicted on your **battle scripture**, subtract 1 from wound rolls for attacks made by enemy units while they are in combat with any of the targets.
+**Ydriliqi, Rune of the River**: Pick up to 2 friendly **^^Lumineth Realm-lords^^** units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 2 from charge rolls for enemy units while they are within 12&quot; of any of the targets. In addition, the following **enhanced** effects apply:
 • While **Alaithi, Rune of the Mountain** is depicted on your **battle scripture**, ignore negative modifiers to hit rolls and wound rolls for attacks made by the targets.
-• If **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can immediately move 3&quot;. They can pass through the combat ranges of enemy units and can end that move in combat.
+• If **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can immediately move up to 3&quot;. They can pass through the combat ranges of enemy units and can end that move in combat.
 **Oreali, Rune of the Wind**: Pick up to 2 friendly **^^Lumineth Realm-lords^^** units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 1 from hit rolls for attacks made by enemy units while they are in combat with any of the targets. In addition, the following **enhanced** effects apply:
 • While **Varinor, Rune of Strength** is depicted on your **battle scripture**, add 4&quot; to each target&apos;s Move characteristic.
 • While **Alaithi, Rune of the Mountain** is depicted on your **battle scripture**, add 5 to each target&apos;s control score.
 **Thalari, Rune of the Zenith**: Add 2 to casting rolls for friendly **^^Lumineth Realm-lords^^** units. In addition, if you have 4 or more unique runes depicted on your **battle scripture**, add 4&quot; to the Move characteristic of friendly **^^Lumineth Realm-lords^^** units and friendly **^^Lumineth Realm-lords^^** units&apos; attacks score critical hits on unmodified hit rolls of 5+.
-**Designer&apos;s Note**: *We recommend noting the runes you have inscribed in each battle round on a piece of paper to keep track of which are currently depicted on your **battle scripture**. Feel free to note them by type (Strength, River, Mountain etc.), by initial (each has a different first letter) or if you are feeling particularly adventurous, you can try your hand at aelven calligraphy and learn to draw each rune!*</characteristic>
+**Designer&apos;s Note**: *We recommend noting the runes you have inscribed in each battle round on a piece of paper to keep track of which are currently depicted on your **battle scripture**. Feel free to note them by type (Strength, River, Mountain etc.), by initial (each has a different first letter) or, if you are feeling particularly adventurous, you can try your hand at aelven calligraphy and learn to draw each rune!*</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1705,6 +1705,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="e3b1-6b36-dc77-be41" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="e0a0-8f27-a8c2-90c9" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="6ddb-a659-5c6e-09b8" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="1bb8-27f9-06e0-cca6" type="set" value="-1">
@@ -1991,7 +1992,7 @@
                     <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared the &apos;Redeploy&apos; command for a friendly **^^Lumineth Realm‑lords^^** unit wholly within 12&quot; of this unit</characteristic>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared the &apos;Redeploy&apos; command for a visible friendly **^^Lumineth Realm-lords^^** unit wholly within 12&quot; of this unit</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
                     <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>

@@ -72,7 +72,7 @@
         <categoryLink name="GARDENERS OF NURGLE" id="e262-6d5c-db90-3c0b" hidden="false" primary="false" targetId="6094-8e56-5809-99a9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="fef8-ce75-6e49-eb35" hidden="false" import="true" targetId="c69c-2b45-5320-e4c5" type="selectionEntryGroup"/>
@@ -402,7 +402,7 @@
         <categoryLink name="GARDENERS OF NURGLE" id="3936-b3a5-9a9f-cbaa" hidden="false" primary="false" targetId="6094-8e56-5809-99a9"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="761d-3192-b535-01c3" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -670,7 +670,7 @@
         <constraint id="056c-5fd2-8ed2-3e82" field="selections" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="290"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="92b8-69be-8583-7392" hidden="false" import="true" targetId="5c8b-0264-518e-724e" type="selectionEntryGroup"/>
@@ -924,7 +924,7 @@
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Head Gardener" id="defa-429a-ee54-b1de" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="The Head Gardener" id="defa-429a-ee54-b1de" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -933,7 +933,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The friendly **Horticulous Slimux** can use his &apos;Cultivating the Garden of Nurgle&apos; this phase even if there are 1 or more friendly **Feculent Gnarlmaws** on the battlefield.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The friendly **Horticulous Slimux** can use his &apos;Cultivating the Garden of Nurgle&apos; ability this phase even if there are 1 or more friendly **Feculent Gnarlmaws** on the battlefield.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -963,7 +963,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 2&quot; to the Move characteristic of friendly **^^Gardeners of Nurgle^^** **Beasts of Nurgle** and **Plague Drones** units while they are wholly within 6&quot; of any friendly **Feculent Gnarlmaws**.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sickly Spores" id="24e7-5fa3-e04f-bddd" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Sickly Sores" id="24e7-5fa3-e04f-bddd" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
@@ -1000,6 +1000,7 @@
       </constraints>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b89f-dbdc-206b-5da4" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="664c-2647-47c2-afca" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="6281-94d7-d399-34d8" type="set" value="-1">

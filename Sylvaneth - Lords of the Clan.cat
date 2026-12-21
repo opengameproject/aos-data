@@ -67,7 +67,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="48a2-7d04-1397-f473" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="260"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="22c0-ff54-1f46-6b31" hidden="false" import="true" targetId="68cf-152c-e7f7-61e3" type="selectionEntryGroup"/>
@@ -192,7 +192,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="e7ec-955d-3348-ded8" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="190"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="d356-48ff-d3ac-c4ae" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -314,7 +314,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="d168-eb73-9f01-1f83" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="5f78-3397-9171-b102" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -401,7 +401,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="cb2c-8272-02fe-e336" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="290"/>
+        <cost name="pts" typeId="points" value="260"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="40f7-8528-d318-f92c" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -452,7 +452,7 @@
         <categoryLink name="LORDS OF THE CLAN" id="da2d-4790-7719-700b" hidden="false" primary="false" targetId="cef8-80ee-19a7-ad9b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="220"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="0209-51e1-6004-95ff" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -553,7 +553,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If there are more **^^Lords of the Clan^^** units on the battlefield than there are in reserve, pick a friendly **^^Lords of the Clan Monster^^** unit that has not been deployed.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If there are more friendly **^^Lords of the Clan^^** units on the battlefield than there are in reserve, pick a friendly **^^Lords of the Clan Monster^^** unit that has not been deployed.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Set up that unit in reserve as a **dormant forest spirit**. It has now been deployed.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Deploy^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -649,6 +649,7 @@ Then, remove that friendly **Awakened Wyldwood** from the battlefield.</characte
       <entryLinks>
         <entryLink name="Artefacts of Power" id="1041-883f-2e29-001f" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="4f6c-542e-f7be-4015" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="cfa3-e74e-ff45-6d98" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="b7c8-9236-379f-b52c" type="set" value="-1">

@@ -555,7 +555,7 @@ the target.</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="&apos;Neh Neh Na-neh Neh! Can&apos;t Catch Me!&quot;" id="b55c-7af6-d223-dc6f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="&apos;Neh Neh Na-Neh Neh! Can&apos;t Catch Me!&apos;" id="b55c-7af6-d223-dc6f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5"/>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4"/>
@@ -927,7 +927,7 @@ In addition, for the rest of the turn, the first time the target ends a move wi
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reaction: You declared a **^^Fight^^** ability for this unit</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick a friendly non-**^^Hero Moonclan Cavalry^^** unit that has not used a **^^Fight^^** ability this turn and is within this unit&apos;s combat range to be the target. The target
-can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved.</characteristic>
+can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^** ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target&apos;s combat attacks for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -1819,7 +1819,7 @@ can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^*
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick this unit and all friendly **^^Squig^^** units wholly within 12&quot; of this unit to be the targets.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to hit rolls for the targets&apos; **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add 1 to hit rolls for attacks made with the targets&apos; **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -2607,7 +2607,7 @@ can be picked to use a **^^Fight^^** ability immediately after the **^^Fight^^*
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is not in combat, pick a friendly **^^Moonclan^^** unit wholly within 12&quot; of it to be the target.</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is not in combat, pick a friendly **^^Moonclan^^** unit wholly within 12&quot; of it and visible to it to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. Add 1 to the roll if the face of the Bad Moon is **Cacklin&apos;** this turn. On a 3+, the target has **^^Ward (5+)^^** until the start of your next turn. On a 6+, also add 1 to the Attacks characteristic of the target&apos;s melee weapons until the start of your next turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -3277,7 +3277,7 @@ Then, on a 5+, the target has **^^Strike-last^^** for the rest of the turn.</cha
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If any attacks made with this unit&apos;s **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, the target unit is **entangled** until the start of your next turn. Halve the Move characteristic of a unit while it is **entangled**.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If any attacks made with this unit&apos;s **Flinger** score a hit, after the **^^Shoot^^** ability has been resolved, roll a dice. On a 2+, halve the Move characteristic of the target unit until the start of your next turn.</characteristic>
           </characteristics>
         </profile>
         <profile name="Beast-binding Webbing" id="3588-8ea6-b50e-acd" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -4261,7 +4261,7 @@ Cover, Impassable**</description>
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn, Any Combat Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit in combat with this unit to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is at least double the target&apos;s Health characteristic, 1 model in the target unit is slain.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
@@ -4625,7 +4625,7 @@ Cover, Impassable**</description>
           </constraints>
           <rules>
             <rule name="Base Size" id="d3a1-7302-4ab3-32cb" hidden="true">
-              <description>50mm</description>
+              <description>25mm</description>
             </rule>
           </rules>
           <selectionEntries>
@@ -4689,6 +4689,7 @@ Cover, Impassable**</description>
         <categoryLink name="GLOOMSPITE GITZ" id="5989-ca7b-2e90-cc65" hidden="false" primary="false" targetId="ce45-cc36-d92e-ef70"/>
         <categoryLink name="DESTRUCTION" id="f0f1-197e-ab60-bd2c" hidden="false" primary="false" targetId="9057-5a29-dda5-3c28"/>
         <categoryLink name="TROGGOTH" id="4331-f030-bc1d-9d81" hidden="false" primary="false" targetId="c824-f471-3b8c-e580"/>
+        <categoryLink name="UNIQUE" id="7dd8-625f-0895-f386" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
       </categoryLinks>
       <constraints>
         <constraint id="6ff2-0b98-f2bb-fc55" field="selections" scope="roster" shared="true" type="max" value="1"/>
@@ -4972,7 +4973,7 @@ are in combat with this unit.
                     <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">5+</characteristic>
-                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                    <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
                     <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
                     <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
                   </characteristics>
@@ -6459,7 +6460,7 @@ Then, you can spend 1 **rage dice**. If you do:
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit charged this turn, it has **^^Strike-first^^** for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit charged this turn, it has has **^^Strike-first^^** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

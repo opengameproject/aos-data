@@ -522,7 +522,7 @@
         <categoryLink name="GORECHOSEN CHAMPIONS" id="6cbe-3a7f-e553-1e20" hidden="false" primary="false" targetId="bc64-5681-43a9-2462"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="922a-8298-0863-3a77" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -715,6 +715,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="689f-ac9e-4528-8beb" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="7646-0012-7b63-2f80" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="f799-4132-2159-50e6" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="61ef-6c68-d810-c857" type="set" value="-1">
@@ -766,7 +767,7 @@
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Allocate D3 damage points to this unit (ward rolls cannot be made for those damage points). For the rest of the turn, add **X** to the Attacks characteristic of melee weapons used by friendly **^^Gorechosen Champions^^** units, where **X** is equal to the number of damage points allocated to this unit this turn by this ability.
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Allocate D3 damage points to this unit (ward rolls cannot be made for those damage points). For the rest of the turn, add **X** to the Attacks characteristic of melee weapons used by friendly **^^Gorechosen Champions^^** units, for the rest of the turn, where **X** is equal to the number of damage points allocated to this unit this turn by this ability.
 For the rest of the battle, this unit cannot use the &apos;Hate-fuelled Killers&apos; ability and cannot be healed.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

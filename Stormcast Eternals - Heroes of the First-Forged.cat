@@ -684,7 +684,7 @@
         <categoryLink name="FIRST-FORGED" id="6399-ef68-9de7-7343" hidden="false" primary="false" targetId="5683-b46f-65e6-4b48"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="1143-e499-ea6a-0955" hidden="false" import="true" targetId="8492-6a49-6f80-13cf" type="selectionEntryGroup"/>
@@ -1120,7 +1120,7 @@
         <constraint id="4b2d-116d-f3f5-0b2b" field="selections" includeChildForces="true" scope="roster" shared="false" type="min" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="190"/>
+        <cost name="pts" typeId="points" value="180"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="cea4-9106-9a02-703c" hidden="false" import="true" targetId="139c-16a1-6f0d-0dd1" type="selectionEntryGroup"/>
@@ -1307,7 +1307,7 @@
     </entryLink>
     <entryLink name="Stormreach Portal" id="2034-43b7-24a7-0b30" defaultAmount="0" hidden="false" import="true" targetId="8c5f-f4d2-f160-89ec" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="20"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <modifiers>
         <modifier field="points" type="set" value="0">
@@ -1329,7 +1329,7 @@
         <categoryLink name="FIRST-FORGED" id="6090-d7bc-127e-c860" hidden="false" primary="false" targetId="5683-b46f-65e6-4b48"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="270"/>
+        <cost name="pts" typeId="points" value="260"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="e05f-fecb-f7cf-5926" hidden="false" import="true" targetId="139c-16a1-6f0d-0dd1" type="selectionEntryGroup"/>
@@ -1570,6 +1570,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="a7bb-6bc1-e0fe-0ee3" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="abb3-d6c9-897c-8ede" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1f3d-7f44-cb40-30c3" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="a987-7b95-c5c2-56f4" type="set" value="-1">

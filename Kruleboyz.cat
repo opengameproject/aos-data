@@ -853,7 +853,7 @@
     </entryLink>
     <entryLink name="Snatchaboss on Sludgeraker Beast" id="daa4-5b7b-3265-e72e" hidden="false" import="true" targetId="60a9-d871-f253-146c" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="c0d4-1712-b2ca-aab1" hidden="false" import="true" targetId="996f-c015-737f-69a2" type="selectionEntryGroup"/>
@@ -1004,7 +1004,7 @@
         <constraint id="5cc9-8163-ac29-314d" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="9ea8-f8b4-195f-e797" hidden="false" import="true" targetId="f73e-97bd-1805-3b18" type="selectionEntryGroup"/>
@@ -1028,7 +1028,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WAR MACHINE (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="f7bc-b618-4b5d-2bae" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="5cc9-8163-ac29-314d" type="set" value="1"/>
@@ -1249,7 +1249,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of WAR MACHINE (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="f7bc-b618-4b5d-2bae" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="779e-4ff0-bf8f-6599" type="set" value="1"/>
@@ -1746,6 +1746,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="2bfc-6216-c0ee-6b58" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="325e-f6d3-453c-52d7" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="4d16-b310-a2c7-8a96" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="7588-786a-3c7b-baf3" type="set" value="-1">
@@ -2265,7 +2266,7 @@
                 <constraint id="ca0b-401d-be71-032a" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="10"/>
+                <cost name="pts" typeId="points" value="20"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -2306,7 +2307,7 @@
                 <constraint id="6389-84b7-efee-1b0b" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -2344,7 +2345,7 @@
                 <constraint id="090b-da6e-8192-9848" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="10"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>

@@ -473,7 +473,7 @@
       <profiles>
         <profile name="Lord of Khorne on Juggernaut" id="a275-7e76-647d-60de" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">8&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">10&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">8</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">2+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
@@ -487,7 +487,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit charged this turn, for the rest of the turn, add 1 to charge rolls for **^^Blades of Khorne Cavalry^^** units while they are wholly within 12&quot; of this unit.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit charged this turn, for the rest of the turn, add 1 to charge rolls for friendly **^^Blades of Khorne Cavalry^^** units while they are wholly within 12&quot; of this unit.</characteristic>
           </characteristics>
         </profile>
         <profile name="Slaughterous Charge" id="d7c0-d49c-ff0c-f39d" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -1198,7 +1198,6 @@ Your opponent must resolve combat attacks for the target using the melee weapon 
         <categoryLink name="CHAOS" id="c3d8-9d8f-fd85-d581" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
         <categoryLink name="BLADES OF KHORNE" id="9563-3e45-b1ec-2b41" hidden="false" primary="false" targetId="34e2-3c11-76bc-a2e"/>
         <categoryLink name="INFANTRY" id="8221-2f2d-954-48cd" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
-        <categoryLink name="WARD (5+)" id="4bf9-8129-34d8-c06b" hidden="false" primary="false" targetId="52cc-95fd-6cd3-8f72"/>
         <categoryLink name="BLOODBOUND" id="42b-124a-3271-fff7" hidden="false" primary="false" targetId="971a-1bec-c9dc-f9c4"/>
         <categoryLink name="Legends" id="f9dd-68a2-312e-8b4c" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
       </categoryLinks>
@@ -1219,7 +1218,7 @@ Your opponent must resolve combat attacks for the target using the melee weapon 
         <profile name="Skarr Bloodwrath" id="668-1db1-4c3a-fd0a" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">5&quot;</characteristic>
-            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">7</characteristic>
+            <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">6</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
           </characteristics>
@@ -1662,7 +1661,7 @@ If the chanting roll for an enemy **^^Priest^^** within 12&quot; of this unit is
       <profiles>
         <profile name="Skullmaster, Herald of Khorne" id="94a0-eab1-f4c0-9068" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
           <characteristics>
-            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">8&quot;</characteristic>
+            <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">10&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">7</characteristic>
             <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">2</characteristic>
@@ -3401,6 +3400,7 @@ Cover, Impassable**</description>
         <categoryLink name="Legends" id="e94b-51ad-44f2-b69d" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
         <categoryLink name="INFANTRY" id="f516-b224-24d9-d0ed" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
         <categoryLink name="FLY" id="7148-726f-d5e5-0eac" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+        <categoryLink name="WARD (6+)" id="25a4-4a29-8723-39f0" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <constraints>
         <constraint id="fc84-f0d7-bf9c-e34d" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>

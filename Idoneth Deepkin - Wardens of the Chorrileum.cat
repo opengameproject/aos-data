@@ -202,7 +202,7 @@
     </entryLink>
     <entryLink name="Isharann Tidecaster" id="19e4-6584-d367-967e" hidden="false" import="true" targetId="b3e9-4dba-c419-550" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="bab0-2e58-79dc-6ad8" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -307,7 +307,7 @@
     </entryLink>
     <entryLink name="Mathaela, Oracle of the Abyss" id="ec12-d619-5a86-f8a2" hidden="false" import="true" targetId="bf44-ec35-5b38-b2db" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="180"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="4c4d-adfe-cadf-d153" hidden="false" import="true" targetId="1d87-33a2-dc89-a2fc" type="selectionEntryGroup"/>
@@ -406,7 +406,7 @@
     </entryLink>
     <entryLink name="Namarti Reavers" id="3796-4e57-825a-7915" hidden="false" import="true" targetId="f462-e74d-b319-9dbc" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="e7df-fa6c-15d0-8ef6" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -434,7 +434,7 @@
     </entryLink>
     <entryLink name="Ikon of the Storm" id="73e4-d927-368c-208b" hidden="false" import="true" targetId="ef74-f822-eae2-d57c" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="130"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="241e-f9f7-1db3-75d0" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -586,7 +586,7 @@
         <categoryLink name="Eidolon of Mathlann" id="dc93-3875-46e1-80bc" hidden="false" primary="false" targetId="5e5f-5124-999b-aa4d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="280"/>
+        <cost name="pts" typeId="points" value="260"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="193e-59f5-a9e1-be6f" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -637,7 +637,7 @@
         <categoryLink name="Eidolon of Mathlann" id="ee8c-e202-3709-4a68" hidden="false" primary="false" targetId="5e5f-5124-999b-aa4d"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="310"/>
+        <cost name="pts" typeId="points" value="290"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="a8f5-a4f5-e5cc-701d" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -812,7 +812,7 @@
     <entryLink name="Gloomtide Shipwreck" id="8896-b820-b0b4-2dd5" defaultAmount="1" hidden="false" import="true" targetId="cdd1-4012-45ab-ed95" type="selectionEntry"/>
     <entryLink name="Isharann Tidecaster (Scourge of Aqshy)" id="a1c1-d1dc-2797-e8a0" hidden="false" import="true" targetId="6bd1-ab10-e0f1-5a1b" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="cce6-db3f-cb5e-26c3" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -875,7 +875,7 @@
     </entryLink>
     <entryLink name="Namarti Reavers (Scourge of Aqshy)" id="7d93-3ffc-b63d-f985" hidden="false" import="true" targetId="d246-cc8a-5345-552d" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="f58e-a400-5dc2-7958" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -970,7 +970,7 @@
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Combat Phase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Chorrileum Eidolon^^** unit that has not used any **^^Rampage**^^ abilities this turn to use this ability.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">That unit can use 2 **^^Fight^^** abilities this phase. After the first is used, however, that unit has **^^Strike-last^^** for the rest of the turn. The unit using this ability cannot use any other **^^Rampage^^** abilities for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Rampage^^**</characteristic>
@@ -1017,6 +1017,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="e1e4-c53e-d33e-edb9" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="df08-ace5-b5ca-0951" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="b656-d151-7c6a-26a8" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="3e6d-832d-0da4-20e1" type="set" value="-1">

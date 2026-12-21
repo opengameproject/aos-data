@@ -136,7 +136,7 @@
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the phase, the following effects apply:
 
 
-• This unit&apos;s combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit rolls of 5+.
+• This unit&apos;s combat attacks that target that enemy unit have **Crit (2 Hits)** and score critical hits on unmodified hit roll of 5+.
 • If the target is destroyed by this unit&apos;s combat attacks this phase, add 1 to the Attacks characteristic of melee weapons used by other friendly **^^Hedonites of Slaanesh Daemon^^** units while they are wholly within 12&quot; of and visible to this unit.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
@@ -159,7 +159,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Reaction: Opponent declared a **^^Charge^^** ability for a **^^Hero^^** within 12&quot; of this unit</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is not in combat, it can immediately move 2D6&quot;. It can pass through the combat ranges of enemy units but it must end that move within 1/2&quot; of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**&apos;s **^^Charge^^** ability has no effect.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this unit is not in combat, it can immediately move up to 2D6&quot;. It can pass through the combat ranges of enemy units but it must end that move within ½&quot; of that **^^Hero^^**. If it does so, this unit has charged, and that **^^Hero^^**&apos;s **^^Charge^^** ability has no effect.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**, **^^Charge^^**, **^^Rampage^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -520,7 +520,7 @@
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This unit can use **^^Charge^^** abilities even if it is in combat.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Scion of Slaanesh" id="f1eb-18bc-1827-e173" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="You! Amuse Us!" id="f1eb-18bc-1827-e173" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
@@ -2770,7 +2770,7 @@ If they **decline**, for the rest of the turn:
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has not charged this turn, it has **Ward (5+)**</characteristic>
           </characteristics>
         </profile>
-        <profile name="Paragons of Battle" id="bec4-a331-fb54-4d4a" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Dance of the Wailing Blade" id="bec4-a331-fb54-4d4a" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
             <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
@@ -3222,7 +3222,7 @@ If they **decline**, for the rest of the turn:
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Phase (Army), Reaction: Opponent declared a **^^Move^^** ability for a unit within 18&quot; of and visible to this **^^Manifestation^^**</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If that enemy unit does not end the move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on it after the **^^Move^^** ability has been resolved.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If that enemy unit does not end that move closer to this **^^Manifestation^^** than it was at the start of the move, inflict D6 mortal damage on that enemy unit after the **^^Move^^** ability has been resolved.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -3488,7 +3488,7 @@ Cover, Impassable**</description>
               <profiles>
                 <profile name="Steeds&apos; Poisoned Tongues" id="bca3-b168-e166-8ff5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                   <characteristics>
-                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">4</characteristic>
+                    <characteristic name="Atk" typeId="60e-35aa-31ed-e488">8</characteristic>
                     <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">3+</characteristic>
                     <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
                     <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
@@ -3763,6 +3763,7 @@ Cover, Impassable**</description>
         <categoryLink name="WARD (6+)" id="878b-583b-6cca-d095" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
         <categoryLink name="WIZARD (1)" id="226d-fc54-2763-2ff8" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
         <categoryLink name="INFANTRY" id="e145-7cdb-7010-abe0" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
+        <categoryLink name="FLY" id="86e4-e67e-51fc-ccbc" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
       </categoryLinks>
       <entryLinks>
         <entryLink name="General" id="2c81-0df1-5a04-514b" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

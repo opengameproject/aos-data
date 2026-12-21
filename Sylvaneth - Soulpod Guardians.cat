@@ -146,7 +146,7 @@
         <categoryLink name="SOULPOD GUARDIANS" id="6e64-6691-bdaa-9bf1" hidden="false" primary="false" targetId="8f96-39c7-3b67-9686"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="190"/>
+        <cost name="pts" typeId="points" value="210"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="ff14-40bc-0b65-17d2" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -201,7 +201,7 @@
         <categoryLink name="SOULPOD GUARDIANS" id="7fea-019b-9fe7-6ccd" hidden="false" primary="false" targetId="8f96-39c7-3b67-9686"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="0cda-d2df-acb3-1b3d" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -232,7 +232,7 @@
         <categoryLink name="SOULPOD GUARDIANS" id="4a51-f405-6db9-5279" hidden="false" primary="false" targetId="8f96-39c7-3b67-9686"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="c7e0-412a-28a3-520e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -263,7 +263,7 @@
         <categoryLink name="SOULPOD GUARDIANS" id="0b07-c0e7-dfc2-ddbe" hidden="false" primary="false" targetId="8f96-39c7-3b67-9686"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="230"/>
+        <cost name="pts" typeId="points" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="08e9-d3c3-da73-7929" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -388,7 +388,7 @@
         <categoryLink name="SOULPOD GUARDIANS" id="0165-266f-fa80-cb92" hidden="false" primary="false" targetId="8f96-39c7-3b67-9686"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="79c6-13e4-0da4-667c" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -624,6 +624,7 @@ Once you have done so, for the rest of the battle, the 3 tree miniatures join to
       <entryLinks>
         <entryLink name="Artefacts of Power" id="0bb3-6349-a216-f721" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="b3c7-5a4b-7aa6-7cd5" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="de87-afaa-a643-2c3c" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="c111-9649-56ae-4d5e" type="set" value="-1">
@@ -702,7 +703,7 @@ Once you have done so, for the rest of the battle, the 3 tree miniatures join to
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit is destroyed while it is wholly within 12&quot; of your **Soulpod Grove**, **Heal (10)** your **Soulpod Grove**.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit is destroyed while it is wholly within 12&quot; of your **Soulpod Grove**, before removing this unit from the battlefield, **Heal (10)** your **Soulpod Grove**.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

@@ -60,7 +60,7 @@
         <categoryLink name="CRIMSON KEEP" id="b6ab-1964-d2dc-0107" hidden="false" primary="false" targetId="9e1f-bc4f-fd30-d770"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="170"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="a2cb-5aa8-485c-f54e" hidden="false" import="true" targetId="3ece-38b8-4262-666f" type="selectionEntryGroup"/>
@@ -140,7 +140,7 @@
         <categoryLink name="CRIMSON KEEP" id="222e-799e-111d-5de9" hidden="false" primary="false" targetId="9e1f-bc4f-fd30-d770"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="290"/>
+        <cost name="pts" typeId="points" value="270"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="a55e-f420-530c-5fc2" hidden="false" import="true" targetId="060e-e5b2-5e43-8757" type="selectionEntryGroup"/>
@@ -165,7 +165,7 @@
         <categoryLink name="CRIMSON KEEP" id="3809-26ce-79b5-a367" hidden="false" primary="false" targetId="9e1f-bc4f-fd30-d770"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="210"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="e155-e5bb-b8b1-e6ae" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -201,7 +201,7 @@
         <categoryLink name="CRIMSON KEEP" id="a0f4-d8c2-6151-fff8" hidden="false" primary="false" targetId="9e1f-bc4f-fd30-d770"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="87a9-3267-31f3-d62c" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -355,6 +355,7 @@ After this ability has been resolved, this unit cannot use **^^Rampage^^** abili
       <entryLinks>
         <entryLink name="Artefacts of Power" id="dffb-52ab-bd53-fc51" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="5852-8a58-5f6d-5069" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1664-7b39-ca79-752f" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="7c96-334a-275e-11e3" type="set" value="-1">

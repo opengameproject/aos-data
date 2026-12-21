@@ -337,7 +337,7 @@
         <categoryLink name="ZAINTHAR KAI" id="05e8-eefe-fad3-e2d5" hidden="false" primary="false" targetId="f865-2761-7458-d01b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="08da-70bf-0c7e-e104" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -368,7 +368,7 @@
         <categoryLink name="ZAINTHAR KAI" id="97ae-72f1-c4de-2fce" hidden="false" primary="false" targetId="f865-2761-7458-d01b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="f89a-ea25-da64-561e" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -511,7 +511,7 @@
         <categoryLink name="ZAINTHAR KAI" id="0233-fb6d-739a-2d72" hidden="false" primary="false" targetId="f865-2761-7458-d01b"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="170"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="89d1-88dd-b21c-d892" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
@@ -814,6 +814,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="05ca-ae90-b2a1-df46" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="217a-210f-44b7-89e3" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c1d4-07f6-81e0-b958" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="7490-384d-eaf0-857a" type="set" value="-1">

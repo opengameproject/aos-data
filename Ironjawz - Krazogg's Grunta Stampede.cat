@@ -16,7 +16,7 @@
         <categoryLink name="GRUNTA STAMPEDE" id="3be9-702e-2988-a4cf" hidden="false" primary="false" targetId="b64f-85cf-cc50-4197"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="270"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="7ded-900d-d3bd-4c70" hidden="false" import="true" targetId="0ebc-b5a3-6ee4-f3aa" type="selectionEntryGroup"/>
@@ -96,7 +96,7 @@
         <categoryLink name="GRUNTA STAMPEDE" id="50a9-f75f-fc23-eb1c" hidden="false" primary="false" targetId="b64f-85cf-cc50-4197"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="250"/>
+        <cost name="pts" typeId="points" value="230"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="1ff6-e5a3-5d96-7bbe" hidden="false" import="true" targetId="1598-3c56-ed87-50c7" type="selectionEntryGroup"/>
@@ -355,6 +355,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="b07e-6af4-8594-e853" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="ffe9-b30b-4fea-92d3" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="9ab1-aac6-ccd9-1981" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="f8e8-50b6-04a6-bc54" type="set" value="-1">

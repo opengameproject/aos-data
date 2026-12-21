@@ -255,7 +255,7 @@
         <categoryLink name="SNOW PEAKS" id="0399-03ea-a95d-6a10" hidden="false" primary="false" targetId="b4c6-30f5-3976-4ed6"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="9679-74c1-790f-83d6" hidden="false" import="true" targetId="cbc6-9e3a-ff49-844e" type="selectionEntryGroup"/>
@@ -447,7 +447,7 @@
         <categoryLink name="SNOW PEAKS" id="842b-a74b-0d13-92f6" hidden="false" primary="false" targetId="b4c6-30f5-3976-4ed6"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="aae6-4b6c-b452-a6e5" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -478,7 +478,7 @@
         <categoryLink name="SNOW PEAKS" id="4b4e-7ea6-6f30-0f79" hidden="false" primary="false" targetId="b4c6-30f5-3976-4ed6"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="e1b9-a9d1-0833-4090" hidden="false" import="true" targetId="cbc6-9e3a-ff49-844e" type="selectionEntryGroup"/>
@@ -593,7 +593,6 @@
 • &apos;Oath of the Marauder&apos;
 • &apos;Oath of the Raider&apos;
 • &apos;Oath of Conquest&apos;
-• &apos;Oath of Dark Sacrifice&apos;
 **Designer&apos;s Note:** *The abilities listed above are abilities on **^^Darkoath^^** warscrolls. By using those abilities (i.e. completing the oaths), the player gains* **oath points***, which can then be spent to use the* **^^Oath^^** *abilities in these Army of Renown rules.*</characteristic>
           </characteristics>
         </profile>
@@ -660,7 +659,7 @@
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Phase (Army), Your CombatPhase</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Phase (Army), Your Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If you have 1 or more **oath points**, pick a friendly **^^Snow Peaks^^** unit that has not used an **^^Oath^^** ability this turn to be the target.</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 2 **oath points**. The target can use 2 **^^Fight^^** abilities this phase. After the first is used, however, the target has **^^Strike-last^^** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Oath^^**</characteristic>
@@ -739,6 +738,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="43c5-b0a0-dfc0-cc64" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="ddb7-1f3d-b636-a70c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="15b7-6ef4-6fbf-5554" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="138c-34a1-e430-91bd" type="set" value="-1">

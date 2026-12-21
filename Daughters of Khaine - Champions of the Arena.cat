@@ -43,7 +43,7 @@
         <categoryLink name="CHAMPIONS OF THE ARENA" id="63e3-ceee-f1f8-4d22" hidden="false" primary="false" targetId="caad-2bf8-5695-9f4e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="d0d9-b121-6a99-645d" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -74,7 +74,7 @@
         <categoryLink name="CHAMPIONS OF THE ARENA" id="cddf-b356-cc90-47cf" hidden="false" primary="false" targetId="caad-2bf8-5695-9f4e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="5841-ace5-5640-f836" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -124,7 +124,7 @@
         <categoryLink name="CHAMPIONS OF THE ARENA" id="e5a6-8ee3-315f-dedb" hidden="false" primary="false" targetId="caad-2bf8-5695-9f4e"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="07f1-03ec-8ad7-a110" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -526,6 +526,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="e262-2d66-8879-d9a2" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="4218-9a08-ac37-9503" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2201-4913-de97-ada5" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="52e3-41e3-b755-263c" type="set" value="-1">
@@ -596,17 +597,20 @@
                 <constraint id="63ad-4ead-7c5a-2add" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Hero of the Killing Games" id="577e-8687-8656-9716" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Hero of the Killing Games" id="577e-8687-8656-9716" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
-                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
-                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
-                    <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">For the rest of the turn, while this unit is in combat with any enemy **^^Heroes^^**:
-• Add 1 to the Attacks, Rend, and Damage characteristics of this unit&apos;s melee weapons.
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, while this unit is in combat with any enemy **^^Heroes^^**:
+• Add 1 to the Attacks, Rend and Damage characteristics of this unit&apos;s melee weapons.
 • All of its combat attacks must target the same enemy **^^Hero^^**.</characteristic>
+                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
                 </profile>
               </profiles>

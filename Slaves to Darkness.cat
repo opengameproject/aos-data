@@ -161,7 +161,7 @@
     </entryLink>
     <entryLink name="Abraxia, Spear of the Everchosen" id="7fc-170d-1114-5731" hidden="false" import="true" targetId="3843-8ca1-6cd7-70e1" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="230"/>
+        <cost name="pts" typeId="points" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="f922-b76f-0ec5-db40" hidden="false" import="true" targetId="20bb-e408-9d25-ffc6" type="selectionEntryGroup"/>
@@ -203,7 +203,7 @@
     </entryLink>
     <entryLink name="Archaon, the Everchosen" id="738a-431b-178a-ca86" hidden="false" import="true" targetId="8f2a-58f3-5fab-a1a" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="780"/>
+        <cost name="pts" typeId="points" value="760"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="ffd6-86b2-aefe-31a5" hidden="false" import="true" targetId="20bb-e408-9d25-ffc6" type="selectionEntryGroup"/>
@@ -288,7 +288,7 @@
     </entryLink>
     <entryLink name="Centaurion Marshal" id="1ce8-db67-a549-95d7" hidden="false" import="true" targetId="4c43-1634-6d7f-2705" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="4770-8a63-d597-ed21" hidden="false" import="true" targetId="a1ac-1337-7d66-251b" type="selectionEntryGroup"/>
@@ -541,7 +541,7 @@
     </entryLink>
     <entryLink name="Chaos Lord on Karkadrak (Scourge of Aqshy)" id="225b-e7e3-9d96-633b" hidden="false" import="true" targetId="e7e6-cc10-91b1-f68e" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="11a8-d723-7b63-b3b9" hidden="false" import="true" targetId="a1ac-1337-7d66-251b" type="selectionEntryGroup"/>
@@ -1253,7 +1253,7 @@
     </entryLink>
     <entryLink name="Gunnar Brand" id="6ae-10fb-92fd-affb" hidden="false" import="true" targetId="dd16-c1dc-4ff-85f2" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="180"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="08ed-488b-6b94-1071" hidden="false" import="true" targetId="20bb-e408-9d25-ffc6" type="selectionEntryGroup"/>
@@ -1701,7 +1701,7 @@
     </entryLink>
     <entryLink name="Darkoath Savagers" id="f88a-78f6-fd1f-a261" hidden="false" import="true" targetId="df89-794a-4994-8293" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="0a81-9773-ca89-05ce" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1799,7 +1799,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="1107-3203-b317-dce0" type="set" value="1"/>
@@ -1905,7 +1905,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="ec7c-ba17-c45f-676e" type="set" value="1"/>
@@ -1972,7 +1972,7 @@
     </entryLink>
     <entryLink name="Darkoath Wilderfiend" id="bae3-1a88-42b-65d6" hidden="false" import="true" targetId="43ac-9228-ce2c-b739" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="62ca-f580-1a7a-f258" hidden="false" import="true" targetId="20bb-e408-9d25-ffc6" type="selectionEntryGroup"/>
@@ -2068,7 +2068,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="51fb-4f13-0875-46b4" type="set" value="1"/>
@@ -2229,7 +2229,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="1d63-9dcb-42c7-4d46" type="set" value="1"/>
@@ -2335,7 +2335,7 @@
           <modifiers>
             <modifier field="error" type="add" value="Regiment has too many selections of MONSTER (max 1)">
               <conditions>
-                <condition childId="594-e51e-83f-4187" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
+                <condition childId="6d54-625c-d063-13e2" field="selections" scope="force" shared="true" type="atLeast" value="2"/>
               </conditions>
             </modifier>
             <modifier field="62d3-a89c-202b-637c" type="set" value="1"/>
@@ -3139,6 +3139,7 @@ During the battle, the target gains **Dark Apotheosis** points as follows:
       <entryLinks>
         <entryLink name="Artefacts of Power" id="925e-9907-8eb0-da04" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="9a17-3df6-f4bf-88fa" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2e46-6af0-52cb-5597" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="ef73-17da-2776-e24f" type="set" value="-1">
@@ -3224,7 +3225,7 @@ During the battle, the target gains **Dark Apotheosis** points as follows:
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Weapons used for attacks that target this unit have a maximum Damage characteristic of 1.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the Damage characteristic of weapons used for attacks that target this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -3238,12 +3239,12 @@ During the battle, the target gains **Dark Apotheosis** points as follows:
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="The Conquerer&apos;s Crown" id="89ca-29f-2a98-ee0d" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="The Conqueror&apos;s Crown" id="89ca-29f-2a98-ee0d" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="b4e-ea8a-35c-505d" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="The Conquerer&apos;s Crown" id="7c05-283b-b519-d307" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="The Conqueror&apos;s Crown" id="7c05-283b-b519-d307" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
                   <attributes>
                     <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6"/>
                     <attribute name="Type" typeId="bf11-4e10-3ab1-06f4"/>
@@ -3448,7 +3449,7 @@ While there is at least 1 friendly **^^Warriors of Chaos Hero^^** and 1 other f
               </attributes>
               <characteristics>
                 <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Your Turn</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Daemon Prince** to use this ability. Then, pick a visible friendly non-**^^Daemon^^** non-**^^Unique Slaves to Darkness^^** unit that does not have an Ensorcelled Banner wholly within 12&quot; of this unit to be the target.</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Daemon Prince** to use this ability. Then, pick a visible non-**^^Daemon^^** non-**^^Unique Slaves to Darkness^^** unit that does not have an Ensorcelled Banner wholly within 12&quot; of this unit to be the target.</characteristic>
                 <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove any **Pledge to Chaos** keywords the target has. Then, the target gains any **Pledge to Chaos** keywords this unit has.</characteristic>
                 <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                 <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

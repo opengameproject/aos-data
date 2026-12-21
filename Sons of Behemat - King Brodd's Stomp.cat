@@ -74,7 +74,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="a8b3-83a4-a2f6-9ae6" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="340"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="85f0-16e6-6cc-2476" hidden="false" import="true" targetId="bd6a-0180-02f6-a5a6" type="selectionEntryGroup"/>
@@ -141,7 +141,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="64b3-b007-ebeb-4e0f" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="c073-6c95-7ed2-eab4" hidden="false" import="true" targetId="bd6a-0180-02f6-a5a6" type="selectionEntryGroup"/>
@@ -208,7 +208,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="ccfd-4cd5-6edb-c3c6" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="400"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="3293-c4e9-16b1-8c99" hidden="false" import="true" targetId="bd6a-0180-02f6-a5a6" type="selectionEntryGroup"/>
@@ -277,7 +277,7 @@
         <constraint id="8591-4c4c-c9e0-4ab7" field="selections" includeChildForces="true" scope="roster" shared="false" type="min" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="430"/>
+        <cost name="pts" typeId="points" value="390"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="bb97-d142-21ab-584c" hidden="false" import="true" targetId="f903-e486-c038-ed83" type="selectionEntryGroup"/>
@@ -324,7 +324,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="aac9-5aa0-5a85-c65b" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="370"/>
+        <cost name="pts" typeId="points" value="340"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="ad3f-1dbe-125d-b05" hidden="false" import="true" targetId="bd6a-0180-02f6-a5a6" type="selectionEntryGroup"/>
@@ -390,7 +390,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="12d4-c4f4-cfdf-4bb6" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="4e5a-6dc1-b355-97de" hidden="false" import="true" targetId="daa3-f057-9ea5-2fba" type="selectionEntryGroup"/>
@@ -415,7 +415,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="3834-0be1-b71a-e5eb" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="0d54-42b9-92fd-fb32" hidden="false" import="true" targetId="daa3-f057-9ea5-2fba" type="selectionEntryGroup"/>
@@ -440,7 +440,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="fabb-4a17-330e-3f5d" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="370"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="291b-ad18-0f59-8e14" hidden="false" import="true" targetId="daa3-f057-9ea5-2fba" type="selectionEntryGroup"/>
@@ -465,7 +465,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="f199-7737-31db-4c8f" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="380"/>
+        <cost name="pts" typeId="points" value="360"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="3782-9bd9-cdad-59af" hidden="false" import="true" targetId="daa3-f057-9ea5-2fba" type="selectionEntryGroup"/>
@@ -559,7 +559,7 @@
         <categoryLink name="BRODD&apos;S STOMP" id="5cfc-b8bd-59a4-298e" hidden="false" primary="false" targetId="32e4-9766-c8ee-6a06"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="390"/>
+        <cost name="pts" typeId="points" value="350"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="dbe3-3355-fb1-9233" hidden="false" import="true" targetId="bd6a-0180-02f6-a5a6" type="selectionEntryGroup"/>
@@ -702,7 +702,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a friendly **^^Big^^** or **^^Little^^** model is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3&quot; of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3&quot; of that point that has a lower Health characteristic than that model.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a friendly **^^Big^^** unit or **^^Little^^** unit model is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3&quot; of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3&quot; of that point that has a lower Health characteristic than that model.</characteristic>
           </characteristics>
         </profile>
         <profile name="Double Stomp" id="e2d1-bc20-1b5d-b1b3" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
@@ -824,6 +824,7 @@ The **^^Big^^** unit using this **^^Destructive Impulse^^** ability has **^^Stri
       <entryLinks>
         <entryLink name="Artefacts of Power" id="4918-6d32-e049-595a" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="b89e-a33b-ce73-c389" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="1c7f-aeef-b31f-0510" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="9dee-52b8-7989-f56d" type="set" value="-1">

@@ -529,7 +529,7 @@
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Deployment Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 2 friendly non-**^^Unique Barrow Legion Heroes^^** that do not have an artefact of power to be the targets (you can pick units in reserve).</characteristic>
             <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Give each target 1 artefact of power from the &apos;Barrow Legion&apos; Army of Renown rules.
-**Designer&apos;s Note:** *These artefacts of power are give to the* **^^Heroes^^** *during the deployment phase, not during list construction.*</characteristic>
+**Designer&apos;s Note:** *These artefacts of power are given to the* **^^Heroes^^** *during the deployment phase, not during army composition.*</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -572,6 +572,7 @@ If it is your movement phase, you can set up the replacement unit more than 3&qu
       <entryLinks>
         <entryLink name="Artefacts of Power" id="fc1b-d851-33fc-3996" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="42d8-0e2f-6d58-bcee" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="9c25-4bb5-323b-7f9e" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="17fd-2b22-2043-f568" type="set" value="-1">

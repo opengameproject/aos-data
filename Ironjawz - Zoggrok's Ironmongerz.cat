@@ -807,9 +807,9 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While a friendly **Zoggrok Anvilsmasha** is within the combat range of another friendly **^^Ardboyz^^** unit:
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While a friendly **Zoggrok Anvilsmasha** is within the combat range of a friendly **^^Ardboyz^^** unit:
 • That **Zoggrok Anvilsmasha** has **^^Ward (4+)^^**.
-• Each time you make a successful ward roll for that **Zoggrok Anvilsmasha**, allocate 1 damage point to a friendly **Ardboyz** unit within its combat range after the damage sequence has been resolved.</characteristic>
+• Each time you make a successful ward roll for that **Zoggrok Anvilsmasha**, allocate 1 damage point to a friendly **Ardboyz** unit within its combat range after the damage sequence has been resolved.(ward rolls cannot be made for those damage points).</characteristic>
           </characteristics>
         </profile>
         <profile name="Ironclad Scrums" id="e705-d624-fc07-5c16" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -875,6 +875,7 @@
       <entryLinks>
         <entryLink name="Artefacts of Power" id="971e-d624-6162-96dc" flatten="true" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
         <entryLink name="Artefacts of Power" id="633f-08d8-f027-9b51" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="fdd6-a48e-3f19-e346" flatten="true" hidden="false" import="true" targetId="2240-a4e6-6cb3-e25a" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="5121-1afb-3885-7c23" type="set" value="-1">
