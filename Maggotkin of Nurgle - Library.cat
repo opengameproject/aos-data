@@ -2979,7 +2979,7 @@ At the end of the battle round, any unspent **tally points** are lost.</characte
         <categoryLink name="MAGGOTKIN OF NURGLE" id="b865-ce34-963f-41fd" hidden="false" primary="false" targetId="ca3c-6c3b-4887-3a9d"/>
         <categoryLink name="ROTBRINGERS" id="7864-a410-8a8d-e01b" hidden="false" primary="false" targetId="b665-bb9e-c89c-ad7d"/>
         <categoryLink name="CHAOS" id="93fa-c4cf-ffba-fee1" hidden="false" primary="false" targetId="319b-38ee-d10d-e800"/>
-        <categoryLink name="WARD (5+)" id="20b8-7241-bbc3-f9c1" hidden="false" primary="false" targetId="52cc-95fd-6cd3-8f72"/>
+        <categoryLink name="WARD (6+)" id="20b8-7241-bbc3-f9c1" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <constraints>
         <constraint id="d521-2238-22be-edc6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
