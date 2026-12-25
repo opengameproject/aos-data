@@ -401,7 +401,7 @@
         <categoryLink name="COURT OF THE GODLINGS" id="8ef5-bb87-2172-c166" hidden="false" primary="false" targetId="749d-6349-4f8c-ce56"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="410"/>
+        <cost name="pts" typeId="points" value="400"/>
       </costs>
       <entryLinks>
         <entryLink name="Renown" id="ef83-3f3d-db39-37b2" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>

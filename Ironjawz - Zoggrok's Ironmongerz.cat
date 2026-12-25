@@ -809,7 +809,7 @@
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While a friendly **Zoggrok Anvilsmasha** is within the combat range of a friendly **^^Ardboyz^^** unit:
 • That **Zoggrok Anvilsmasha** has **^^Ward (4+)^^**.
-• Each time you make a successful ward roll for that **Zoggrok Anvilsmasha**, allocate 1 damage point to a friendly **Ardboyz** unit within its combat range after the damage sequence has been resolved.(ward rolls cannot be made for those damage points).</characteristic>
+• Each time you make a successful ward roll for that **Zoggrok Anvilsmasha**, allocate 1 damage point to a friendly **Ardboyz** unit within its combat range after the damage sequence has been resolved (ward rolls cannot be made for those damage points).</characteristic>
           </characteristics>
         </profile>
         <profile name="Ironclad Scrums" id="e705-d624-fc07-5c16" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">

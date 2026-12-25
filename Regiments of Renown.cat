@@ -6160,7 +6160,9 @@ Subtract 3 from the control scores of friendly **^^Krittok&apos;s Clawpack^^** u
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
             <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this Regiment of Renown&apos;s **Lord-Aquilor** uses its &apos;Ride the Winds Aetheric&apos; ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets.
-In addition, add 1 to hit rolls for attacks made by this Regiment of Renown&apos;s **Lord-Aquilor** and **Vanguard-Palladors** units that target a **^^Hunted^^** enemy unit**Designer&apos;s Note:** *See the &apos;Astral Compass&apos; ability on the Vanguard-Hunters warscroll to see how an enemy unit can become* **^^Hunted^^**.</characteristic>
+In addition, add 1 to hit rolls for attacks made by this Regiment of Renown&apos;s **Lord-Aquilor** and **Vanguard-Palladors** units that target a **^^Hunted^^** enemy unit.
+
+**Designer&apos;s Note:** *See the &apos;Astral Compass&apos; ability on the Vanguard-Hunters warscroll to see how an enemy unit can become* **^^Hunted^^**.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -8818,7 +8820,7 @@ If this unit is destroyed, before removing it from play, set up the friendly *
 • **Sanctum of Amyntok**
 • **Hyshian Twinstones**
 • **Rune of Petrification**</characteristic>
-            <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is already a friendly **^^Manifestation^^** from the list above on the battlefield, it is immediately banished Then, set up the **^^Manifestation^^** you picked within 1&quot; of the caster and visible to them. If that **^^Manifestation^^** is a **Sanctum of Amyntok**, it must instead be set up wholly within 12&quot; of the caster, more than 3&quot; from all enemy units, and with its 3 parts touching each other so that they form a ring.</characteristic>
+            <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is already a friendly **^^Manifestation^^** from the list above on the battlefield, it is immediately banished and removed from play. Then, set up the **^^Manifestation^^** you picked within 1&quot; of the caster and visible to them. If that **^^Manifestation^^** is a **Sanctum of Amyntok**, it must instead be set up wholly within 12&quot; of the caster, more than 3&quot; from all enemy units, and with its 3 parts touching each other so that they form a ring.</characteristic>
             <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Summon^^**, **^^Spell^^**</characteristic>
           </characteristics>
         </profile>

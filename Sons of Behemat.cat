@@ -530,7 +530,7 @@
     </entryLink>
     <entryLink name="Ma Maegran, Chooser of the Mighty" id="8365-5e62-ee83-77b6" hidden="false" import="true" targetId="76d5-8ec5-a7ae-f2ad" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="350"/>
+        <cost name="pts" typeId="points" value="340"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="f7b5-f2eb-c4cf-d48c" hidden="false" import="true" targetId="4050-c9ec-780e-5dd6" type="selectionEntryGroup"/>

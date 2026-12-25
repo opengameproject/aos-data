@@ -1947,8 +1947,10 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its m
               </attributes>
               <characteristics>
                 <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle (Army), Deployment Phase</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly non-**^^Unique Kharadron Overlords Hero^^** that does not have an artefact of power.The target can be in reserve.</characteristic>
-                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Give that **^^Hero^^** 1 artefact of power from the &apos;Inventions of the Sky-ports&apos; or the &apos;Ingenious Innovations&apos;.**Designer&apos;s Note:** *This artefact of power is given to the unit during the deployment phase, not during army composition.*</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly non-**^^Unique Kharadron Overlords Hero^^** that does not have an artefact of power. The target can be in reserve.</characteristic>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Give that **^^Hero^^** 1 artefact of power from the &apos;Inventions of the Sky-ports&apos; or the &apos;Ingenious Innovations&apos;.
+
+**Designer&apos;s Note:** *This artefact of power is given to the unit during the deployment phase, not during army composition.*</characteristic>
                 <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                 <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>
