@@ -2463,7 +2463,9 @@ Designer&apos;s Note: This is in addition to any other targets you can pick. For
                   <characteristics>
                     <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Your Turn</characteristic>
                     <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick any number of friendly **^^Seraphon^^** units wholly within 12&quot; of this unit that have not used a **^^Move^^** ability this turn to be the targets.</characteristic>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This unit gains a number of **stored time points** equal to the number of targets picked. Then, if this unit has 5 or more **stored time points**, you can pick up to 3 visible enemy units within 18&quot; of it. In your opponent&apos;s next turn, halve the Move characteristic of those enemy units. If you do so, this unit cannot use this ability again for the rest of the battle.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This enhancement can only be given to **Slann Starmasters**.
+
+This unit gains a number of **stored time points** equal to the number of targets picked. Then, if this unit has 5 or more **stored time points**, you can pick up to 3 visible enemy units within 18&quot; of it. In your opponent&apos;s next turn, halve the Move characteristic of those enemy units. If you do so, this unit cannot use this ability again for the rest of the battle.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
