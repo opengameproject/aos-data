@@ -1814,6 +1814,7 @@ You can have a maximum of 9 **fate points**.</characteristic>
           </characteristics>
         </profile>
         <profile name="Smoke and Mirrors" id="cebd-703c-bccb-a5c3" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;On the battlefield&quot; (twice in Declare) comes from the GW Rules Updates errata. The official app leaves it out.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>

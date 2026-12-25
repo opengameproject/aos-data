@@ -8809,6 +8809,7 @@ If this unit is destroyed, before removing it from play, set up the friendly *
       </modifiers>
       <profiles>
         <profile name="Cycle Manifestation" id="14aa-d926-ad81-bd64" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+          <comment>&quot;And removed from play&quot; comes from the GW Rules Updates errata. The official app leaves it out.</comment>
           <attributes>
             <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
             <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>

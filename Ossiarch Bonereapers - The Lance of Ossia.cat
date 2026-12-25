@@ -331,6 +331,7 @@
           </characteristics>
         </profile>
         <profile name="Vengeful Outriders" id="7018-6d8e-0e8f-b50e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;That unit&quot; in the effect comes from the GW Rules Updates errata. The official app says &quot;the target&quot;.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
@@ -370,6 +371,7 @@
           </characteristics>
         </profile>
         <profile name="Fury of Zandtos" id="232d-175f-ca7c-4711" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;That unit&quot; in the effect comes from the GW Rules Updates errata. The official app says &quot;the target&quot;.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Orange</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -384,6 +386,7 @@
           </characteristics>
         </profile>
         <profile name="Blood-smeared Hooves" id="1e54-2f7a-a09c-3831" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;That unit&quot; in the effect comes from the GW Rules Updates errata. The official app says &quot;the target&quot;.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>

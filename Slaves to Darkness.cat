@@ -3442,6 +3442,7 @@ While there is at least 1 friendly **^^Warriors of Chaos Hero^^** and 1 other f
           </constraints>
           <profiles>
             <profile name="You Will Serve!" id="5a7a-7cee-99a3-c62b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+              <comment>&quot;Friendly&quot; for the target comes from the GW Rules Updates errata. The official app leaves it out.</comment>
               <attributes>
                 <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
                 <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
