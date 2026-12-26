@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="✦ Path to Glory - Ravaged Coast" id="a434-b1ba-922b-7624" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="4" library="true" revision="40" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="✦ Path to Glory - Ravaged Coast" id="a434-b1ba-922b-7624" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="4" library="true" revision="41" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <selectionEntries>
     <selectionEntry name="Emberstone Vault" id="9690-5cb8-3ced-af49" hidden="true" import="true" type="upgrade">
       <categoryLinks>
@@ -212,6 +212,69 @@
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Weapon Effects" id="ffa2-bf2e-43fb-6632" hidden="false" sortIndex="2">
+      <categoryLinks>
+        <categoryLink name="Enhancement Configuration" id="69d3-413b-4347-3cca" hidden="false" primary="false" targetId="8fa2-f5fc-18d9-e5d0"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry name="2/6 : +1 Hit" id="78cb-1c7c-a5b8-b10c" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="1/2 : +1 Hit" id="3213-1500-a5cc-c49f" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="1/3 : -1 Wound and +2 Attacks" id="ffe0-b2a6-fbcd-0d47" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="1/4 : +1 Hit" id="c808-f706-69e8-cdba" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="1/5 : " id="5421-157d-5776-66a1" collective="true" hidden="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier field="name" type="append" value="+3&quot; Range">
+              <conditions>
+                <condition childId="8424-0c1b-808e-ced4" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="name" type="append" value="+1 Attacks">
+              <conditions>
+                <condition childId="53a0-6046-5456-819f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+        <selectionEntry name="2/1 : -1 Hit and +2 Rend" id="123e-e72b-2aba-fdb8" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="2/2 : -1 Attacks and +1 Wound" id="d290-b26a-5489-30a8" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="2/4 : +1 Wound" id="7a15-82bc-59f0-4e57" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="2/3 : -1 Wound and +2 Rend" id="bd1b-db21-4b18-a630" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="3/1 : -1 Hit and +2 Damage" id="a07a-fbd9-6b2e-3e93" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="4/1 : -1 Hit and +2 Attacks" id="381a-f83c-b785-92cc" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="3/2 : -1 Attacks and +2 Rend" id="65fb-867a-a199-6ea9" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="3/3 : Crit (Mortal)" id="2efd-a3fe-991b-59e8" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="3/5 : Anti-MONSTER (+1 Rend)" id="93a3-100f-248e-d3f9" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="3/6 : +1 Wound" id="1f48-032a-2468-0088" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="4/2 : +1 Damage" id="e8d4-4e5c-fb5c-8dff" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="4/4 : Anti-INFANTRY (+1 Rend)" id="fb2e-ef02-70f6-5a36" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="4/5 : Crit (Auto-wound)" id="591d-400d-71fb-fd49" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="4/6 : -1 Attacks, +1 Rend and +1 Damage" id="e013-01bc-601a-30a5" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="5/1 : Crit (Auto-wound)" id="4464-7534-9643-6c5d" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="5/3 : -1 Wound and +2 Damage" id="782a-ff8c-79fe-dfd6" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="5/4 : " id="769f-579e-edf7-f160" collective="true" hidden="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier field="name" type="append" value="+1 Attacks">
+              <conditions>
+                <condition childId="53a0-6046-5456-819f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+            <modifier field="name" type="append" value="+3&quot; Range">
+              <conditions>
+                <condition childId="8424-0c1b-808e-ced4" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+        <selectionEntry name="5/5 : Anti-WAR MACHINE (+1 Rend)" id="9b2b-ba76-e1b8-5267" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="5/6 : Anti-CAVALRY (+1 Rend)" id="123f-b113-a657-33d0" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="6/2 : Crit (2 Hits)" id="e0a9-0f1b-81fe-99fe" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="6/3 : -1 Wound and +2 Rend" id="7d04-750c-10ae-2def" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="1/1 : -1 Hit and +2 Wound" id="dc8b-9bec-5820-2c13" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="6/4 : +1 Damage" id="f379-2a4f-4621-1d44" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="6/6 : Anti-HERO (+1 Rend)" id="a88b-ab5f-6f50-fc8a" collective="true" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="6/5 : Anti-MANIFESTATION (+1 Rend)" id="65ac-da84-31d2-990c" collective="true" hidden="false" import="true" type="upgrade"/>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Ravaged Coast Paths" id="7bae-23cb-3977-3ece" flatten="true" hidden="true" publicationId="9787-0c03-7559-2125">
       <modifiers>
         <modifier field="hidden" type="set" value="false">
@@ -4324,6 +4387,9 @@ Roll a D6 for each target. Inflict an amount of mortal damage on each unit cont
                   <constraints>
                     <constraint id="35d2-5e4d-b08f-d63d" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink name="Weapon Effects" id="7b3e-91c4-5a2d-e801" hidden="false" import="true" targetId="ffa2-bf2e-43fb-6632" type="selectionEntryGroup"/>
+                  </entryLinks>
                   <profiles>
                     <profile name="Emberstone-enhanced Ranged Weapon" id="af3c-5294-f2a1-d7e4" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
                       <characteristics>
@@ -4338,70 +4404,70 @@ Roll a D6 for each target. Inflict an amount of mortal damage on each unit cont
                       <modifiers>
                         <modifier field="aa17-4296-2887-e05d" position="2" type="increment" value="1">
                           <repeats>
-                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="aa17-4296-2887-e05d" position="2" type="decrement" value="1">
                           <repeats>
-                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="c6b5-908c-a604-1a98" type="increment" value="3">
                           <repeats>
-                            <repeat childId="769f-579e-edf7-f160" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="5421-157d-5776-66a1" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="769f-579e-edf7-f160" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="5421-157d-5776-66a1" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="194d-aeb6-5ba7-83b4" type="decrement" value="1">
                           <repeats>
-                            <repeat childId="78cb-1c7c-a5b8-b10c" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="c808-f706-69e8-cdba" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="3213-1500-a5cc-c49f" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="78cb-1c7c-a5b8-b10c" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="c808-f706-69e8-cdba" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="3213-1500-a5cc-c49f" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="194d-aeb6-5ba7-83b4" type="increment" value="1">
                           <repeats>
-                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="d3d5-9dc6-13de-8d1" type="decrement" value="1">
                           <repeats>
-                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="7a15-82bc-59f0-4e57" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="1f48-032a-2468-0088" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="7a15-82bc-59f0-4e57" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="1f48-032a-2468-0088" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="d3d5-9dc6-13de-8d1" type="increment" value="1">
                           <repeats>
-                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="d03f-a9ae-3eec-755" type="increment" value="1">
                           <repeats>
-                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="96c2-d0a5-ea1e-653b" position="2" type="increment" value="1">
                           <repeats>
-                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e8d4-4e5c-fb5c-8dff" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="f379-2a4f-4621-1d44" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e8d4-4e5c-fb5c-8dff" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="f379-2a4f-4621-1d44" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="d793-3dd7-9c13-741e" join=", " type="append" value="**Anti-^^Hero^^ (+1 Rend)**">
@@ -4503,6 +4569,9 @@ Roll a D6 for each target. Inflict an amount of mortal damage on each unit cont
                   <constraints>
                     <constraint id="f9b5-8d56-213d-f50f" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
+                  <entryLinks>
+                    <entryLink name="Weapon Effects" id="7b3e-91c4-5a2d-e802" hidden="false" import="true" targetId="ffa2-bf2e-43fb-6632" type="selectionEntryGroup"/>
+                  </entryLinks>
                   <profiles>
                     <profile name="Emberstone-enhanced Melee Weapon" id="4816-4926-31e6-8dca" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
                       <characteristics>
@@ -4516,66 +4585,66 @@ Roll a D6 for each target. Inflict an amount of mortal damage on each unit cont
                       <modifiers>
                         <modifier field="60e-35aa-31ed-e488" position="2" type="increment" value="1">
                           <repeats>
-                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="5421-157d-5776-66a1" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="769f-579e-edf7-f160" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="5421-157d-5776-66a1" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="769f-579e-edf7-f160" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="60e-35aa-31ed-e488" position="2" type="decrement" value="1">
                           <repeats>
-                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="26dc-168-b2fd-cb93" type="decrement" value="1">
                           <repeats>
-                            <repeat childId="78cb-1c7c-a5b8-b10c" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="c808-f706-69e8-cdba" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="3213-1500-a5cc-c49f" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="78cb-1c7c-a5b8-b10c" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="c808-f706-69e8-cdba" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="3213-1500-a5cc-c49f" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="26dc-168-b2fd-cb93" type="increment" value="1">
                           <repeats>
-                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="381a-f83c-b785-92cc" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="61c1-22cc-40af-2847" type="decrement" value="1">
                           <repeats>
-                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="7a15-82bc-59f0-4e57" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="1f48-032a-2468-0088" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="d290-b26a-5489-30a8" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="7a15-82bc-59f0-4e57" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="1f48-032a-2468-0088" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="dc8b-9bec-5820-2c13" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="61c1-22cc-40af-2847" type="increment" value="1">
                           <repeats>
-                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="ffe0-b2a6-fbcd-0d47" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="eccc-10fa-6958-fb73" type="increment" value="1">
                           <repeats>
-                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="123e-e72b-2aba-fdb8" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="bd1b-db21-4b18-a630" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="65fb-867a-a199-6ea9" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="7d04-750c-10ae-2def" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="e948-9c71-12a6-6be4" position="2" type="increment" value="1">
                           <repeats>
-                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e8d4-4e5c-fb5c-8dff" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="2" roundUp="false" scope="root-entry" shared="true" value="1"/>
-                            <repeat childId="f379-2a4f-4621-1d44" field="selections" repeats="1" roundUp="false" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="a07a-fbd9-6b2e-3e93" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e8d4-4e5c-fb5c-8dff" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="e013-01bc-601a-30a5" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="782a-ff8c-79fe-dfd6" field="selections" repeats="2" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
+                            <repeat childId="f379-2a4f-4621-1d44" field="selections" repeats="1" roundUp="false" includeChildSelections="true" scope="root-entry" shared="true" value="1"/>
                           </repeats>
                         </modifier>
                         <modifier field="eda3-7332-5db1-4159" join=", " type="append" value="**Anti-^^Monster^^ (+1 Rend)**">
@@ -4672,69 +4741,6 @@ Roll a D6 for each target. Inflict an amount of mortal damage on each unit cont
                     </profile>
                   </profiles>
                 </selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
-            <selectionEntryGroup name="Weapon Effects" id="ffa2-bf2e-43fb-6632" hidden="false" sortIndex="2">
-              <categoryLinks>
-                <categoryLink name="Enhancement Configuration" id="69d3-413b-4347-3cca" hidden="false" primary="false" targetId="8fa2-f5fc-18d9-e5d0"/>
-              </categoryLinks>
-              <selectionEntries>
-                <selectionEntry name="2/6 : +1 Hit" id="78cb-1c7c-a5b8-b10c" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="1/2 : +1 Hit" id="3213-1500-a5cc-c49f" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="1/3 : -1 Wound and +2 Attacks" id="ffe0-b2a6-fbcd-0d47" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="1/4 : +1 Hit" id="c808-f706-69e8-cdba" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="1/5 : " id="5421-157d-5776-66a1" collective="true" hidden="false" import="true" type="upgrade">
-                  <modifiers>
-                    <modifier field="name" type="append" value="+3&quot; Range">
-                      <conditions>
-                        <condition childId="8424-0c1b-808e-ced4" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" type="append" value="+1 Attacks">
-                      <conditions>
-                        <condition childId="53a0-6046-5456-819f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
-                      </conditions>
-                    </modifier>
-                  </modifiers>
-                </selectionEntry>
-                <selectionEntry name="2/1 : -1 Hit and +2 Rend" id="123e-e72b-2aba-fdb8" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="2/2 : -1 Attacks and +1 Wound" id="d290-b26a-5489-30a8" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="2/4 : +1 Wound" id="7a15-82bc-59f0-4e57" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="2/3 : -1 Wound and +2 Rend" id="bd1b-db21-4b18-a630" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="3/1 : -1 Hit and +2 Damage" id="a07a-fbd9-6b2e-3e93" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="4/1 : -1 Hit and +2 Attacks" id="381a-f83c-b785-92cc" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="3/2 : -1 Attacks and +2 Rend" id="65fb-867a-a199-6ea9" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="3/3 : Crit (Mortal)" id="2efd-a3fe-991b-59e8" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="3/5 : Anti-MONSTER (+1 Rend)" id="93a3-100f-248e-d3f9" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="3/6 : +1 Wound" id="1f48-032a-2468-0088" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="4/2 : +1 Damage" id="e8d4-4e5c-fb5c-8dff" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="4/4 : Anti-INFANTRY (+1 Rend)" id="fb2e-ef02-70f6-5a36" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="4/5 : Crit (Auto-wound)" id="591d-400d-71fb-fd49" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="4/6 : -1 Attacks, +1 Rend and +1 Damage" id="e013-01bc-601a-30a5" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="5/1 : Crit (Auto-wound)" id="4464-7534-9643-6c5d" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="5/3 : -1 Wound and +2 Damage" id="782a-ff8c-79fe-dfd6" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="5/4 : " id="769f-579e-edf7-f160" collective="true" hidden="false" import="true" type="upgrade">
-                  <modifiers>
-                    <modifier field="name" type="append" value="+1 Attacks">
-                      <conditions>
-                        <condition childId="53a0-6046-5456-819f" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" type="append" value="+3&quot; Range">
-                      <conditions>
-                        <condition childId="8424-0c1b-808e-ced4" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
-                      </conditions>
-                    </modifier>
-                  </modifiers>
-                </selectionEntry>
-                <selectionEntry name="5/5 : Anti-WAR MACHINE (+1 Rend)" id="9b2b-ba76-e1b8-5267" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="5/6 : Anti-CAVALRY (+1 Rend)" id="123f-b113-a657-33d0" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="6/2 : Crit (2 Hits)" id="e0a9-0f1b-81fe-99fe" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="6/3 : -1 Wound and +2 Rend" id="7d04-750c-10ae-2def" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="1/1 : -1 Hit and +2 Wound" id="dc8b-9bec-5820-2c13" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="6/4 : +1 Damage" id="f379-2a4f-4621-1d44" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="6/6 : Anti-HERO (+1 Rend)" id="a88b-ab5f-6f50-fc8a" collective="true" hidden="false" import="true" type="upgrade"/>
-                <selectionEntry name="6/5 : Anti-MANIFESTATION (+1 Rend)" id="65ac-da84-31d2-990c" collective="true" hidden="false" import="true" type="upgrade"/>
               </selectionEntries>
             </selectionEntryGroup>
           </selectionEntryGroups>
