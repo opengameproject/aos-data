@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Skaven - Library" id="3cd3-38d3-26cb-7a17" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="58" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Skaven - Library" id="3cd3-38d3-26cb-7a17" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="59" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedProfiles>
     <profile name="Hidden Weapon Team" id="d22f-4010-c267-9741" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
       <attributes>
@@ -6112,7 +6112,7 @@ If the chanting roll was 12+, you can pick 2 targets instead of 1.</characterist
         <categoryLink name="SKAVEN" id="66a4-8e9e-e20a-5a79" hidden="false" primary="false" targetId="cce6-9e5a-dd33-a755"/>
       </categoryLinks>
       <constraints>
-        <constraint id="314e-3e2d-d1b4-3435" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="314e-3e2d-d1b4-3435" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="7cd1-38d5-93ab-4a05" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

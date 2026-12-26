@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Hedonites of Slaanesh - Library" id="34e0-2290-e185-efd2" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="30" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Hedonites of Slaanesh - Library" id="34e0-2290-e185-efd2" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="31" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry name="Bladebringer, Herald on Exalted Chariot" id="95eb-6e32-fd0f-7b39" hidden="false" import="true" publicationId="95fc-e96f-a916-bba1" type="unit">
       <categoryLinks>
@@ -4730,7 +4730,7 @@ If the target is an enemy unit, inflict X mortal damage on it, then **Heal (X)**
         <categoryLink name="HEDONITES OF SLAANESH" id="cc2d-c25c-d29b-b7ae" hidden="false" primary="false" targetId="67df-cdfb-d83f-3197"/>
       </categoryLinks>
       <constraints>
-        <constraint id="e894-e05a-e9cd-33ff" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="e894-e05a-e9cd-33ff" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="ad05-dbec-ca67-2e69" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

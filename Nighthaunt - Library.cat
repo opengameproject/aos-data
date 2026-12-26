@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Nighthaunt - Library" id="4ac4-565f-a06e-893" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="65" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Nighthaunt - Library" id="4ac4-565f-a06e-893" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="66" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry name="Nagash, Supreme Lord of the Undead" id="fb77-fec9-42ed-a7fd" hidden="false" import="true" type="unit">
       <categoryLinks>
@@ -3914,7 +3914,7 @@ Cover, Impassable**</description>
         <categoryLink name="WARD (5+)" id="c0d5-266b-225f-5513" hidden="false" primary="false" targetId="52cc-95fd-6cd3-8f72"/>
       </categoryLinks>
       <constraints>
-        <constraint id="3c24-d181-8a50-5ae9" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="3c24-d181-8a50-5ae9" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="ff5c-3d54-a971-0927" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

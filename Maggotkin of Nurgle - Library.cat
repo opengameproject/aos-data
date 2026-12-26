@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Maggotkin of Nurgle - Library" id="7589-6d2-dadc-bc6" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="42" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Maggotkin of Nurgle - Library" id="7589-6d2-dadc-bc6" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="43" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <categoryEntries>
     <categoryEntry name="STANDARD BEARER" id="8b4d-69b4-dbc6-3beb" hidden="false"/>
   </categoryEntries>
@@ -4713,7 +4713,7 @@ While an enemy unit is within 6&quot; of a **^^Polluted^^** terrain feature, eac
         <categoryLink name="MAGGOTKIN OF NURGLE" id="f6af-aeb4-5a42-4ca2" hidden="false" primary="false" targetId="ca3c-6c3b-4887-3a9d"/>
       </categoryLinks>
       <constraints>
-        <constraint id="bc70-4d69-4cdd-92f6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="bc70-4d69-4cdd-92f6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="24d5-98f6-4c5b-4116" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

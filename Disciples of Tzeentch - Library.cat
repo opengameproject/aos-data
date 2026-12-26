@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Disciples of Tzeentch - Library" id="bb28-eb3d-b408-7bb8" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="43" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Disciples of Tzeentch - Library" id="bb28-eb3d-b408-7bb8" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="44" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry name="Chaos Spawn of Tzeentch" id="d804-1f1-49e2-880" hidden="false" import="true" publicationId="72d2-ae0-e519-f2f7" type="unit">
       <categoryLinks>
@@ -4544,7 +4544,7 @@ Cover, Impassable**</description>
         <categoryLink name="WIZARD (1)" id="2abf-665c-0d36-bf54" hidden="false" primary="false" targetId="6f28-c3f6-4b1b-8aff"/>
       </categoryLinks>
       <constraints>
-        <constraint id="6abb-2fc9-75ff-95ef" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="6abb-2fc9-75ff-95ef" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="ef07-f422-a852-4d96" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

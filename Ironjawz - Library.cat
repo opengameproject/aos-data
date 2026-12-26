@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Ironjawz - Library" id="8c7-eee2-e358-ba1e" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="39" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Ironjawz - Library" id="8c7-eee2-e358-ba1e" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="40" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Orruk Warclans - Library" id="8e92-8d25-0d25-259d" targetId="77f2-08d1-7a3a-a03d" type="catalogue"/>
   </catalogueLinks>
@@ -2359,7 +2359,7 @@ Cover, Impassable**</description>
         <categoryLink name="IRONJAWZ" id="679e-085a-9979-5f63" hidden="false" primary="false" targetId="c1ca-4b17-3512-89f"/>
       </categoryLinks>
       <constraints>
-        <constraint id="cb4d-8859-ba14-acaf" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="cb4d-8859-ba14-acaf" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="d6a7-5424-6064-b1e0" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

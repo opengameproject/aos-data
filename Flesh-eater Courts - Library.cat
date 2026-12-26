@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Flesh-eater Courts - Library" id="a6b3-b9f5-ea34-9c96" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="45" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Flesh-eater Courts - Library" id="a6b3-b9f5-ea34-9c96" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="46" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedProfiles>
     <profile name="The One True King" id="f935-33a5-da35-3c7c" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
       <attributes>
@@ -3861,7 +3861,7 @@ Cover, Impassable**</description>
         <categoryLink name="WARD (6+)" id="8a97-8eb8-6211-84f1" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
       </categoryLinks>
       <constraints>
-        <constraint id="ed97-7544-0e2a-e41f" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="ed97-7544-0e2a-e41f" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="663d-a7d8-5141-7929" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

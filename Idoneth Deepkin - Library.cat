@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Idoneth Deepkin - Library" id="d6ed-ac84-d78f-73e6" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="27" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Idoneth Deepkin - Library" id="d6ed-ac84-d78f-73e6" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="28" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry name="Lotann, Warden of the Soul Ledgers" id="50be-c90a-20c4-66ed" hidden="false" import="true" publicationId="9866-239b-07f0-d92b" type="unit">
       <categoryLinks>
@@ -2851,7 +2851,7 @@ No mortal damage is inflicted on friendly **^^Idoneth Deepkin^^** units by **^^
         <categoryLink name="AELF" id="b7ad-3ca3-46d6-c1dd" hidden="false" primary="false" targetId="5ef2-db09-d3cc-4b27"/>
       </categoryLinks>
       <constraints>
-        <constraint id="6e2e-6ada-7594-4006" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="6e2e-6ada-7594-4006" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="f1ac-88a7-529c-e971" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

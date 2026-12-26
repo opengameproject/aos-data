@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Sons of Behemat - Library" id="e691-c828-52e1-f1a8" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="23" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Sons of Behemat - Library" id="e691-c828-52e1-f1a8" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="24" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedProfiles>
     <profile name="Son of Behemat" id="ff24-51d-54d2-c80b" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
       <attributes>
@@ -2151,7 +2151,7 @@ Then, you can spend up to 3 rage dice. If you do:
         <categoryLink name="LITTLE" id="3870-c051-7d0d-5f8d" hidden="false" primary="false" targetId="d8ec-c3f5-89bb-d132"/>
       </categoryLinks>
       <constraints>
-        <constraint id="68dc-ef6d-1b7b-58f6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="68dc-ef6d-1b7b-58f6" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="0ccc-f703-e7d2-531d" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>

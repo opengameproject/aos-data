@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Daughters of Khaine - Library" id="37ab-3336-3e89-c608" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="35" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Daughters of Khaine - Library" id="37ab-3336-3e89-c608" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="true" revision="36" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry name="Hag Queen" id="4443-5875-af71-96a4" hidden="false" import="true" publicationId="df1f-ba81-775f-acfd" type="unit">
       <categoryLinks>
@@ -3718,7 +3718,7 @@ Cover, Impassable**</description>
         <categoryLink name="DAUGHTERS OF KHAINE" id="6e7c-ba6c-f260-4986" hidden="false" primary="false" targetId="abd7-c4f9-cd1-a6f8"/>
       </categoryLinks>
       <constraints>
-        <constraint id="1da2-a33a-bc8a-01d7" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="1da2-a33a-bc8a-01d7" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="3"/>
       </constraints>
       <entryLinks>
         <entryLink name="General" id="a82b-c5cf-8f9b-7f1f" hidden="false" import="true" targetId="a56b-952e-ad15-7868" type="selectionEntry"/>
