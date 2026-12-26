@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem name="AoS 4.0" id="e51d-b1a3-75fc-dc3g" battleScribeVersion="2.03" revision="107" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem name="AoS 4.0" id="e51d-b1a3-75fc-dc3g" battleScribeVersion="2.03" revision="108" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <categoryEntries>
     <categoryEntry name="DEATH" id="d484-a2d7-cf4f-c4a0" hidden="false"/>
     <categoryEntry name="HERO" id="6e72-1656-d554-528a" hidden="false">
@@ -14941,6 +14941,82 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
         <selectionEntry name="Glory Points" id="6fa0-dd32-a985-f381" hidden="false" import="true" type="upgrade"/>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Territory" id="b359-ba1d-4ccc-f948" hidden="true" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Order of Battle" id="f23c-ea97-4c0c-ea1a" hidden="false" primary="true" targetId="8e18-320c-b5bb-7cc6"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="6cc4-69a1-e1ae-6a9f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+              <condition childId="8e6f-2dd7-a7ed-489e" field="selections" scope="parent" shared="true" type="instanceOf" value="1"/>
+              <condition childId="01b1-5112-ab45-1afc" field="selections" scope="parent" shared="true" type="instanceOf" value="1"/>
+              <condition childId="1bed-ddb5-0c50-16d2" field="selections" scope="parent" shared="true" type="instanceOf" value="1"/>
+              <condition childId="78a1-f6c2-71b8-270a" field="selections" scope="parent" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Territories" id="e102-422c-93bb-1b39" hidden="false" flatten="true">
+          <selectionEntries>
+        <selectionEntry name="placeholder" id="d4bd-53bb-093c-a913" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a8dc-3b18-cbc1-6c8a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="placeholder" id="440b-2ad6-0d1e-4607" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+              <characteristics>
+                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">placeholder</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Buildings" id="bf8a-a591-51a6-c84b" hidden="false">
+              <constraints>
+                <constraint id="4d52-a60c-4094-4f6d" field="selections" scope="parent" shared="true" type="max" value="2"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="placeholder" id="7772-b898-a110-d7fb" hidden="false" import="true" targetId="f172-b8a3-8317-2b6f" type="selectionEntry"/>
+                <entryLink name="placeholder" id="c5c6-183c-8171-9677" hidden="false" import="true" targetId="0dc7-85b2-8a3a-2891" type="selectionEntry"/>
+                <entryLink name="placeholder" id="41a1-942a-cd21-7e35" hidden="false" import="true" targetId="d8ee-9d39-fc8d-ac76" type="selectionEntry"/>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+        <selectionEntry name="placeholder" id="052d-2136-c70a-afde" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="d9e4-587e-4c31-5db3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="placeholder" id="9b97-345a-5714-c6d9" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+              <characteristics>
+                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">placeholder</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Buildings" id="02c3-b127-8f3c-3e3a" hidden="false">
+              <constraints>
+                <constraint id="213f-328f-eac2-e2ee" field="selections" scope="parent" shared="true" type="max" value="2"/>
+              </constraints>
+              <entryLinks>
+                <entryLink name="placeholder" id="a625-3bdd-ddf6-193b" hidden="false" import="true" targetId="f172-b8a3-8317-2b6f" type="selectionEntry"/>
+                <entryLink name="placeholder" id="583f-b841-2d7e-2339" hidden="false" import="true" targetId="0dc7-85b2-8a3a-2891" type="selectionEntry"/>
+                <entryLink name="placeholder" id="424f-77d8-846e-62c6" hidden="false" import="true" targetId="d8ee-9d39-fc8d-ac76" type="selectionEntry"/>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+        </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
   </selectionEntries>
   <sharedProfiles>
     <profile name="Fly" id="8e01-c601-8a44-8f74" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
@@ -17998,6 +18074,42 @@ When a number of damage points equal to this **^^Manifestation^^**&apos;s Health
           </conditionGroups>
         </modifier>
       </modifiers>
+    </selectionEntry>
+    <selectionEntry name="placeholder" id="f172-b8a3-8317-2b6f" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d653-7d07-ea7f-b614" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <profiles>
+        <profile name="placeholder" id="ea77-9d92-edbf-be24" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <characteristics>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">placeholder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="placeholder" id="0dc7-85b2-8a3a-2891" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="e4ff-75d2-c508-2770" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <profiles>
+        <profile name="placeholder" id="5dad-3753-8c77-64a1" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <characteristics>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">placeholder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="placeholder" id="d8ee-9d39-fc8d-ac76" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4d68-a48a-3010-91bf" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <profiles>
+        <profile name="placeholder" id="38a9-12f7-adb5-61b1" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <characteristics>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">placeholder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
