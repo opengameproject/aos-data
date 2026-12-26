@@ -4474,7 +4474,7 @@ next turn:
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon&apos;s Jaws Claws** is 4.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While this unit has 10 or more damage points, the Attacks characteristic of its **Black Dragon&apos;s Claws** is 4.</characteristic>
           </characteristics>
         </profile>
         <profile name="Indiscriminate Slaughter" id="5ef-778e-b78-43b5" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

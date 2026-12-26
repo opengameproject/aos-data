@@ -736,7 +736,7 @@
           </attributes>
           <characteristics>
             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If the friendly **High Kyng Valankrom** has been destroyed, add 1 to the Attacks characteristic of friendly **^^Valankrom&apos;s War Throng^^** units melee weapons for the rest of the battle.</characteristic>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If the friendly **High Kyng Valankrom** has been destroyed, add 1 to the Attacks characteristic of melee weapons used by friendly **^^Valankrom&apos;s War Throng^^** units for the rest of the battle.</characteristic>
           </characteristics>
         </profile>
         <profile name="Time for a Reckoning" id="16f9-5db8-b339-7d97" hidden="false" publicationId="f98d-040f-7b3e-eaf1" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">

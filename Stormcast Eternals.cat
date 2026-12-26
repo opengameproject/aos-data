@@ -1751,7 +1751,7 @@
     </entryLink>
     <entryLink name="Lord-Celestant on Stardrake" id="d28f-2706-64d7-9fc9" hidden="false" import="true" targetId="4543-eb5a-9476-4fdb" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="450"/>
+        <cost name="pts" typeId="points" value="460"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="a58c-789e-d985-c4d5" hidden="false" import="true" targetId="1246-3300-baf1-38e9" type="selectionEntryGroup"/>

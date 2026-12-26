@@ -3442,6 +3442,7 @@ While there is at least 1 friendly **^^Warriors of Chaos Hero^^** and 1 other f
           </constraints>
           <profiles>
             <profile name="You Will Serve!" id="5a7a-7cee-99a3-c62b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+              <comment>&quot;Friendly&quot; for the target comes from the GW Rules Updates errata. The official app leaves it out.</comment>
               <attributes>
                 <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
                 <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -3449,7 +3450,7 @@ While there is at least 1 friendly **^^Warriors of Chaos Hero^^** and 1 other f
               </attributes>
               <characteristics>
                 <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Your Turn</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Daemon Prince** to use this ability. Then, pick a visible non-**^^Daemon^^** non-**^^Unique Slaves to Darkness^^** unit that does not have an Ensorcelled Banner wholly within 12&quot; of this unit to be the target.</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **Daemon Prince** to use this ability. Then, pick a visible friendly non-**^^Daemon^^** non-**^^Unique Slaves to Darkness^^** unit that does not have an Ensorcelled Banner wholly within 12&quot; of this unit to be the target.</characteristic>
                 <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove any **Pledge to Chaos** keywords the target has. Then, the target gains any **Pledge to Chaos** keywords this unit has.</characteristic>
                 <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                 <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>

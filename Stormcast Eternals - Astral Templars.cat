@@ -3094,7 +3094,7 @@
         <constraint id="8196-3b0c-cb79-b39c" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="0"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="450"/>
+        <cost name="pts" typeId="points" value="460"/>
       </costs>
       <entryLinks>
         <entryLink name="Artefacts of Power" id="0887-b0ec-3e0c-90d6" hidden="false" import="true" targetId="2838-358c-f130-8b7e" type="selectionEntryGroup"/>

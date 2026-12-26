@@ -3350,10 +3350,11 @@ For the rest of the turn:
       </modifiers>
       <profiles>
         <profile name="The Headsmen&apos;s Curse" id="0065-7cec-c55d-261d" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">
+          <comment>Save 5+ comes from the GW Rules Updates errata. The official app still shows 4+.</comment>
           <characteristics>
             <characteristic name="Move" typeId="fed0-d1b3-1bb8-c501">8&quot;</characteristic>
             <characteristic name="Health" typeId="96be-54ae-ce7b-10b7">3</characteristic>
-            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">4+</characteristic>
+            <characteristic name="Save" typeId="1981-ef09-96f6-7aa9">5+</characteristic>
             <characteristic name="Control" typeId="6c6f-8510-9ce1-fc6e">1</characteristic>
           </characteristics>
         </profile>

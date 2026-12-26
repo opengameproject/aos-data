@@ -331,6 +331,7 @@
           </characteristics>
         </profile>
         <profile name="Vengeful Outriders" id="7018-6d8e-0e8f-b50e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;That unit&quot; in the effect comes from the GW Rules Updates errata. The official app says &quot;the target&quot;.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
@@ -339,7 +340,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 2&quot; to the target&apos;s Move characteristic for the rest of the phase.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 2&quot; to that unit&apos;s Move characteristic for the rest of the phase.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
@@ -370,6 +371,7 @@
           </characteristics>
         </profile>
         <profile name="Fury of Zandtos" id="232d-175f-ca7c-4711" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;That unit&quot; in the effect comes from the GW Rules Updates errata. The official app says &quot;the target&quot;.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Orange</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -378,12 +380,13 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Charge Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that charged this turn and that has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. The target&apos;s melee weapons, including **Companion** weapons, have **Crit (2 Hits)** for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. That unit&apos;s melee weapons, including **Companion** weapons, have **Crit (2 Hits)** for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
         <profile name="Blood-smeared Hooves" id="1e54-2f7a-a09c-3831" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <comment>&quot;That unit&quot; in the effect comes from the GW Rules Updates errata. The official app says &quot;the target&quot;.</comment>
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
@@ -392,7 +395,7 @@
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Lance of Ossia^^** unit that charged this turn and has not used a **^^Relentless Discipline^^** ability this phase to use this ability.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 1 to the Rend characteristic of the target&apos;s weapons, including **Companion** weapons, for the rest of the turn.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Spend 1 **relentless discipline** point. Add 1 to the Rend characteristic of that unit&apos;s weapons, including **Companion** weapons, for the rest of the turn.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Relentless Discipline^^**</characteristic>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>

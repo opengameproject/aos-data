@@ -2504,6 +2504,7 @@ Cover, Impassable**</description>
     <selectionEntry name="Hrothgorn Mantrapper" id="7085-43d6-6b37-a1fa" hidden="false" import="true" publicationId="9dee-a6b2-4b42-bfee" type="unit">
       <categoryLinks>
         <categoryLink name="HERO" id="d95f-5d54-4b1e-759c" hidden="false" primary="true" targetId="6e72-1656-d554-528a"/>
+        <categoryLink name="UNIQUE" id="6de6-0612-c22c-4126" hidden="false" primary="false" targetId="72ce-2188-70bf-2dbd"/>
         <categoryLink name="Legends" id="9644-145d-a816-6688" hidden="false" primary="false" targetId="acaf-8bb6-d6f-3e2a"/>
         <categoryLink name="INFANTRY" id="94cb-ef3b-7b51-25b7" hidden="false" primary="false" targetId="75d6-6995-dfcc-3898"/>
         <categoryLink name="DESTRUCTION" id="a63f-6320-74b0-e2ce" hidden="false" primary="false" targetId="9057-5a29-dda5-3c28"/>

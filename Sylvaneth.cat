@@ -1536,12 +1536,12 @@
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="Dancing Mystflies" id="bf45-799c-eb69-67e0" hidden="false" import="true" type="upgrade">
+            <selectionEntry name="Dancing Mystiflies" id="bf45-799c-eb69-67e0" hidden="false" import="true" type="upgrade">
               <constraints>
                 <constraint id="30c2-d865-8ca0-a9b6" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Dancing Mystflies" id="5a9b-9618-4c4a-ffde" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                <profile name="Dancing Mystiflies" id="5a9b-9618-4c4a-ffde" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
                     <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
                     <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>

@@ -2284,7 +2284,7 @@ Add the number of **momentum points** this unit has to the Damage characteristi
 • The Shouty Boss cannot use **^^Move^^** abilities.
 • Instead of measuring range or visibility to and from the Shouty Boss, measure to and from this terrain feature instead.
 • All attacks that would target the Shouty Boss target this terrain feature instead.
-• If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3&quot; of this terrain feature and not in combat.That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain.</characteristic>
+• If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3&quot; of this terrain feature and not in combat. That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain.</characteristic>
           </characteristics>
         </profile>
         <profile name="Bossrokk Tower" id="8c61-11d2-e0f8-2aad" hidden="false" typeId="ff03-376e-972f-8ab2" typeName="Unit">

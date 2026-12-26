@@ -572,7 +572,7 @@
     </entryLink>
     <entryLink name="Keeper of Secrets" id="4dd8-2eb6-1e7d-ba23" hidden="false" import="true" targetId="4011-5d78-a180-3c22" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="410"/>
+        <cost name="pts" typeId="points" value="400"/>
       </costs>
       <entryLinks>
         <entryLink name="Heroic Traits" id="446-a916-1589-d635" hidden="false" import="true" targetId="c061-56e0-f2c0-af3e" type="selectionEntryGroup"/>

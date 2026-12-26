@@ -165,7 +165,7 @@
         <constraint id="f876-ff17-2d3d-0a02" field="selections" includeChildForces="true" scope="roster" shared="false" type="min" value="1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="350"/>
+        <cost name="pts" typeId="points" value="340"/>
       </costs>
       <entryLinks>
         <entryLink name="Battle Wounds + Scars" id="ae3d-8def-d797-2cae" hidden="false" import="true" targetId="4261-dca2-9977-30c1" type="selectionEntryGroup"/>
