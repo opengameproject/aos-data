@@ -2175,9 +2175,40 @@ Then, you can spend up to 3 rage dice. If you do:
         <modifier field="hidden" type="set" value="false">
           <conditionGroups>
             <conditionGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="de5f-588b-ea57-d6b5" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="070e-cf17-2c3a-6691" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="371c-6bc9-8b82-21cd" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="6600-d1d2-9b0d-a3b9" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="error" type="add" value="Matriarch&apos;s Mob can only contain LITTLE HEROES.">
+          <conditionGroups>
+            <conditionGroup type="and">
               <conditions>
-                <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
-                <condition childId="de5f-588b-ea57-d6b5" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="371c-6bc9-8b82-21cd" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d8ec-c3f5-89bb-d132" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="error" type="add" value="Stomper Tribe can only contain LITTLE HEROES.">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="070e-cf17-2c3a-6691" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d8ec-c3f5-89bb-d132" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>

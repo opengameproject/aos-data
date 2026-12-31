@@ -3384,6 +3384,7 @@
                 <conditionGroup type="or">
                   <conditions>
                     <condition childId="1100-a22f-15c6-bdea" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="2da4-04b6-1008-0526" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>

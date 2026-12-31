@@ -4548,9 +4548,40 @@ Cover, Impassable, Obscuring**</description>
         <modifier field="hidden" type="set" value="false">
           <conditionGroups>
             <conditionGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="e7bb-96f9-c2d4-445a" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="2da4-04b6-1008-0526" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="e616-dbba-d91e-7af4" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="bce3-ca5e-022e-cf31" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="error" type="add" value="Fyrd of Fyrepeak can only contain GRIMMDRON HEROES.">
+          <conditionGroups>
+            <conditionGroup type="and">
               <conditions>
-                <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
-                <condition childId="e7bb-96f9-c2d4-445a" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="bce3-ca5e-022e-cf31" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="c55f-5aac-f84a-889b" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="error" type="add" value="Valankrom&apos;s War Throng can only contain KROMDRON HEROES.">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="e616-dbba-d91e-7af4" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="58f1-f918-6688-b7ad" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>

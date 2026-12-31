@@ -249,6 +249,41 @@
       </modifiers>
     </entryLink>
     <entryLink name="Battle Traits: Matriarch&apos;s Mob" id="42e4-84b0-7b4c-192b" hidden="false" import="true" targetId="9b6e-e98d-b14e-5993" type="selectionEntry"/>
+    <entryLink name="Anvil of Apotheosis: Sons of Behemat Hero" id="d609-1bb7-8424-6f8c" hidden="false" import="true" targetId="3bb5-113a-ef33-1eef" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="MATRIARCH&apos;S MOB" id="2270-fed3-b9f1-9d2a" hidden="false" primary="false" targetId="4be4-023a-fe74-5bd3"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Paths" id="a8b4-ff5b-d440-de4a" hidden="false" import="true" targetId="8ecd-87bc-fd30-28ef" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="94ba-81fc-7d70-75ed" hidden="false" import="true" targetId="4261-dca2-9977-30c1" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="adcb-e79d-0f60-fa1d" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="930f-0b2c-5b7e-54b9" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="6c28-22f8-de4a-8db0" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Manifestation Lore" id="8c02-7717-5e24-3267" defaultAmount="1" hidden="true" import="true" type="upgrade">
@@ -467,6 +502,7 @@
         <entryLink name="Ravaged Coast Paths" id="3ba1-badd-440a-97ed" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
         <entryLink name="Ascension Paths" id="3756-1ec8-c340-4ed5" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
         <entryLink name="Blighted Wilds Paths" id="34aa-690b-30f0-064e" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b956-42af-a1bd-8ded" flatten="true" hidden="false" import="true" targetId="67bc-7d62-5005-00d7" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">

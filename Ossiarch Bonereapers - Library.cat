@@ -3586,14 +3586,13 @@ Each time a visible enemy unit within 12&quot; of this unit is destroyed, roll 
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="error" type="add" value="The Null Myriad can only contain WIZARD or INFANTRY HEROES. ">
+        <modifier field="error" type="add" value="The Null Myriad can only contain WIZARD HEROES.">
           <conditionGroups>
             <conditionGroup type="and">
               <conditions>
                 <condition childId="b654-466d-3232-e5f9" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
                 <condition childId="6f28-c3f6-4b1b-8aff" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
                 <condition childId="8179-697a-9f4c-91d4" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
-                <condition childId="75d6-6995-dfcc-3898" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>

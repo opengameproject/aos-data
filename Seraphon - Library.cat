@@ -4795,9 +4795,40 @@ Then, for the rest of the turn, add **X** to the Damage characteristic of the t
         <modifier field="hidden" type="set" value="false">
           <conditionGroups>
             <conditionGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="4e3-e1a7-a8d4-8719" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="4e1b-9e89-f346-5d65" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="5f48-c59a-f08d-8247" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="error" type="add" value="Envoys of Tepok can only contain SKINK HEROES.">
+          <conditionGroups>
+            <conditionGroup type="and">
               <conditions>
-                <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
-                <condition childId="4e3-e1a7-a8d4-8719" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="5f48-c59a-f08d-8247" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="2d96-70d1-fa80-84ec" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="error" type="add" value="Starborne Warhost can only contain SAURUS or KROXIGOR HEROES and a Slann Starmaster.">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="4e1b-9e89-f346-5d65" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="fb8b-128-28e4-5e0a" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="f92c-bd1c-c488-79c0" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -4938,9 +4969,14 @@ Then, for the rest of the turn, add **X** to the Damage characteristic of the t
                       </conditionGroups>
                     </modifier>
                     <modifier field="e948-9c71-12a6-6be4" type="increment" value="1">
-                      <conditions>
-                        <condition childId="18a4-a513-94ec-886c" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
-                      </conditions>
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="18a4-a513-94ec-886c" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                            <condition childId="469f-a24e-a0ce-85a9" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="lessThan" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
                     </modifier>
                   </modifiers>
                 </profile>
@@ -4990,9 +5026,14 @@ Then, for the rest of the turn, add **X** to the Damage characteristic of the t
                       </conditionGroups>
                     </modifier>
                     <modifier field="e948-9c71-12a6-6be4" type="increment" value="1">
-                      <conditions>
-                        <condition childId="18a4-a513-94ec-886c" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
-                      </conditions>
+                      <conditionGroups>
+                        <conditionGroup type="and">
+                          <conditions>
+                            <condition childId="18a4-a513-94ec-886c" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="atLeast" value="1"/>
+                            <condition childId="469f-a24e-a0ce-85a9" field="selections" includeChildSelections="true" scope="root-entry" shared="true" type="lessThan" value="1"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
                     </modifier>
                   </modifiers>
                 </profile>
@@ -5282,10 +5323,11 @@ Any **^^Saurus^^** units</description>
                     <modifier field="category" scope="root-entry" type="add" value="b979-4c3e-7d0e-6921"/>
                     <modifier field="category" scope="root-entry" type="add" value="70a4-383f-421f-52cd"/>
                     <modifier field="category" scope="root-entry" type="add" value="6cf2-8561-b6c9-4802"/>
+                    <modifier affects="profiles.Unit" field="96be-54ae-ce7b-10b7" scope="root-entry" type="set" value="9"/>
                   </modifiers>
                   <rules>
                     <rule name="Slann" id="4abc-de24-6a7a-7094" hidden="true">
-                      <description>Your hero gains the **^^Wizard (3)^^**, **^^Fly^^**, **^^Ward (6+)^^** and **^^Slann^^** keywords and the regiment options below.
+                      <description>Your hero gains the **^^Wizard (3)^^**, **^^Fly^^**, **^^Ward (6+)^^** and **^^Slann^^** keywords and the regiment options below. Change their Health characteristic to 9.
 Any **^^Seraphon^^** units</description>
                     </rule>
                   </rules>

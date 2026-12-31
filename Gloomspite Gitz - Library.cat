@@ -6607,11 +6607,11 @@ Then, you can spend 1 **rage dice**. If you do:
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier field="error" type="add" value="Droggz&apos;s Gitmob can only contain GITBMOB HEROES.">
+        <modifier field="error" type="add" value="Droggz&apos;s Gitmob can only contain GITMOB HEROES.">
           <conditionGroups>
             <conditionGroup type="and">
               <conditions>
-                <condition childId="3097-36cb-412f-8b60" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d215-65e4-50b1-c64c" field="selections" scope="primary-catalogue" shared="true" type="instanceOf" value="1"/>
                 <condition childId="de6e-e2-38c2-833d" field="selections" scope="root-entry" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </conditionGroup>

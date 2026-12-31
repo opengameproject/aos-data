@@ -901,6 +901,43 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Anvil of Apotheosis: Idoneth Deepkin Hero" id="f974-1983-4235-2e4c" hidden="false" import="true" targetId="c503-9c05-6feb-29c6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="CHORRILEUM" id="7a64-4966-13b1-478f" hidden="false" primary="false" targetId="4e81-d1d8-9c4a-2edb"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="fb3f-90ab-47cf-8797" hidden="false" import="true" targetId="9c16-60b4-ef44-1f84" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="62d2-a837-189c-9e7c" hidden="false" import="true" targetId="7a07-eaac-2802-39e3" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="1606-5aa5-1fc4-bb7c" hidden="false" import="true" targetId="e9b9-9c0e-9355-e53b" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="a880-c098-66c1-16f9" hidden="false" import="true" targetId="1d87-33a2-dc89-a2fc" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="e6c8-1c9d-fb7e-34e9" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="93fd-7ea0-a20a-afd8" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="744e-5b72-b46d-1243" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Manifestation Lore" id="93e5-2330-5cd2-f503" defaultAmount="1" hidden="true" import="true" type="upgrade">

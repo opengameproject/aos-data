@@ -4,6 +4,9 @@
     <catalogueLink name="Khazalite Holds - Library" id="c7a9-9578-28c7-7b6f" targetId="da58-25c5-27a7-6dc9" type="catalogue"/>
     <catalogueLink name="Kharadron Overlords - Library" id="69d0-450f-fcd8-68fd" targetId="7e5e-7934-c23b-c35e" type="catalogue"/>
     <catalogueLink name="❖ Lores" id="314c-8f4c-d949-291f" importRootEntries="true" targetId="0a11-cd61-2a4e-8e04" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Ravaged Coast" id="f768-5892-0cb3-1539" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Ascension" id="7138-75c1-7bd8-4fa9" importRootEntries="true" targetId="3a8b-7496-526f-feab" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Blighted Wilds" id="0701-b4e3-835d-971c" importRootEntries="true" targetId="e0ff-dc7c-8795-bfb9" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="THRONGANKOR ALLIANCE" id="126d-ca9c-4f27-d28e" hidden="false"/>
@@ -3033,6 +3036,78 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Anvil of Apotheosis: Khazalite Holds Hero" id="3285-5a18-f2e3-f08e" hidden="false" import="true" targetId="3c92-b0bf-8143-a392" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="THRONGANKOR ALLIANCE" id="43fe-16ae-84db-4ca2" hidden="false" primary="false" targetId="126d-ca9c-4f27-d28e"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="ab7b-f614-3c5b-09c5" hidden="false" import="true" targetId="8939-e5ee-1d73-0607" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="fa17-6953-f34f-c6a5" hidden="false" import="true" targetId="1887-2189-1530-bdf0" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="2a8e-c6fe-ea4b-6abd" hidden="false" import="true" targetId="2a8b-354a-5f48-f035" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="32bc-4001-38ac-8ef6" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="d056-76a4-2e0b-2423" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="c963-22d8-8742-5304" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Anvil of Apotheosis: Kharadron Overlords Hero" id="f0e7-2acd-f6de-37ff" hidden="false" import="true" targetId="71cd-521a-4a20-7db4" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="THRONGANKOR ALLIANCE" id="3c10-752d-7e04-4a44" hidden="false" primary="false" targetId="126d-ca9c-4f27-d28e"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="4716-90f1-b7cd-26b1" hidden="false" import="true" targetId="8939-e5ee-1d73-0607" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="4ab2-710b-0355-c4fd" hidden="false" import="true" targetId="1887-2189-1530-bdf0" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="f54a-c8d3-4004-a778" hidden="false" import="true" targetId="2a8b-354a-5f48-f035" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="819c-6706-9a42-ea3b" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="4222-fd8a-4c44-8655" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="3dee-7bc6-2bb1-074b" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Manifestation Lore" id="54a6-cfa1-1c29-6b80" defaultAmount="1" hidden="true" import="true" type="upgrade">
@@ -3306,6 +3381,25 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its mo
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Paths" id="2a8b-354a-5f48-f035" hidden="true">
+      <constraints>
+        <constraint id="bb75-51a0-9bdc-f49c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Ravaged Coast Paths" id="d384-2901-f639-7cdb" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
+        <entryLink name="Ascension Paths" id="cd1d-b9c5-5e47-0141" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
+        <entryLink name="Blighted Wilds Paths" id="019f-6c70-e1ee-2fd2" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b46b-0fd6-3a84-a18a" flatten="true" hidden="false" import="true" targetId="5890-e134-b0bf-44e1" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b488-585c-4324-c413" flatten="true" hidden="false" import="true" targetId="f408-56e7-0c90-4c66" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>

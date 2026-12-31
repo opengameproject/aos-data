@@ -212,6 +212,43 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Anvil of Apotheosis: Sons of Behemat Hero" id="4bff-02ac-4a31-a958" hidden="false" import="true" targetId="3bb5-113a-ef33-1eef" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="STOMPER TRIBE" id="b4a3-32fe-cae9-f808" hidden="false" primary="false" targetId="a9bb-a3bc-6a8e-49b1"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="7366-92e4-9f66-b64e" hidden="false" import="true" targetId="71c0-a5b9-9a11-3e6f" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="2b47-c080-e4a9-67a4" hidden="false" import="true" targetId="293b-d6b0-deab-aa97" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="218f-d2b4-e783-4271" hidden="false" import="true" targetId="6110-248c-0a15-2f55" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="3ad1-fc32-c46a-163d" hidden="false" import="true" targetId="72b9-bc68-3e48-1ccb" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="18de-ef3f-a28d-5539" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="0a43-3a75-a8cf-9f6a" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="4f96-5e4d-1386-a1fb" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Manifestation Lore" id="fdc2-f2df-c81d-934c" defaultAmount="1" hidden="true" import="true" type="upgrade">
@@ -571,6 +608,7 @@ If the target is **^^Big^^**, add 1 to the Rend characteristic of its melee weap
         <entryLink name="Ravaged Coast Paths" id="9ed0-ff18-1abc-db36" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
         <entryLink name="Ascension Paths" id="2555-db9d-d261-9fe2" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
         <entryLink name="Blighted Wilds Paths" id="fca2-3935-e3c5-d961" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="feb4-02c1-2ca7-3f3f" flatten="true" hidden="false" import="true" targetId="67bc-7d62-5005-00d7" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">

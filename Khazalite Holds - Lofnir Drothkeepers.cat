@@ -941,6 +941,7 @@
         <entryLink name="Ravaged Coast Paths" id="89a0-7ae4-61b8-1edd" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
         <entryLink name="Ascension Paths" id="2619-ef92-9f06-ba42" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
         <entryLink name="Blighted Wilds Paths" id="1793-ce26-4075-3cbc" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="308d-9d6a-961a-cb4e" flatten="true" hidden="false" import="true" targetId="5890-e134-b0bf-44e1" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">

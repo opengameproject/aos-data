@@ -3,6 +3,9 @@
   <catalogueLinks>
     <catalogueLink name="Khazalite Holds - Library" id="9f96-2c13-7053-9586" targetId="da58-25c5-27a7-6dc9" type="catalogue"/>
     <catalogueLink name="❖ Lores" id="1a3d-8cf1-9740-bd04" importRootEntries="true" targetId="0a11-cd61-2a4e-8e04" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Ravaged Coast" id="461e-9817-282d-6d5c" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Ascension" id="9de8-e3df-6c79-fe00" importRootEntries="true" targetId="3a8b-7496-526f-feab" type="catalogue"/>
+    <catalogueLink name="✦ Path to Glory - Blighted Wilds" id="996a-5948-0a3a-e5e6" importRootEntries="true" targetId="e0ff-dc7c-8795-bfb9" type="catalogue"/>
   </catalogueLinks>
   <categoryEntries>
     <categoryEntry name="VALANKROM&apos;S WAR THRONG" id="3ecb-cc02-7242-59b8" hidden="false"/>
@@ -612,6 +615,42 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Anvil of Apotheosis: Khazalite Holds Hero" id="7409-c636-685b-8466" hidden="false" import="true" targetId="3c92-b0bf-8143-a392" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="VALANKROM&apos;S WAR THRONG" id="77b9-5c1e-92c3-ac66" hidden="false" primary="false" targetId="3ecb-cc02-7242-59b8"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="0061-42f8-4ce6-1176" hidden="false" import="true" targetId="a501-455b-d916-3543" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="51e4-438a-fd88-fe9e" hidden="false" import="true" targetId="674c-67cf-e14d-e027" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="aca1-6d7a-af9f-1774" hidden="false" import="true" targetId="48a9-e537-ff8d-d9ce" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="1ca9-97e1-3917-2647" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="9f7a-a7af-98a0-d9d6" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="4b50-0550-91f7-42a4" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Manifestation Lore" id="3157-1469-31c5-0c36" defaultAmount="1" hidden="true" import="true" type="upgrade">
@@ -861,6 +900,24 @@
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Paths" id="48a9-e537-ff8d-d9ce" hidden="true">
+      <constraints>
+        <constraint id="9700-6220-72e6-152d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Ravaged Coast Paths" id="86e9-3ecc-8568-5808" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
+        <entryLink name="Ascension Paths" id="99dd-6b09-f98e-6c3b" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
+        <entryLink name="Blighted Wilds Paths" id="5758-5c01-8226-08a1" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="3822-5edf-6eff-f03a" flatten="true" hidden="false" import="true" targetId="5890-e134-b0bf-44e1" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
 </catalogue>
