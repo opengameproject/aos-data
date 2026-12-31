@@ -3223,6 +3223,15 @@
             </modifier>
           </modifiers>
         </entryLink>
+        <entryLink name="Paths" id="4c1e-9a07-b3d2-5f68" hidden="false" import="true" targetId="5890-e134-b0bf-44e1" type="selectionEntryGroup">
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="1bfb-7fa9-fe89-f491" field="selections" scope="primary-catalogue" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </entryLink>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">

@@ -967,6 +967,7 @@ Remove the targets from the battlefield. After the **^^Skyvessel^^** ends its mo
         <entryLink name="Ravaged Coast Paths" id="3e79-3273-7532-6bf2" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
         <entryLink name="Ascension Paths" id="c4c9-a2ce-b613-c47e" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
         <entryLink name="Blighted Wilds Paths" id="8b86-b706-eff5-0626" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="8ba3-97f6-f78d-026d" flatten="true" hidden="false" import="true" targetId="f408-56e7-0c90-4c66" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">

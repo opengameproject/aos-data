@@ -727,6 +727,7 @@ The unit using this ability and the targets:
         <entryLink name="Ravaged Coast Paths" id="8519-7d88-c780-4e5a" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
         <entryLink name="Ascension Paths" id="bb13-9484-c272-a470" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
         <entryLink name="Blighted Wilds Paths" id="13c4-c198-d8e7-28db" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="8ea1-78c9-71a7-34a6" flatten="true" hidden="false" import="true" targetId="b166-b2a1-ca65-2465" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">
