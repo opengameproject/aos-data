@@ -1712,6 +1712,104 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Anvil of Apotheosis: Seraphon Hero" id="15eb-0bf2-84c9-a6da" hidden="false" import="true" targetId="8ac7-2328-e526-8e66" type="selectionEntry">
+      <entryLinks>
+        <entryLink name="Heroic Traits" id="af6b-a861-f8bd-64b3" hidden="false" import="true" targetId="e4fd-c74-e5ab-f18d" type="selectionEntryGroup"/>
+        <entryLink name="Artefacts of Power" id="c8c7-88a7-831f-171a" hidden="false" import="true" targetId="5eb0-445-d519-2e79" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="b40d-1349-ad43-cc5c" hidden="false" import="true" targetId="1571-5ff6-d10e-404f" type="selectionEntryGroup"/>
+        <entryLink name="Battle Wounds + Scars" id="383d-8015-53ba-f1c8" hidden="false" import="true" targetId="c566-6b60-fe90-0b24" type="selectionEntryGroup"/>
+        <entryLink name="Monstrous Traits" id="5aee-c128-adda-0031" hidden="false" import="true" targetId="38fe-485c-1e16-e591" type="selectionEntryGroup"/>
+        <entryLink name="Warlord" id="5f05-20d7-b87d-eb96" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renown" id="4b6e-9c59-2804-5191" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Ghyranite Concoctions" id="d059-808d-47ac-bc1e" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="1530-cc7a-1c33-cdd6" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+                <condition childId="5cd3-7e93-66f4-d163" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier affects="self.entries.recursive.2d96-70d1-fa80-84ec" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="5cd3-7e93-66f4-d163" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier affects="self.entries.recursive.f92c-bd1c-c488-79c0" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="aaab-30f8-bb9c-c334" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier affects="self.entries.recursive.fb8b-128-28e4-5e0a" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition childId="ca97-bf23-d28b-d036" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
   </entryLinks>
   <selectionEntries>
     <selectionEntry name="Battle Formation" id="ea15-4cd7-c73d-999c" defaultAmount="1" hidden="false" import="true" type="upgrade">
@@ -2585,6 +2683,7 @@ This unit gains a number of **stored time points** equal to the number of targe
         <entryLink name="Ravaged Coast Paths" id="e2e4-f0d9-83f1-fe70" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
         <entryLink name="Ascension Paths" id="aba3-3986-17ee-70b3" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
         <entryLink name="Blighted Wilds Paths" id="4df0-bcae-99f7-8022" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+        <entryLink name="Paths" id="15f1-8cbd-248c-ce81" flatten="true" hidden="false" import="true" targetId="e47b-38ee-c4a1-4d82" type="selectionEntryGroup"/>
       </entryLinks>
       <modifiers>
         <modifier field="hidden" type="set" value="false">
