@@ -277,9 +277,9 @@ In addition, if a friendly **^^Disciples of Tzeentch Wizard^^** wholly within 12
           <characteristics>
             <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
             <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
-            <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick another visible friendly **^^Disciples of Tzeentch^^** unit that was not set up this turn and that is wholly within 18&quot; of this unit to be the target. Them, make a casting roll of 2D6.</characteristic>
+            <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick another visible friendly **^^Disciples of Tzeentch^^** unit that was not set up this turn and that is wholly within 18&quot; of this unit to be the target. Then, make a casting roll of 2D6.</characteristic>
             <characteristic name="Effect" typeId="1cb9-a-1345-907f">The target can use the &apos;Normal Move&apos; ability as if it were your movement phase, but it must end that move closer to this unit.</characteristic>
-            <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Wyrdflame^^**</characteristic>
+            <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**</characteristic>
           </characteristics>
         </profile>
         <profile name="Locus of Impossibility" id="767a-ee51-b8df-8906" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">

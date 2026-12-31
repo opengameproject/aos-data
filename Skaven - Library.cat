@@ -7230,7 +7230,7 @@ In addition, make the following changes to your hero&apos;s warscroll:.
                           </attributes>
                           <characteristics>
                             <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from hit rolls for combat attack made by enemy units while they are within 13# of this unit.</characteristic>
+                            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from hit rolls for combat attacks made by enemy units while they are within 13&quot; of this unit.</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
