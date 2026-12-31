@@ -14898,17 +14898,27 @@ You complete this battle tactic at the end of your turn if you control each obje
               <profiles>
                 <profile name="Scorched Earth" id="3fc3-6f95-60f2-b422" hidden="false" typeId="abf8-a239-9e66-54c1" typeName="Battle Tactic Card">
                   <characteristics>
-                    <characteristic name="Card" typeId="67f1-ce6d-1cf4-a4df">You can use the following ability:
-**Once Per Turn (Army), End of Your Turn**
-***Set Ablaze***
-**Declare:** Pick up to 3 friendly units that have not used an **^^Attack^^** ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non-**^^Faction Terrain^^** terrain feature or objective which that unit is contesting to be a target.
-**Effect:** For the rest of the battle, you have set the target **ablaze**.</characteristic>
+                    <characteristic name="Card" typeId="67f1-ce6d-1cf4-a4df">You can use the following ability:</characteristic>
                     <characteristic name="Affray" typeId="1047-3e43-674d-dc6c">Smoulder:
 You complete this battle tactic at the end of your turn if there are 3 different terrain features or objectives that you have set **ablaze** and at least 2 are not within friendly territory.</characteristic>
                     <characteristic name="Strike" typeId="94d4-173e-0f65-c569">Ignite:
 You complete this battle tactic at the end of your turn if you control every Place of Power on the battlefield and you have used the &apos;Activate Place of Power&apos; ability this turn.</characteristic>
                     <characteristic name="Domination" typeId="e1d7-1d3c-f001-62e0">Incinerate:
 You complete this battle tactic at the end of your turn if every non-**^^Faction Terrain^^** terrain features and objectives that are not within friendly territory have been set **ablaze** by you.</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Set Ablaze" id="6d1b-93e4-7a0c-c58f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                  <attributes>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                  </attributes>
+                  <characteristics>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Your Turn</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 friendly units that have not used an **^^Attack^^** ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non-**^^Faction Terrain^^** terrain feature or objective which that unit is contesting to be a target.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the battle, you have set the target **ablaze**.</characteristic>
+                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
                 </profile>
               </profiles>
